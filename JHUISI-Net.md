@@ -1,10 +1,10 @@
 # JHU-ISI Net
 
 ## Major Hardware
-* [[BPI-R64]]
-* [[APU4]]
-* [[RPI4B]]
-* [[GSS108E]]
+* [[BPI-R64]] - Banana-Pi router board with MediaTek MT7622 Cortex A53 Quad-Core processor
+* [[APU4]] - APU4 router board with AMD Embedded G series GX-412TC, 1 GHz quad Jaguar core processor
+* [[RPI4B]] - Raspberry pi board with Broadcom BCM2711, Quad core Cortex-A72 processor
+* [[GSS108E]] - 8-port Smart Managed Gigabit ethernet switch
 
 ## Operating Systems
 * [[OpenWrt]] - for the BPI-R64s
