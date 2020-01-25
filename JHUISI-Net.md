@@ -12,7 +12,7 @@
 * [[Ubuntu-Server]] - for the RPI4bs
 
 ## Support Hardware
-* Mobile cart with surge protection
+* Mobile cart with surge protection and appropriate shelving
 * USB3.0 Hub (we need one with a lot of ports!)
 * [[FTDI-USB-Serial]]
 * [[SiLabs-USB-Serial]]
