@@ -7,9 +7,9 @@
 * [[GSS108E]]
 
 ## Operating Systems
-* [[OpenWrt]]
-* [[OPNSense]]
-* [[Ubuntu-Server]]
+* [[OpenWrt]] - for the BPI-R64s
+* [[OPNSense]] - for the APU4s
+* [[Ubuntu-Server]] - for the RPI4bs
 
 ## Support Hardware
 * USB3.0 Hub (we need one with a lot of ports!)
