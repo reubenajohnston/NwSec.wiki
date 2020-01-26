@@ -1,8 +1,10 @@
 # Hardware
 * [[RPI4B]]
 
-# Software
+# Operating System
 * [[Kali]]
+
+# Software
 * [[WireShark]]
 
 ## Support Hardware
