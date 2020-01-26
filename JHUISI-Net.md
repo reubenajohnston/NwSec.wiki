@@ -14,8 +14,8 @@
 ## Support Hardware
 * Mobile cart with surge protection and appropriate shelving
 * USB3.0 Hub (we need one with a lot of ports!)
-* [[FTDI-USB-Serial]]
-* [[SiLabs-USB-Serial]]
+* [[FTDI-USB-Serial]] - used for BPI-R64s and RPI4Bs
+* [[SiLabs-USB-Serial]] - used for APU4s
 * USB micro-SD reader
 * USB to gigabit ethernet adapters
 * USB flash drive (APU4s specifically need Kingston DataTraveler 100 G3 series)
