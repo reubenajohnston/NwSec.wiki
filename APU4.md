@@ -1,8 +1,5 @@
 # APU4 router board
 * [Website](https://www.pcengines.ch/apu4d2.htm)
-* Kingston 120GB mSATA
-* Intel Wireless-AC 9260 2x2 AC + Bluetooth
-    * M.2 2230 form factor required a special PCIe adapter
 * Technical specifications
     * CPU: AMD Embedded G series GX-412TC, 1 GHz quad Jaguar core with 64 bit and AES-NI support, 32K data + 32K instruction cache per core, shared 2MB L2 cache.
     * DRAM: 2 or 4 GB DDR3-1333 DRAM
@@ -14,4 +11,7 @@
     * Board size: 6 x 6" (152.4 x 152.4 mm) - same as apu1d, alix2d13 and wrap1e.
     * Firmware: coreboot (please contact support@pcengines.ch for source code if desired).
     * Cooling: Conductive cooling from the CPU to the enclosure using a 3 mm alu heat spreader (included).
+* Kingston 120GB mSATA
+* Intel Wireless-AC 9260 2x2 AC + Bluetooth
+    * M.2 2230 form factor required a special PCIe adapter
 * Shares a [[Custom 12VDC-8A-Power]] setup with the BPI-R64s
