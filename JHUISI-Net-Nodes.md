@@ -6,6 +6,7 @@
 
 # Software
 * [[WireShark]]
+* [[Tshark]]
 
 # Support Hardware
 * Surge protection and appropriate case
