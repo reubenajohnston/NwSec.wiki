@@ -1,4 +1,3 @@
-![](https://the-grossery-gang.fandom.com/wiki/Mucus_Juice_Box?file=Mucus_juice_box_pic.png)
 # Hardware
 * [[RPI4B]]
 
