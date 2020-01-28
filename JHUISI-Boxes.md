@@ -1,4 +1,4 @@
-![](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwjSw4HiqKXnAhX0lnIEHdkRB-8QjRx6BAgBEAQ&url=https%3A%2F%2Fthe-grossery-gang.fandom.com%2Fwiki%2FMucus_Juice_Box&psig=AOvVaw2GcanZu7R6RbZbyLBRham2&ust=1580267348515129)
+![](https://the-grossery-gang.fandom.com/wiki/Mucus_Juice_Box?file=Mucus_juice_box_pic.png)
 # Hardware
 * [[RPI4B]]
 
