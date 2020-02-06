@@ -32,11 +32,13 @@ REPLACEME ALL=(ALL:ALL) ALL
     * containers are stored in `/var/lib/docker/containers`
 
 ## RPI4B development in Docker container
-* RPI4B devices 
+* RPI4B devices are running [[Noobs]] bootloader and [[Kali-RPI]] OS
 
 ## BPIR64 development in Docker container
+* BPIR64 devices are running [[Uboot]] bootloader and [[OpenWrt]] OS
 
 ## APU4 development in Docker container
+* APU4D2 devices are running [[Coreboot]] bootloader and [[OpnSense]] OS
 
 # References
 * https://www.kali.org/news/official-kali-linux-docker-images/
