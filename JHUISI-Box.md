@@ -5,8 +5,8 @@
 * [[Kali-RPI4B]]
 
 # Software
-* [[WireShark]]
-* [[Tshark]]
+* [[WireShark]] - analyze pcap files from our development VM
+* [[Tshark]] - capture network transactions into pcap files
 
 # Support Hardware
 * Surge protection and appropriate case
