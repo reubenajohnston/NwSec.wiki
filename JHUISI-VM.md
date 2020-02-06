@@ -20,7 +20,7 @@ REPLACEME ALL=(ALL:ALL) ALL
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
 
-* add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
+* Add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
     * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
 
 
