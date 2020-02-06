@@ -1,0 +1,36 @@
+# Kali in VM
+Install Kali 2019.4 64-bit into VMWare
+Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
+* `# apt-get update`
+* `# apt-get upgrade`
+* `# adduser --home /home/REPLACEME REPLACEME`
+* Add the following line to `/etc/sudoers` using vi
+<pre><code>
+REPLACEME ALL=(ALL:ALL) ALL
+</code></pre>
+* Install [[Docker-On-Kali]]
+* Turn off screen locker in Settings, Session and Startup, Application Autostart tab
+* Configure Settings, Power Manager
+    * On Display tab, set never blank, never put to sleep, and never switch off
+    * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
+* Install terminator `$ sudo apt-get install terminator`  (I'll be back!)
+* add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
+    * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
+
+# Docker on Kali
+* Add Docker PGP key: `$ curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -`
+* Configure Docker APT repository `$ echo 'deb [arch=amd64] https://download.docker.com/linux/debian buster stable' > /etc/apt/sources.list.d/docker.list`
+* Update APT: `$ apt-get update`
+* Install Docker: `$ apt-get install docker-ce`
+* Test Docker was installed correctly: `$ docker run hello-world`
+* Start Docker: `$ systemctl start docker`
+* Enable Docker automatically starting upon reboot: `$ systemctl enable docker`
+* Pull a default docker container for kali: `$ sudo docker pull kalilinux/kali-linux-docker`
+* Run the container: `$ docker run -t -i kalilinux/kali-linux-docker /bin/bash`
+    * exit it using `$ exit`
+    * containers are stored in `/var/lib/docker/containers`
+
+# References
+* https://www.kali.org/news/official-kali-linux-docker-images/
+* https://gitlab.com/kalilinux/build-scripts/kali-docker
+* https://medium.com/@airman604/installing-docker-in-kali-linux-2017-1-fbaa4d1447fe
