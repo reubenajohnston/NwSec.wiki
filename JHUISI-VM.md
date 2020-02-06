@@ -1,8 +1,12 @@
 # Kali in VM
 Install Kali 2019.4 64-bit into VMWare
 Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
+* Boot the new Kali VM
 * `# apt-get update`
 * `# apt-get upgrade`
+* Install terminator `# apt-get install terminator`  (I'll be back!)
+* Perform the instructions below to install Docker in Kali
+* Snapshot your VM and name it "clean install"
 * `# adduser --home /home/REPLACEME REPLACEME`
 * Add the following line to `/etc/sudoers` using vi
 <pre><code>
@@ -13,7 +17,7 @@ REPLACEME ALL=(ALL:ALL) ALL
     * Configure Settings, Power Manager
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
-* Install terminator `$ sudo apt-get install terminator`  (I'll be back!)
+
 * add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
     * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
 * Install Docker (see below set of instructions)
