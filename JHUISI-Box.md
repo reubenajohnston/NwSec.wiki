@@ -2,7 +2,7 @@
 * [[RPI4B]]
 
 # Operating System
-* [[Kali]]
+* [[Kali-RPI4B]]
 
 # Software
 * [[WireShark]]
