@@ -1,5 +1,6 @@
 # APU4 router board
-* [Website](https://www.pcengines.ch/apu4d2.htm)
+* Useful sites
+    * [Website](https://www.pcengines.ch/apu4d2.htm)
 * We will use [[Coreboot-APU4]] bootloader and [[OPNSense-APU4]] OS on this device 
 * Technical specifications
     * CPU: AMD Embedded G series GX-412TC, 1 GHz quad Jaguar core with 64 bit and AES-NI support, 32K data + 32K instruction cache per core, shared 2MB L2 cache.
