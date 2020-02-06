@@ -19,4 +19,5 @@
     * 5V DC via GPIO header (minimum 3A*)
     * Power over Ethernet (PoE) enabled (requires separate PoE HAT)
     * Operating temperature: 0 – 50 degrees C ambient
-* We will use [[Kali-RPI4B]] and [[Ubuntu-Server-RPI4B]] on this device
+* We will use [[NOOBS-RPI4B]] bootloader on this device
+* We will use [[Kali-RPI4B]] or [[Ubuntu-Server-RPI4B]] OS on this device
