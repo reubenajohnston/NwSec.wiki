@@ -1,6 +1,8 @@
 # Raspberry Pi 4B (RPI4B)
-* [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
-* [Documentation](https://github.com/raspberrypi/documentation) on GitHub
+* Useful sites
+    * [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
+    * [Documentation](https://github.com/raspberrypi/documentation) on GitHub
+* We will use [[NOOBS-RPI4B]] bootloader and [[Kali-RPI4B]] or [[Ubuntu-Server-RPI4B]] OS on this device
 * Technical specifications
     * Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
     * 1GB, 2GB or 4GB LPDDR4-3200 SDRAM (depending on model)
@@ -19,5 +21,4 @@
     * 5V DC via GPIO header (minimum 3A*)
     * Power over Ethernet (PoE) enabled (requires separate PoE HAT)
     * Operating temperature: 0 – 50 degrees C ambient
-* We will use [[NOOBS-RPI4B]] bootloader on this device
-* We will use [[Kali-RPI4B]] or [[Ubuntu-Server-RPI4B]] OS on this device
+
