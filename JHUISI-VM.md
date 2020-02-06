@@ -5,9 +5,11 @@ Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
 * `# apt-get update`
 * `# apt-get upgrade`
 * Install terminator `# apt-get install terminator`  (I'll be back!)
-* Perform the instructions below to install Docker in Kali
+* Install Docker (see below set of instructions)
 * Snapshot your VM and name it "clean install"
+* Change your root user password
 * `# adduser --home /home/REPLACEME REPLACEME`
+* Logout and log back in as your new user
 * Add the following line to `/etc/sudoers` using vi
 <pre><code>
 REPLACEME ALL=(ALL:ALL) ALL
@@ -20,14 +22,17 @@ REPLACEME ALL=(ALL:ALL) ALL
 
 * add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
     * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
-* Install Docker (see below set of instructions)
 
-# Docker on Kali
-* Add Docker PGP key: `$ curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -`
+
+# Install Docker on Kali
+* `# cd /tmp`
+* Add Docker PGP key: `# curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -`
 * Configure Docker APT repository `$ echo 'deb [arch=amd64] https://download.docker.com/linux/debian buster stable' > /etc/apt/sources.list.d/docker.list`
-* Update APT: `$ apt-get update`
-* Install Docker: `$ apt-get install docker-ce`
+* Update APT: `# apt-get update`
+* Install Docker: `# apt-get install docker-ce`
 * Test Docker was installed correctly: `$ docker run hello-world`
+
+# Docker usage overview
 * Start Docker: `$ systemctl start docker`
 * Enable Docker automatically starting upon reboot: `$ systemctl enable docker`
 * Pull a default docker container for kali: `$ sudo docker pull kalilinux/kali-linux-docker`
