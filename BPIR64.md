@@ -1,6 +1,7 @@
 # Banana Pi R64
-* [Website](http://www.banana-pi.org/r64.html)
-* [Getting started](http://wiki.banana-pi.org/Getting_Started_with_R64) wiki page
+* Useful sites
+    * [Website](http://www.banana-pi.org/r64.html)
+    * [Getting started](http://wiki.banana-pi.org/Getting_Started_with_R64) wiki page
 * We will use [[Uboot-BPIR64]] bootloader and [[OpenWrt]] OS on this device
 * Technical specifications
     * CPU, MediaTek MT7622,1.35GHZ 64 bit dual-core ARM Cortex-A53
