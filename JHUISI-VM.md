@@ -8,7 +8,6 @@ Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
 <pre><code>
 REPLACEME ALL=(ALL:ALL) ALL
 </code></pre>
-* Install [[Docker-On-Kali]]
 * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
 * Configure Settings, Power Manager
     * On Display tab, set never blank, never put to sleep, and never switch off
@@ -16,6 +15,7 @@ REPLACEME ALL=(ALL:ALL) ALL
 * Install terminator `$ sudo apt-get install terminator`  (I'll be back!)
 * add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
     * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
+* Install Docker (see below set of instructions)
 
 # Docker on Kali
 * Add Docker PGP key: `$ curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -`
