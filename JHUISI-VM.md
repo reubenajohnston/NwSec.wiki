@@ -38,7 +38,7 @@ REPLACEME ALL=(ALL:ALL) ALL
 * BPIR64 devices are running [[Uboot]] bootloader and [[OpenWrt]] OS
 
 ## APU4 development in Docker container
-* APU4D2 devices are running [[Coreboot]] bootloader and [[OPNSense]] OS
+* APU4 devices are running [[Coreboot]] bootloader and [[OPNSense]] OS
 
 # References
 * https://www.kali.org/news/official-kali-linux-docker-images/
