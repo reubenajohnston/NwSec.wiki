@@ -8,10 +8,11 @@ Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
 <pre><code>
 REPLACEME ALL=(ALL:ALL) ALL
 </code></pre>
-* Turn off screen locker in Settings, Session and Startup, Application Autostart tab
-* Configure Settings, Power Manager
-    * On Display tab, set never blank, never put to sleep, and never switch off
-    * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
+* Disable sreen locker and power saver settings (it's a VM, let host OS do this)
+    * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
+    * Configure Settings, Power Manager
+        * On Display tab, set never blank, never put to sleep, and never switch off
+        * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
 * Install terminator `$ sudo apt-get install terminator`  (I'll be back!)
 * add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
     * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
@@ -30,11 +31,12 @@ REPLACEME ALL=(ALL:ALL) ALL
     * exit it using `$ exit`
     * containers are stored in `/var/lib/docker/containers`
 
-## Setup Docker container for RPI4B development
+## RPI4B development in Docker container
+* RPI4B devices 
 
-## Setup Docker container for BPIR64 development
+## BPIR64 development in Docker container
 
-## Setup Docker container for APU4 development
+## APU4 development in Docker container
 
 # References
 * https://www.kali.org/news/official-kali-linux-docker-images/
