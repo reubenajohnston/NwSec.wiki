@@ -21,4 +21,5 @@
     * 5V DC via GPIO header (minimum 3A*)
     * Power over Ethernet (PoE) enabled (requires separate PoE HAT)
     * Operating temperature: 0 – 50 degrees C ambient
+* Connection of UART0 to FTDI
 
