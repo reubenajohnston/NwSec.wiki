@@ -18,5 +18,5 @@
 * Ethernet cable (thin or flat styles are recommended)
 * Carrying case (Plastic art boxes work well)
 * Optional
-    * micro-HDMI to HDMI cable to connect to an HDMI capable monitor
+    * micro-HDMI to HDMI cable to connect to an HDMI capable monitor (slim cable recommended)
     * USB keyboard and mouse (logitech wireless devices with a unifying receiver that plugs into the RPI work well)
