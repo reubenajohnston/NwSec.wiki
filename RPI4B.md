@@ -21,5 +21,5 @@
     * 5V DC via GPIO header (minimum 3A*)
     * Power over Ethernet (PoE) enabled (requires separate PoE HAT)
     * Operating temperature: 0 – 50 degrees C ambient
-* Connection of UART0 to FTDI
+* Connection of UART0 to [[FTDI-USB-Serial]]
 ![Raspberry pi uart and fan setup](https://user-images.githubusercontent.com/11320686/73999598-4059ad00-4933-11ea-821c-64100ab438dc.png)
