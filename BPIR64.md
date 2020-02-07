@@ -13,5 +13,5 @@
     * Power Input, 12VDC/2A
     * Size&Weight, 148 mm × 100.5mm , 100g
 * Shares a [[Custom 12VDC-8A-Power]] setup with the APU4s
-* Connection of UART0 to FTDI
+* Connection of UART0 to [[FTDI-USB-Serial]]
 ![Banana pi Uart and setup](https://user-images.githubusercontent.com/11320686/74031261-01514900-497f-11ea-92f9-6be8e748d54e.png)
