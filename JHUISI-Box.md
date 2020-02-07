@@ -5,8 +5,8 @@
 * [[Kali-RPI4B]]
 
 # Software
-* [[WireShark]] - analyze pcap files from our development VM
-* [[Tshark]] - capture network transactions into pcap files
+* [[WireShark]] - gui utility that analyzes pcap files transferred to our development VM
+* [[Tshark]] - console based utility that captures network transactions into pcap files
 
 # Support Hardware
 * Surge protection and power strip (recommend at least two plugs, one for host pc and one for RPI power supply)
