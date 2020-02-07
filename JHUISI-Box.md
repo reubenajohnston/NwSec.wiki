@@ -9,14 +9,14 @@
 * [[Tshark]] - capture network transactions into pcap files
 
 # Support Hardware
-* Surge protection and appropriate case
+* Surge protection and power strip (recommend at least two plugs, one for host pc and one for RPI power supply)
 * Case, Fan, USB-C power supply, and power switch ([Microconnectors RAS-PCS16PWR](http://microconnectors.com/acrylic-stackable-raspberry-pi-4-case-kit-with-usb-c-power/))
-* USB3.0 Hub
+* USB3.0 Hub (4 ports recommended)
 * [[FTDI-USB-Serial]]
 * USB micro-SD reader
-* TF (micro-SDHC) card with high-speed (SanDisk brand has performed well)
-* Ethernet cable
-* Carrying case
+* TF (micro-SDHC) card with high-speed (Class-10, SanDisk Ultra PLUS devices have performed well)
+* Ethernet cable (thin or flat styles are recommended)
+* Carrying case (Plastic art boxes work well)
 * Optional
-    * micro-HDMI cable to connect to an HDMI capable monitor
-    * USB keyboard and mouse
+    * micro-HDMI to HDMI cable to connect to an HDMI capable monitor
+    * USB keyboard and mouse (logitech wireless devices with a unifying receiver that plugs into the RPI work well)
