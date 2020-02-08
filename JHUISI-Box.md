@@ -14,7 +14,7 @@
 * USB3.0 Hub (4 ports recommended)
 * [[FTDI-USB-Serial]]
 * USB micro-SD reader
-* 32GB, or larger, TF (micro-SDHC) card with high-speed (Class-10, SanDisk Ultra PLUS devices have performed well)
+* 32GB, or larger, TF (or micro-SDHC/SDXC) card with high-speed (Class-10, SanDisk Ultra PLUS devices have performed well)
 * Ethernet cable (thin or flat styles are recommended)
 * Carrying case (Plastic art boxes work well)
 * Optional
