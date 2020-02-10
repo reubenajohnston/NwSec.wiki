@@ -1,5 +1,14 @@
 # Architecture
-* [[VMware]] Workstation-, Fusion-, or vSphere-based host running 3 VM guests and Host-only virtual LAN with DHCP server
+* Host-only networking creates a network that is completely contained within the host computer. Host-only networking provides a network connection between the virtual machine and the host system by using a virtual network adapter that is visible on the host operating system
+* [[VMware]] Workstation-, Fusion-, or vSphere-based host running 3 VM guests and Host-only virtual switch with virtual DHCP server
+  * VMnet1 is reserved for host-only (isolated) networks
+  * Virtual network adapters are created in the VM guests
+    * Network adapters in Linux-guests look like
+<pre><code>
+$ lspci | egrep -i --color 'network|ethernet'
+02:01.0 Ethernet controller: Intel Corporation 82545EM Gigabit Ethernet Controller (Copper) (rev 01)
+</code></pre>
+  * Virtual DHCP server provides IP addresses to virtual machines in configurations that are not bridged to an external network
 * Thing1 - Ubuntu Server 18.03.4 VM guest
 * Thing2 - Ubuntu Server 18.03.4 VM guest
 * Dev - Kali 2019.4 VM guest
