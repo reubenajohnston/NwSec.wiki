@@ -5,4 +5,4 @@
 * VMWare products
   * For PCs running Linux- or Windows-based host OS, install latest VMWare Workstation
   * For PCs running Apple-based host OS, install latest VMWare Fusion
-  * MSSI-lab has VMWare fusion server for cloud-based VMs
+  * MSSI-lab hosts a VMWare VSphere server for creation of cloud-based VMs
