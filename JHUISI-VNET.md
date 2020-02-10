@@ -4,8 +4,7 @@
   * VMnet1 is reserved for host-only (isolated) networks
 <img width="556" alt="vmware host-only networking" src="https://user-images.githubusercontent.com/11320686/74152267-ec252600-4bdb-11ea-9394-c9b0ad5d590b.png"></vr>
   * Virtual network adapters are created in the VM guests
-    * Network adapters in Linux-guests look like
-<pre><code>
+    * Network adapters in Linux-guests look like <pre><code>
 $ lspci | egrep -i --color 'network|ethernet'
 02:01.0 Ethernet controller: Intel Corporation 82545EM Gigabit Ethernet Controller (Copper) (rev 01)
 </code></pre>
