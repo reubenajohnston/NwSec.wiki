@@ -2,3 +2,7 @@
   * You will receive an email with account information from `noreply@kivuto.com`
   * Use the account to download VMWare products and activation details from [e5.onthehub.com](https://e5.onthehub.com/d.ashx?s=h7xpin1mwn) 
 * VMware product [documentation](https://www.vmware.com/support/pubs/)
+* VMWare products
+  * For PCs running Linux- or Windows-based host OS, install latest VMWare Workstation
+  * For PCs running Apple-based host OS, install latest VMWare Fusion
+  * MSSI-lab has VMWare fusion server for cloud-based VMs
