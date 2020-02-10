@@ -3,6 +3,7 @@
   * Use the account to download VMWare products and activation details from [e5.onthehub.com](https://e5.onthehub.com/d.ashx?s=h7xpin1mwn) 
 * VMware product documentation
   * [Website](https://docs.vmware.com/)
+  * [Virtual networking concepts](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/virtual_networking_concepts.pdf)
 * VMWare product options
   * For PCs running Linux- or Windows-based host OS, install latest VMWare Workstation ([user guide](https://docs.vmware.com/en/VMware-Workstation-Pro/15.0/workstation-pro-15-user-guide.pdf))
   * For PCs running Apple-based host OS, install latest VMWare Fusion ([user guide](https://docs.vmware.com/en/VMware-Fusion/11/fusion-11-user-guide.pdf))
