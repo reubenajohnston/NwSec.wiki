@@ -1,0 +1,4 @@
+* To access licensed VMWare products, JHUISI students and faculty must first request a Kivuto account [here](https://goo.gl/forms/J9tbu4utErUgcH952)
+  * You will receive an email with account information from `noreply@kivuto.com`
+  * Use the account to download VMWare products and activation details from [e5.onthehub.com](https://e5.onthehub.com/d.ashx?s=h7xpin1mwn) 
+* VMware product [documentation](https://www.vmware.com/support/pubs/)
