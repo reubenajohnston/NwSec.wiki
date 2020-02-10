@@ -5,6 +5,6 @@
   * [Website](https://docs.vmware.com/)
   * There is a VMWare eLearning module available from onthehub
 * VMWare product options
-  * For PCs running Linux- or Windows-based host OS, install latest VMWare Workstation ([user guide])(https://docs.vmware.com/en/VMware-Workstation-Pro/15.0/workstation-pro-15-user-guide.pdf)
+  * For PCs running Linux- or Windows-based host OS, install latest VMWare Workstation ([user guide](https://docs.vmware.com/en/VMware-Workstation-Pro/15.0/workstation-pro-15-user-guide.pdf))
   * For PCs running Apple-based host OS, install latest VMWare Fusion ([user guide](https://docs.vmware.com/en/VMware-Fusion/11/fusion-11-user-guide.pdf))
   * MSSI-lab hosts a VMWare VSphere server for creation of cloud-based VMs
