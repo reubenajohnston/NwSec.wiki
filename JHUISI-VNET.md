@@ -10,13 +10,15 @@ $ lspci | egrep -i --color 'network|ethernet'
 </code></pre>
   * Virtual DHCP server provides IP addresses to virtual machines in configurations that are not bridged to an external network
   * IP Address Use on a Host-Only Network 
+
 | Range | Address Use | Example |
-| - | - | - |
+| --- | --- | --- |
 | net.1 | Host machine | 192.168.0.1 |
 | net.2–net.127 | Static addresses | 192.168.0.2–192.168.0.127 |
 | net.128–net.253 | DHCP-assigned | 192.168.0.128–192.168.0.253 |
 | net.254 | DHCP server | 192.168.0.254 |
 | net.255 | Broadcasting | 192.168.0.255 |
+
 * Thing1 - Ubuntu Server 18.03.4 VM guest
 * Thing2 - Ubuntu Server 18.03.4 VM guest
 * Dev - Kali 2019.4 VM guest
