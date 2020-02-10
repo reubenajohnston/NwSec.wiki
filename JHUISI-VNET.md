@@ -8,6 +8,9 @@
 $ lspci | egrep -i --color 'network|ethernet'
 02:01.0 Ethernet controller: Intel Corporation 82545EM Gigabit Ethernet Controller (Copper) (rev 01)
 </code></pre>
+    * Software running inside a virtual machine can monitor any and all traffic moving across a vSwitch when its virtual adapter is in promiscuous mode (see [here](https://kb.vmware.com/s/article/1004099))
+        * placing the guest adapter in promiscuous mode causes it to detect all frames passed on the virtual switch that are allowed under the VLAN policy for the associated portgroup
+        * this can be useful for intrusion detection monitoring or if a sniffer needs to be run to analyze all traffic on the wire, as 
   * Virtual DHCP server provides IP addresses to virtual machines in configurations that are not bridged to an external network
     * IP Address Use on a Host-Only Network 
 
