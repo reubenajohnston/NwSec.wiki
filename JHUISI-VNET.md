@@ -3,3 +3,6 @@
 * Thing1 - Ubuntu Server 18.03.4 VM guest
 * Thing2 - Ubuntu Server 18.03.4 VM guest
 * Dev - Kali 2019.4 VM guest
+
+# Network
+* 
