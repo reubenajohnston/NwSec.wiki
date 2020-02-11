@@ -1,4 +1,10 @@
-# Architecture
+# Architectures
+* Setup 1 - Three VMs on a single switch with port-mirroring
+    * Thing1 - Ubuntu Server 18.03.4 VM guest
+    * Thing2 - Ubuntu Server 18.03.4 VM guest
+    * Dev - Kali 2019.4 VM guest
+
+# VMware virtual networks
 * Host-only networking creates a network that is completely contained within the host computer. Host-only networking provides a network connection between the virtual machine and the host system by using a virtual network adapter that is visible on the host operating system
 * [[VMware]] Workstation-, Fusion-, or vSphere-based host running 3 VM guests and Host-only virtual switch with virtual DHCP server
   * VMnet1 is reserved for host-only (isolated) networks
@@ -22,7 +28,4 @@ $ lspci | egrep -i --color 'network|ethernet'
 | net.254 | DHCP server | 192.168.0.254 |
 | net.255 | Broadcasting | 192.168.0.255 |
 
-* Thing1 - Ubuntu Server 18.03.4 VM guest
-* Thing2 - Ubuntu Server 18.03.4 VM guest
-* Dev - Kali 2019.4 VM guest
 
