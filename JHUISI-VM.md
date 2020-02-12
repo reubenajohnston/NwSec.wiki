@@ -39,6 +39,8 @@ REPLACEME ALL=(ALL:ALL) ALL
 * Run the container: `$ docker run -t -i kalilinux/kali-linux-docker /bin/bash`
     * exit it using `$ exit`
     * containers are stored in `/var/lib/docker/containers`
+* View the containers: `$ docker ps -a`
+* Delete a container: `$ docker rm IMAGEID`
 
 ## RPI4B development in Docker container
 * RPI4B devices are running [[Noobs]] bootloader and [[Kali-RPI]] or [[Ubuntu-Server]] OS
