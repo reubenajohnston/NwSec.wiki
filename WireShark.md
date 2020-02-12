@@ -1,5 +1,6 @@
 # Notes for Kali VM version
-* To enable promiscuous mode use `$ sudo ifconfig eth0 promisc`
+* Software running inside a virtual machine can monitor any and all traffic moving across a vSwitch when its virtual adapter is in promiscuous mode
+* To enable promiscuous mode in your Kali VM's virtual eth0 adapter, use `$ sudo ifconfig eth0 promisc`
     * You should see a new PROMISC flag appear with the adapter when you query its settings with `$ ifconfig eth0`
 <pre><code>
 eth0: flags=4419&lt;UP,BROADCAST,RUNNING,<b>PROMISC</b>,MULTICAST&gt;  mtu 1500
@@ -11,7 +12,6 @@ eth0: flags=4419&lt;UP,BROADCAST,RUNNING,<b>PROMISC</b>,MULTICAST&gt;  mtu 1500
         TX packets 285  bytes 46558 (45.4 KiB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 </code></pre>
-    * When promiscuous mode is set on any virtual adapter in the VMnet1 host only LAN, traffic from all other virtual adapters on the LAN are mirrored to the one set to promiscuous mode
 
 # Useful sites
 * [website](https://www.wireshark.org/)
