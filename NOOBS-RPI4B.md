@@ -1,7 +1,7 @@
 # Useful links
 * [Documentation](https://www.raspberrypi.org/documentation/installation/noobs.md)
-* Install ([docs](http://www.raspberrypi.org/help/noobs-setup/) 
-* [wiki](https://github.com/raspberrypi/noobs/blob/master/README.md))
+* Install [docs](http://www.raspberrypi.org/help/noobs-setup/)
+* [wiki](https://github.com/raspberrypi/noobs/blob/master/README.md)
 * [Source](https://github.com/raspberrypi/noobs/blob/master/README.md) (also has more documentation)
 
 # Install
