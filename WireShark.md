@@ -3,7 +3,7 @@
 * You should see a new PROMISC flag appear with the adapter
     * E.g., to see its settings, run `$ ifconfig eth0`
 <pre><code>
-eth0: flags=4419<UP,BROADCAST,RUNNING,PROMISC,MULTICAST>  mtu 1500
+eth0: flags=4419&lt;UP,BROADCAST,RUNNING,<b>PROMISC</b>,MULTICAST&gt;  mtu 1500
         inet 192.168.237.132  netmask 255.255.255.0  broadcast 192.168.237.255
         inet6 fe80::20c:29ff:fe06:8b7b  prefixlen 64  scopeid 0x20<link>
         ether 00:0c:29:06:8b:7b  txqueuelen 1000  (Ethernet)
