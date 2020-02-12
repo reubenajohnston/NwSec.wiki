@@ -13,6 +13,9 @@ eth0: flags=4419&lt;UP,BROADCAST,RUNNING,<b>PROMISC</b>,MULTICAST&gt;  mtu 1500
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 </code></pre>
 
+# Notes for Kali RPI4B version
+* Yo
+
 # Useful sites
 * [website](https://www.wireshark.org/)
 * [download](https://www.wireshark.org/download.html) (tool and documentation)
