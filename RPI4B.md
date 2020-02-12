@@ -2,6 +2,7 @@
 * Useful sites
     * [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
     * [Documentation](https://github.com/raspberrypi/documentation) on GitHub
+    * [Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0_preliminary.pdf)
 * We will use [[NOOBS-RPI4B]] bootloader and [[Kali-RPI4B]] or [[Ubuntu-Server-RPI4B]] OS on this device
 * Technical specifications
     * Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
