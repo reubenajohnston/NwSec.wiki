@@ -6,6 +6,7 @@ Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
 * `# apt-get upgrade`
 * Install terminator `# apt-get install terminator`  (I'll be back!)
 * Install Docker (see below set of instructions)
+* Install minicom using `# sudo apt-get install minicom`
 * Snapshot your VM and name it "clean install"
 * Change your root user password
 * `# adduser --home /home/REPLACEME REPLACEME`
