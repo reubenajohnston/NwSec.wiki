@@ -45,7 +45,7 @@ REPLACEME ALL=(ALL:ALL) ALL
 ## APU4 development in Docker container
 * APU4 devices are running [[Coreboot]] bootloader and [[OPNSense]] OS
 
-# References
+# Useful websites
 * https://www.kali.org/news/official-kali-linux-docker-images/
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
 * https://medium.com/@airman604/installing-docker-in-kali-linux-2017-1-fbaa4d1447fe
