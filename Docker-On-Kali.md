@@ -29,3 +29,5 @@
 
 # Useful websites
 * Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
+* https://www.kali.org/news/official-kali-linux-docker-images
+* https://gitlab.com/kalilinux/build-scripts/kali-docker
