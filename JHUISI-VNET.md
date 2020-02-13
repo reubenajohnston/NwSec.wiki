@@ -1,3 +1,11 @@
+<img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74438968-47078900-4e39-11ea-8d33-d6acc3f0b554.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74439143-a49bd580-4e39-11ea-9471-bc74eea80659.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74438968-47078900-4e39-11ea-8d33-d6acc3f0b554.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74439143-a49bd580-4e39-11ea-9471-bc74eea80659.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
+
 # Architectures
 * Setup 1 - Three VMs on a single switch with port-mirroring
     * Thing1 - Ubuntu Server 18.03.4 VM guest
