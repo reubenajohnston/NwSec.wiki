@@ -1,4 +1,4 @@
-# Install Docker (Linux variants)
+# Install Docker on Kali
 * `# cd /tmp`
 * Add Docker PGP key: `# curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -`
 * Configure Docker APT repository `$ echo 'deb [arch=amd64] https://download.docker.com/linux/debian buster stable' > /etc/apt/sources.list.d/docker.list`
@@ -6,7 +6,7 @@
 * Install Docker: `# apt-get install docker-ce`
 * Test Docker was installed correctly: `$ docker run hello-world`
 
-# Docker usage overview
+# Docker usage overview for Kali
 * Start and enable docker
     * Start it using `$ systemctl start docker`
     * Enable Docker automatically starting upon reboot using `$ systemctl enable docker`
