@@ -7,7 +7,7 @@ Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
 * `# apt-get update`
 * `# apt-get upgrade`
 * Install terminator `# apt-get install terminator`<br/>
-![image](https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png)
+<img src="https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png" width="100"><br/>
 * Install minicom using `# apt-get install minicom`
 * Install gparted using `# apt-get install gparted`
 * Install Docker (see below set of instructions)
