@@ -1,3 +1,11 @@
+<img src="https://user-images.githubusercontent.com/11320686/74436085-d3af4880-4e33-11ea-97a9-96fefc6a372c.jpg" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74436058-c7c38680-4e33-11ea-98be-972cc9c59468.jpg" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74436085-d3af4880-4e33-11ea-97a9-96fefc6a372c.jpg" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74436058-c7c38680-4e33-11ea-98be-972cc9c59468.jpg" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74436085-d3af4880-4e33-11ea-97a9-96fefc6a372c.jpg" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74436058-c7c38680-4e33-11ea-98be-972cc9c59468.jpg" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/74436085-d3af4880-4e33-11ea-97a9-96fefc6a372c.jpg" width="50">
+
 # Major Hardware
 * [[BPI-R64]] - Banana-Pi router board with MediaTek MT7622 Cortex A53 Quad-Core processor
 * [[APU4]] - APU4 router board with AMD Embedded G series GX-412TC, 1 GHz quad Jaguar core processor
