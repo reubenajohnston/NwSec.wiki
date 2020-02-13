@@ -19,6 +19,7 @@
 <br/><img src="https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png" width="100"><br/>
 * Install minicom using `# apt-get install minicom`
 * Install gparted using `# apt-get install gparted`
+* Install tftpd using `# apt-get install tftpd-hpa`
 * Install Docker as described by [[Docker-On-Kali]]
 * Snapshot your VM and name it "clean install"
 * `# adduser --home /home/REPLACEME REPLACEME`
