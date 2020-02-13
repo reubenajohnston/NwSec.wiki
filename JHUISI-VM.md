@@ -1,8 +1,9 @@
 # Kali in VM
-* Download the *.iso [here](https://www.kali.org/downloads/)
-Install Kali 2020.1 64-bit into VMWare
-Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
-* Change your root user password
+* Download the *.iso [here](https://www.kali.org/downloads)
+* Install Kali 2020.1 64-bit into VMWare
+    * Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
+    * Set your root user password
+    * Set virtual network adapter to host-NAT
 * Boot the new Kali VM
 * `# apt-get update`
 * `# apt-get upgrade`
