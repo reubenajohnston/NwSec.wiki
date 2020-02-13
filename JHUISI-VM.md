@@ -1,16 +1,17 @@
 # Kali in VM
 * Download the *.iso [here](https://www.kali.org/downloads/)
-Install Kali 2019.4 64-bit into VMWare
+Install Kali 2020.1 64-bit into VMWare
 Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
+* Change your root user password
 * Boot the new Kali VM
 * `# apt-get update`
 * `# apt-get upgrade`
-* Install terminator `# apt-get install terminator`  (I'll be back!)
+* Install terminator `# apt-get install terminator`<br/>
+![image](https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png)
+* Install minicom using `# apt-get install minicom`
+* Install gparted using `# apt-get install gparted`
 * Install Docker (see below set of instructions)
-* Install minicom using `# sudo apt-get install minicom`
-* Install gparted using `# sudo apt-get install gparted`
 * Snapshot your VM and name it "clean install"
-* Change your root user password
 * `# adduser --home /home/REPLACEME REPLACEME`
 * Logout and log back in as your new user
 * Add the following line to `/etc/sudoers` using vi
@@ -25,7 +26,6 @@ REPLACEME ALL=(ALL:ALL) ALL
 
 * Add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
     * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
-
 
 # Install Docker on Kali
 * `# cd /tmp`
