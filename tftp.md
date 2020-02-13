@@ -14,3 +14,12 @@ TFTP_DIRECTORY="/srv/tftp"
 TFTP_ADDRESS="0.0.0.0:69"
 TFTP_OPTIONS="--secure"
 </code></pre>
+* Test the server operations by copying a file into `/srv/tftp` and pulling it via a client session
+<pre><code>
+$ sudo echo hello > /srv/tftp/hello
+$ tftp 0.0.0.0
+tftp> get hello
+tftp> q
+</code></pre>
+    * hello file should now exist in current directory and contain the text `hello`
+
