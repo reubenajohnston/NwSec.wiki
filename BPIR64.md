@@ -21,6 +21,6 @@
 * Connection of UART0 to [[FTDI-USB-Serial]]
 ![Banana pi Uart and setup](https://user-images.githubusercontent.com/11320686/74031261-01514900-497f-11ea-92f9-6be8e748d54e.png)
 
-* Useful websites
-    * [Website](http://www.banana-pi.org/r64.html)
-    * [Getting started](http://wiki.banana-pi.org/Getting_Started_with_R64) wiki page
+# Useful websites
+* [Website](http://www.banana-pi.org/r64.html)
+* [Getting started](http://wiki.banana-pi.org/Getting_Started_with_R64) wiki page
