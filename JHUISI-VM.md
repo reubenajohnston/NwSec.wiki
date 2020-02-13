@@ -1,4 +1,5 @@
 # Kali in VM
+* Download the *.iso [here](https://www.kali.org/downloads/)
 Install Kali 2019.4 64-bit into VMWare
 Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
 * Boot the new Kali VM
