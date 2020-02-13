@@ -26,3 +26,6 @@
     * When attached, exit it using `$ exit`
     * Gracefully stop a running container from outside the attached terminal using `$ docker stop [option] container_id`
     * Kill a running container from outside the attached terminal using `$ docker kill [option] container_id`
+
+# Useful websites
+* Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
