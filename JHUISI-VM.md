@@ -19,7 +19,7 @@
 <br/><img src="https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png" width="100"><br/>
 * Install minicom using `# apt-get install minicom`
 * Install gparted using `# apt-get install gparted`
-* Install Docker (see below set of instructions)
+* Install Docker as described by [[Docker-On-Kali]]
 * Snapshot your VM and name it "clean install"
 * `# adduser --home /home/REPLACEME REPLACEME`
 * Add the following line to `/etc/sudoers` using vi
@@ -35,10 +35,8 @@ REPLACEME ALL=(ALL:ALL) ALL
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
 
-
-
 ## RPI4B development in Docker container
-* RPI4B devices are running [[Noobs]] bootloader and [[Kali-RPI]] or [[Ubuntu-Server]] OS
+* RPI4B devices are running [[Noobs]] bootloader and [[Kali-RPI]] or [[Ubuntu-Server-RPI]] OS
 
 ## BPIR64 development in Docker container
 * BPIR64 devices are running [[Uboot]] bootloader and [[OpenWrt]] OS
