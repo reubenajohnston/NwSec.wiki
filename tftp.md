@@ -21,5 +21,5 @@ $ tftp 0.0.0.0
 tftp> get hello
 tftp> q
 </code></pre>
-    * hello file should now exist in current directory and contain the text `hello`
+* hello file should now exist in current directory and contain the text `hello`
 
