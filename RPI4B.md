@@ -29,7 +29,7 @@
 * Connection of UART0 to [[FTDI-USB-Serial]]
 ![Raspberry pi uart and fan setup](https://user-images.githubusercontent.com/11320686/73999598-4059ad00-4933-11ea-821c-64100ab438dc.png)
 
-* Useful websites
-    * [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
-    * [Documentation](https://github.com/raspberrypi/documentation) on GitHub
-    * [Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0_preliminary.pdf)
+# Useful websites
+* [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
+* [Documentation](https://github.com/raspberrypi/documentation) on GitHub
+* [Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0_preliminary.pdf)
