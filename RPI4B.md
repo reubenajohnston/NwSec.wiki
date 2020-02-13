@@ -7,10 +7,6 @@
 <img src="https://user-images.githubusercontent.com/11320686/74436085-d3af4880-4e33-11ea-97a9-96fefc6a372c.jpg" width="50">
 
 # Raspberry Pi 4B (RPI4B)
-* Useful sites
-    * [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
-    * [Documentation](https://github.com/raspberrypi/documentation) on GitHub
-    * [Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0_preliminary.pdf)
 * We will use [[NOOBS-RPI4B]] bootloader and [[Kali-RPI4B]] or [[Ubuntu-Server-RPI4B]] OS on this device
 * Technical specifications
     * Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
@@ -32,3 +28,8 @@
     * Operating temperature: 0 – 50 degrees C ambient
 * Connection of UART0 to [[FTDI-USB-Serial]]
 ![Raspberry pi uart and fan setup](https://user-images.githubusercontent.com/11320686/73999598-4059ad00-4933-11ea-821c-64100ab438dc.png)
+
+* Useful websites
+    * [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
+    * [Documentation](https://github.com/raspberrypi/documentation) on GitHub
+    * [Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0_preliminary.pdf)
