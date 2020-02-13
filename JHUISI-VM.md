@@ -1,10 +1,18 @@
 # Kali in VM
 * Download the *.iso [here](https://www.kali.org/downloads)
-* Install Kali 2020.1 64-bit into VMWare
+* Create a new VM guest
+    * Typically I create all VMs in separate folders that are within a top-level `VMs` folder
     * Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
-    * Set your root user password
     * Set virtual network adapter to host-NAT
+    * Specify USB3.0 controller
+    * Set downloaded *.iso for Kali to mount in virtual dvd drive
 * Boot the new Kali VM
+    * Follow the OS install prompts
+    * Set your root user password
+    * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
+* In VM settings, Options tab, enable shared folder and specify the host folder to use
+    * In Linux VMs, drive will be mounted in `/mnt/hgfs`
+    * Typically, i create a folder on the host in the `VMs` folder named `shared` for this purpose
 * `# apt-get update`
 * `# apt-get upgrade`
 * Install terminator `# apt-get install terminator`
@@ -14,19 +22,18 @@
 * Install Docker (see below set of instructions)
 * Snapshot your VM and name it "clean install"
 * `# adduser --home /home/REPLACEME REPLACEME`
-* Logout and log back in as your new user
 * Add the following line to `/etc/sudoers` using vi
 <pre><code>
 REPLACEME ALL=(ALL:ALL) ALL
 </code></pre>
+* Logout and log back in as your new user
+* Add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
+    * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
 * Disable sreen locker and power saver settings (it's a VM, let host OS do this)
     * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
     * Configure Settings, Power Manager
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
-
-* Add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
-    * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
 
 # Install Docker on Kali
 * `# cd /tmp`
@@ -37,14 +44,25 @@ REPLACEME ALL=(ALL:ALL) ALL
 * Test Docker was installed correctly: `$ docker run hello-world`
 
 # Docker usage overview
-* Start Docker: `$ systemctl start docker`
-* Enable Docker automatically starting upon reboot: `$ systemctl enable docker`
-* Pull a default docker container for kali: `$ sudo docker pull kalilinux/kali-linux-docker`
-* Run the container: `$ docker run -t -i kalilinux/kali-linux-docker /bin/bash`
-    * exit it using `$ exit`
-    * containers are stored in `/var/lib/docker/containers`
-* View the containers: `$ docker ps -a`
-* Delete a container: `$ docker rm IMAGEID`
+* Start and enable docker
+    * Start it using `$ systemctl start docker`
+    * Enable Docker automatically starting upon reboot using `$ systemctl enable docker`
+* Create, view, and delete containers
+    * Pull a default docker container for kali using `$ sudo docker pull kalilinux/kali-linux-docker`
+    * View the containers: `$ docker ps -a`
+        * Containers are stored in `/var/lib/docker/containers`
+    * Delete a container: `$ docker rm IMAGEID`
+* Run or attach to running containers
+    * Run a container using `$ docker run kalilinux/kali-linux-docker /bin/bash`
+    * Run a container interactively using `$ docker run -t -i kalilinux/kali-linux-docker /bin/bash`
+    * Attach to an already running container using `$ docker attach container_id`
+* Copy a file to a container using `$ docker cp hostsrcfile container_id:containerdstfile`
+* Save the state of a container using `$ docker commit container_id username/imagename`
+    * Optionally you can include commit messages with `-m 'message details in quotes'`
+* Leave and shutdown running containers (be sure to first save its state)
+    * When attached, exit it using `$ exit`
+    * Gracefully stop a running container from outside the attached terminal using `$ docker stop [option] container_id`
+    * Kill a running container from outside the attached terminal using `$ docker kill [option] container_id`
 
 ## RPI4B development in Docker container
 * RPI4B devices are running [[Noobs]] bootloader and [[Kali-RPI]] or [[Ubuntu-Server]] OS
