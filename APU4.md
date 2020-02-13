@@ -15,3 +15,6 @@
 * Intel Wireless-AC 9260 2x2 AC + Bluetooth
     * M.2 2230 form factor required a special PCIe adapter
 * Shares a [[Custom 12VDC-8A-Power]] setup with the BPI-R64s
+
+# Useful websites
+    * [Website](https://www.pcengines.ch/apu4d2.htm)
