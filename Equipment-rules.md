@@ -1,4 +1,4 @@
-Since you can permanently damage embedded devices by mishandling them or misusing them and we don’t have spares, **please pay attention to the details and follow all instructions!**
+Since you can permanently damage embedded devices by mishandling them or misusing them, and we don’t have spares, **please pay attention to the details and follow all instructions!**
 
 # Notable issues to avoid
 * Static electricity can permanently damage embedded equipment with only a single wrong touch!
