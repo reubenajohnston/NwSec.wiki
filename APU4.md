@@ -16,6 +16,15 @@
     * M.2 2230 form factor required a special PCIe adapter
 * Shares a [[Custom 12VDC-8A-Power]] setup with the BPI-R64s
 
+APU4C Slots
+-------------------
+
+|     Slot     |    Interfaces    |          Use Cases          |
+| :----------: | :--------------- | :-------------------------- |
+| J15 (mPCIe1) | USB, PCIe        | USB and Wifi modules        |
+| J14 (mPCIe2) | USB, SIM1        | only LTE modules            |
+| J13 (mSATA)  | mSATA, USB, SIM2 | mSATA disks and LTE modules |
+
 # Useful websites
 * [Website](https://www.pcengines.ch/apu4d2.htm) and [HowTo docs](https://pcengines.ch/howto.htm)
 * [Documentation](https://github.com/pcengines/apu2-documentation)
