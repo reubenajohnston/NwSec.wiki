@@ -6,3 +6,5 @@
 * Switch wlan0 to monitor (or back to managed) mode using `$ sudo iwconfig wlan0 mode monitor` (or `$ sudo iwconfig wlan0 mode managed`)
 * Enable wlan0 (or disable) using `$ sudo ifconfig wlan0 up` (or `$ sudo ifconfig wlan0 down`)
 * Scan wifi networks using `$ sudo iwlist wlan0 scan`
+* Connect to a network using:
+    * `$ sudo iwconfig wlan0 essid NETWORK_NAME key s:WIRELESS_KEY`
