@@ -17,6 +17,6 @@
 * Shares a [[Custom 12VDC-8A-Power]] setup with the BPI-R64s
 
 # Useful websites
-* [Website](https://www.pcengines.ch/apu4d2.htm)
+* [Website](https://www.pcengines.ch/apu4d2.htm) and [HowTo docs](https://pcengines.ch/howto.htm)
 * [Documentation](https://github.com/pcengines/apu2-documentation)
 
