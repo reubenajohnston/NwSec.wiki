@@ -18,3 +18,5 @@
 
 # Useful websites
 * [Website](https://www.pcengines.ch/apu4d2.htm)
+* [Documentation](https://github.com/pcengines/apu2-documentation)
+
