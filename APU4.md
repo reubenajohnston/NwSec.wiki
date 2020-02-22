@@ -16,7 +16,7 @@
     * M.2 2230 form factor required a special PCIe adapter
 * Shares a [[Custom 12VDC-8A-Power]] setup with the BPI-R64s
 
-APU4C Slots
+APU4D Slots
 -------------------
 
 |     Slot     |    Interfaces    |          Use Cases          |
