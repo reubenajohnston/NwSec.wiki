@@ -8,3 +8,4 @@
 * Scan wifi networks using `$ sudo iwlist wlan0 scan`
 * Connect to a network using:
     * `$ sudo iwconfig wlan0 essid NETWORK_NAME key s:WIRELESS_KEY`
+    * Request an ip address using `$ sudo dhclient wlan0`
