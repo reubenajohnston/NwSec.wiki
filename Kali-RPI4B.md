@@ -9,6 +9,7 @@
 $ ls
 kali-linux-2020.1-rpi3-nexmon-64.img.xz
 ```
+{:start="3"}
 1. Extract the image
 `$ unxz kali-linux-2020.1-rpi3-nexmon-64.img.xz `
 1. Verify it extracted
@@ -16,6 +17,7 @@ kali-linux-2020.1-rpi3-nexmon-64.img.xz
 $ ls
 kali-linux-2020.1-rpi3-nexmon-64.img
 ```
+{:start="5"}
 1. Plug in your sd-card into the USB reader and attach it to the VM
 1. Identify the block device for your sd-card (SIZE should be close to your SD card size, my sd-card is 64GB and was /dev/sdc)
 ```
@@ -32,6 +34,7 @@ NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
 └─/dev/sdd1   8:49   1  57.8G  0 part /media/kali/TRAVELER1
 /dev/sr0     11:0    1  1024M  0 rom  
 ```
+{:start="7"}
 1. If there are existing logical partitions on your device, delete them using gparted gui
 `$ sudo gparted /dev/sdc`
 1. Write the image to the sd-card using dd
@@ -42,16 +45,19 @@ $ sudo dd if=kali-linux-2020.1-rpi3-nexmon-64.img of=/dev/sdc status=progress
 13671874+0 records out
 6999999488 bytes (7.0 GB, 6.5 GiB) copied, 1449.97 s, 4.8 MB/s
 ```
+{:start="9"}
 1. Mount the first logical partition to edit cmdline.txt and config.txt
 kali@kali:~/Downloads$ sudo mount /dev/sdc1 /mnt
 1. Edit cmdline.txt to contain the following
 ```
 dwc_otg.fiq_fix_enable=2 console=ttyS0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait rootflags=noload net.ifnames=0
 ```
+{:start="11"}
 1. Edit config.txt and add the following line to the end of the file
 ```
 enable_uart=1
 ```
+{:start="12"}
 1. Unmount the first logical partition
 `$ sudo umount /mnt`
 1. Eject the sd-card before you remove it
