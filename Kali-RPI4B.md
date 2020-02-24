@@ -44,9 +44,9 @@
     </code></pre>
 1. Mount the first logical partition to edit cmdline.txt and config.txt
 `$ sudo mount /dev/sdc1 /mnt`
-1. Edit cmdline.txt to contain the following
+1. Edit /mnt/cmdline.txt to contain the following
 `dwc_otg.fiq_fix_enable=2 console=ttyS0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait rootflags=noload net.ifnames=0`
-1. Edit config.txt and add the following line to the end of the file
+1. Edit /mnt/config.txt and add the following line to the end of the file
 `enable_uart=1`
 1. Unmount the first logical partition
 `$ sudo umount /mnt`
