@@ -58,7 +58,7 @@
 1. Insert the sd-card into the RPI4
 1. Power on the RPI4
 1. Wait for the RPI4 to boot and login with `root`, `toor`
-1. Setup networking
+1. Setup networking (see the section below)
 1. Run an update and upgrade sequence
     <pre><code>
     $ sudo apt-get update
