@@ -94,7 +94,7 @@
     pkill wpa_supplicant                                                                                                               
     wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf                                                              
     ip link set dev wlan0 down                                                                                                         
-    ip addr flush dev wlan0                                                                                                            
+    #ip addr flush dev wlan0                                                                                                            
     ip link set dev wlan0 up                                                                                                           
     dhclient -v wlan0
     </code></pre>
