@@ -76,7 +76,7 @@
 # Network setup for WPA2 home network
 1. Generate a skeleton wpa_supplicant.conf for your SSID and WPA2 pre-shared key (PSK)
 `$ wpa_passphrase ssidhere pskhere > /etc/wpa_supplicant/wpa_supplicant.conf`
-1. Edit /etc/wpa_supplicant/wpa_supplicant.conf and add lines for ctrl_interface, update_config, country, key_mgmt, proto, pairwise, and group
+1. Edit /etc/wpa_supplicant/wpa_supplicant.conf and add lines for ctrl_interface, update_config, country, key_mgmt, proto, pairwise, and group; it should look similar to the following
     <pre><code>
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
