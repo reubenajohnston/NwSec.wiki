@@ -109,6 +109,7 @@
 `$ ./nwsetup.sh`
 
 # Network setup for MSSI-LAB
+1. Instructions are identical to above, but have a different wpa_supplicant.conf as described next
 1. Create /etc/wpa_supplicant/wpa_supplicant.conf similar to the following (replace `cooluser` and `supersecret` with your MSSI-LAB credentials)
     <pre><code>
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
