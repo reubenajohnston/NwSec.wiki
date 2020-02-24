@@ -3,7 +3,7 @@
 * Kali [documentation](https://www.kali.org/docs/arm/kali-linux-raspberry-pi)
 
 # Programming instructions
-1. Copy your kili rpi image to the VM and cd into the directory with it
+1. Copy your kali rpi image to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
     <pre><code>
     $ ls
