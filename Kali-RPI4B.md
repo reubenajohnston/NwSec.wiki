@@ -88,14 +88,19 @@
         group=CCMP TKIP
     }
     </code></pre>
+1. Update /etc/network/interfaces by adding these lines
+    <pre><code>
+    auto wlan0
+    iface wlan0 inet dhcp
+    </code></pre>
 1. Create a nwsetup.sh script with the following lines
     <pre><code>
-    pkill dhclient                                                                                                                     
-    pkill wpa_supplicant                                                                                                               
-    wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf                                                              
-    ip link set dev wlan0 down                                                                                                         
-    #ip addr flush dev wlan0                                                                                                            
-    ip link set dev wlan0 up                                                                                                           
+    pkill dhclient
+    pkill wpa_supplicant
+    wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
+    ip link set dev wlan0 down
+    #ip addr flush dev wlan0
+    ip link set dev wlan0 up
     dhclient -v wlan0
     </code></pre>
 1. Make nwsetup.sh executable
