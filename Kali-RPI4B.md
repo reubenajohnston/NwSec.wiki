@@ -1,7 +1,3 @@
-# Useful websites
-* Image [downloads](https://www.offensive-security.com/kali-linux-arm-images)
-* Kali [documentation](https://www.kali.org/docs/arm/kali-linux-raspberry-pi)
-
 # Programming instructions
 1. Copy your kali rpi image to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
@@ -106,3 +102,7 @@
 `$ chmod +x nwsetup.sh`
 1. Run it
 `$ ./nwsetup.sh`
+
+# Useful websites
+* Image [downloads](https://www.offensive-security.com/kali-linux-arm-images)
+* Kali [documentation](https://www.kali.org/docs/arm/kali-linux-raspberry-pi)
