@@ -33,3 +33,4 @@
 * [Website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 * [Documentation](https://github.com/raspberrypi/documentation) on GitHub
 * [Datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0_preliminary.pdf)
+* [Setting up a Raspberry Pi headless](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md)
