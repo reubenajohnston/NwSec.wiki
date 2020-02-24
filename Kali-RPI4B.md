@@ -147,7 +147,7 @@
     vncserver :1
 	</code></pre>
 1. Start it using vncstart.sh (on first run it will ask you to set the password)
-1. Connect to the server using a vncclient running on your Kali VM
+1. Connect to the server using a vncclient running on your Kali VM (need your ip address of the RPI4B and port should be 5901)
 
 # Useful websites
 * Image [downloads](https://www.offensive-security.com/kali-linux-arm-images)
