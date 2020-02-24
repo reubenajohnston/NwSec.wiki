@@ -108,9 +108,27 @@
 1. Run it
 `$ ./nwsetup.sh`
 
+# Network setup for MSSI-LAB
+1. Create /etc/wpa_supplicant/wpa_supplicant.conf similar to the following (replace `cooluser` and `supersecret` with your MSSI-LAB credentials)
+    <pre><code>
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
+    country=US
+    
+    network={
+        ssid="MSSI-LAB"
+        identity="cooluser"
+        password="supersecret"
+        key_mgmt=WPA-EAP
+        eap=PEAP
+        phase1="peapver=0"
+        phase2="auth=MSCHAPV2"
+    }
+    </code></pre>
+
 # Tightvncserver setup
 1. Install the dependencies
-`# apt-get install tightvncserver xrdp`
+`# apt-get install tightvncserver`
 1. Create .vnc/xstartup with the following contents:
     <pre><code>
     #!/bin/sh
