@@ -5,20 +5,20 @@
 # Programming instructions
 1. Copy your kili rpi image to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
-    <pre><code>
+```
 $ ls
 kali-linux-2020.1-rpi3-nexmon-64.img.xz
-</code></pre>
+```
 1. Extract the image
 `$ unxz kali-linux-2020.1-rpi3-nexmon-64.img.xz `
 1. Verify it extracted
-    <pre><code>
+```
 $ ls
 kali-linux-2020.1-rpi3-nexmon-64.img
-</code></pre>
+```
 1. Plug in your sd-card into the USB reader and attach it to the VM
 1. Identify the block device for your sd-card (SIZE should be close to your SD card size, my sd-card is 64GB and was /dev/sdc)
-    <pre><code>
+```
 $ lsblk -p
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
 /dev/sda      8:0    0    50G  0 disk 
@@ -31,27 +31,27 @@ NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINT
 /dev/sdd      8:48   1  57.8G  0 disk 
 └─/dev/sdd1   8:49   1  57.8G  0 part /media/kali/TRAVELER1
 /dev/sr0     11:0    1  1024M  0 rom  
-</code></pre>
+```
 1. If there are existing logical partitions on your device, delete them using gparted gui
 `$ sudo gparted /dev/sdc`
 1. Write the image to the sd-card using dd
-    <pre><code>
+```
 $ sudo dd if=kali-linux-2020.1-rpi3-nexmon-64.img of=/dev/sdc status=progress
 6995849728 bytes (7.0 GB, 6.5 GiB) copied, 1446 s, 4.8 MB/s
 13671874+0 records in
 13671874+0 records out
 6999999488 bytes (7.0 GB, 6.5 GiB) copied, 1449.97 s, 4.8 MB/s
-</code></pre>
+```
 1. Mount the first logical partition to edit cmdline.txt and config.txt
 kali@kali:~/Downloads$ sudo mount /dev/sdc1 /mnt
 1. Edit cmdline.txt to contain the following
-    <pre><code>
+```
 dwc_otg.fiq_fix_enable=2 console=ttyS0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait rootflags=noload net.ifnames=0
-</code></pre>
+```
 1. Edit config.txt and add the following line to the end of the file
-    <pre><code>
+```
 enable_uart=1
-</code></pre>
+```
 1. Unmount the first logical partition
 `$ sudo umount /mnt`
 1. Eject the sd-card before you remove it
@@ -64,10 +64,10 @@ enable_uart=1
 1. Wait for the RPI4 to boot and login with `root`, `toor`
 1. Setup networking
 1. Run an update and upgrade sequence
-    <pre><code>
+```
 $ sudo apt-get update
 $ sudo apt-get upgrade -y
-</code></pre>
+```
 1. Install openssh-server
 `$ sudo apt-get install openssh-server`
 1. Start the server
@@ -81,7 +81,7 @@ $ sudo apt-get upgrade -y
 1. Generate a skeleton wpa_supplicant.conf for your SSID and WPA2 pre-shared key (PSK)
 `$ wpa_passphrase ssidhere pskhere > /etc/wpa_supplicant/wpa_supplicant.conf`
 1. Edit /etc/wpa_supplicant/wpa_supplicant.conf and add lines for ctrl_interface, update_config, country, key_mgmt, proto, pairwise, and group
-    <pre><code>
+```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 country=US
@@ -95,9 +95,9 @@ network={
         pairwise=CCMP TKIP
         group=CCMP TKIP
 }
-</code></pre>
+```
 1. Create a nwsetup.sh script with the following lines
-    <pre><code>
+```
 pkill dhclient                                                                                                                     
 pkill wpa_supplicant                                                                                                               
 wpa_supplicant -B -i wlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf                                                              
@@ -105,7 +105,7 @@ ip link set dev wlan0 down
 ip addr flush dev wlan0                                                                                                            
 ip link set dev wlan0 up                                                                                                           
 dhclient -v wlan0
-</code></pre>
+```
 1. Make nwsetup.sh executable
 `$ chmod +x nwsetup.sh`
 1. Run it
