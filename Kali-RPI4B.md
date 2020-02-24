@@ -108,6 +108,28 @@
 1. Run it
 `$ ./nwsetup.sh`
 
+# Tightvncserver setup
+1. Install the dependencies
+`# apt-get install tightvncserver xrdp`
+1. Create .vnc/xstartup with the following contents:
+    <pre><code>
+    #!/bin/sh
+    set -xv
+    
+    xrdb $HOME/.Xresources
+    xsetroot -solid grey
+    # Fix to make GNOME work
+    export XKL_XMODMAP_DISABLE=1
+    /etc/X11/Xsession /usr/bin/startxfce4
+    vncconfig -iconic &
+    </code></pre>
+1. Create vncstart.sh startup script with the following contents:
+    <pre><code>
+    vncserver :1
+	</code></pre>
+1. Start it using vncstart.sh (on first run it will ask you to set the password)
+1. Connect to the server using a vncclient running on your Kali VM
+
 # Useful websites
 * Image [downloads](https://www.offensive-security.com/kali-linux-arm-images)
 * Kali [documentation](https://www.kali.org/docs/arm/kali-linux-raspberry-pi)
