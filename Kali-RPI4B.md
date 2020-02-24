@@ -127,6 +127,12 @@
     }
     </code></pre>
 
+# sshd server setup
+1. Install the dependencies
+`# apt-get install openssh-server`
+1. Start the sshd service
+`# systemctl start sshd`
+
 # Tightvncserver setup
 1. Install the dependencies
 `# apt-get install tightvncserver`
