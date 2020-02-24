@@ -52,7 +52,7 @@
 `$ sudo umount /mnt`
 1. Eject the sd-card before you remove it
 `$ sudo eject /dev/sdc`
-1. Attach the FTDI-USB-Serial cable to your RPI4's UART0 and attach the USB to your PC (see https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B); attach the device to your VM and it should be /dev/ttyUSB0
+1. Attach the FTDI-USB-Serial cable to your RPI4's UART0 and attach the USB to your PC (see https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B for wiring); attach the device to your VM and it should be /dev/ttyUSB0
 1. Open minicom on /dev/ttyUSB0; Settings should be 115200,8N1,No,No
 `$ sudo minicom -D /dev/ttyUSB0`
 1. Insert the sd-card into the RPI4
