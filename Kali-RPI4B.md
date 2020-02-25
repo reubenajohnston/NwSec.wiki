@@ -83,9 +83,6 @@
         #psk="pskhere"
         psk=FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF		
         key_mgmt=WPA-PSK
-        proto=RSN WPA
-        pairwise=CCMP TKIP
-        group=CCMP TKIP
     }
     </code></pre>
 1. Update /etc/network/interfaces by adding these lines
