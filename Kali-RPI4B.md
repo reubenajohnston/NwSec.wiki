@@ -69,7 +69,7 @@
 1. From your Kali VM, SSH into the RPI4 using its ip address
 `$ ssh root@ipaddressofpihere`
 
-# Network setup for WPA2 with pre-shared key (PSK) authentication (e.g., for a home wifi network)
+# Network setup for WPA2 with pre-shared key (PSK) authentication (e.g., for a home wifi network or when using a wireless hotspot from your smartphone)
 1. Generate a skeleton wpa_supplicant.conf for your SSID and WPA2 pre-shared key (PSK)
 `$ wpa_passphrase ssidhere pskhere > /etc/wpa_supplicant/wpa_supplicant.conf`
 1. Edit /etc/wpa_supplicant/wpa_supplicant.conf and add lines for ctrl_interface, update_config, country, key_mgmt, proto, pairwise, and group; it should look similar to the following
