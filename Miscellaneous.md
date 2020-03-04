@@ -12,7 +12,7 @@
     * Request an ip address using `$ sudo dhclient wlan0`
 # Simple USB-ethernet adapter setup for local network and bridging
 1. `$ apt-get install bridge-utils`
-1. edit `/etc/network/interfaces` (eth0 needs to be on a network with DHCP, e.g., mssi-lab or your home router)
+1. edit `/etc/network/interfaces` (eth0 needs to be on a network with DHCP and will be bridged with eth2, e.g., mssi-lab or your home router; eth1 will connect to 192.168.1.0/24 network)
     <pre><code>
     # This file describes the network interfaces available on your system
     # and how to activate them. For more information, see interfaces(5).
