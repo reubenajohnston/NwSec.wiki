@@ -25,22 +25,22 @@
     auto lo br0
     iface lo inet loopback
 
-	# Bridging eth0 with eth2
+    # Bridging eth0 with eth2
     iface eth0 inet manual
 
-	# Using eth1 for static connection to 192.168.1.0/24
+    # Using eth1 for static connection to 192.168.1.0/24
     allow-hotplug eth1
     iface eth1 inet static
-    hwaddress ether D8:EB:97:B3:AC:0D
+    hwaddress ether BA:BE:BA:BE:BA:BE
     address 192.168.1.2
     netmask 255.255.255.0
 
-	# Bridging eth2 with eth0
+    # Bridging eth2 with eth0
     allow-hotplug eth2
     iface eth2 inet manual
-    hwaddress ether D8:EB:97:B6:93:17
+    hwaddress ether DE:CA:FB:AD:BE:EF
 	
-	# Declare the bridge
+    # Declare the bridge
     iface br0 inet dhcp
     bridge_ports eth0 eth2	
 
