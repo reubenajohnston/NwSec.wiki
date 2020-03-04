@@ -47,5 +47,4 @@
     </code></pre>
 1. show current routes `# ip route show`
 1. add a new route `# ip route add 192.168.1.0/24 dev eth1 proto kernel scope link src 192.168.1.2 metric 100`
-1. add a new route `# ip route add 0.0.0.0/24 dev eth2 proto kernel scope link src 0.0.0.0 metric 100`
 1. restart the networking service `# systemctl restart networking`
