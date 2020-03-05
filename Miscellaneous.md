@@ -12,7 +12,9 @@
     * Request an ip address using `$ sudo dhclient wlan0`
 # Simple USB-ethernet adapter setup for local network and bridging
 1. `$ apt-get install bridge-utils`
-1. edit `/etc/network/interfaces` (eth0 needs to be on a network with DHCP and will be bridged with eth2, e.g., mssi-lab or your home router; eth1 will connect to 192.168.1.0/24 network)
+1. edit `/etc/network/interfaces`
+    * This example has eth0 setup with NAT on the host (host network connection (ethernet or wifi) is connected to a network with DHCP server), and two USB to ethernet adapters connected to the VM
+    * This code bridges eth0 to eth2 (so any connections on eth2 will be configured by DHCP and statically sets up eth1 to connect to 192.168.1.0/24 network addresses (e.g., for attaching to apu4 router directly)
     <pre><code>
     # This file describes the network interfaces available on your system
     # and how to activate them. For more information, see interfaces(5).
