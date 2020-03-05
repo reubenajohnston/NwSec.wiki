@@ -2,15 +2,13 @@
 1. Download and copy this [latest kali rpi image](https://images.offensive-security.com/arm-images/kali-linux-2020.1-rpi3-nexmon-64.img.xz) to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
     <pre><code>
-    $ ls
-    kali-linux-2020.1-rpi3-nexmon-64.img.xz
+    $ ls kali-linux-2020.1-rpi3-nexmon-64.img.xz
     </code></pre>
 1. Extract the image
 `$ unxz kali-linux-2020.1-rpi3-nexmon-64.img.xz `
 1. Verify it extracted
     <pre><code>
-    $ ls
-    kali-linux-2020.1-rpi3-nexmon-64.img
+    $ ls kali-linux-2020.1-rpi3-nexmon-64.img
     </code></pre>
 1. Plug in your sd-card into the USB reader and attach it to the VM
 1. Identify the block device for your sd-card (SIZE should be close to your SD card size, my sd-card is 64GB and was /dev/sdc)
