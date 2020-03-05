@@ -129,6 +129,7 @@ E.g., for a home wifi network or when using a wireless hotspot from your smartph
 `# apt-get install openssh-server`
 1. Start the sshd service
 `# systemctl start sshd`
+Once you have sshd up, identify the ip address for your RPI4B and exit out of minicom.  Then, ssh in to the RPI4B (as this is better than using minicom).  Also, once sshd is up, you can use `scp` to copy files back and forth between your VM and the RPI4B.  E.g., `$ scp root@192.168.1.1:~/hello .` or `$ scp hello root@192.168.1.1:~/.`
 
 # Tightvncserver setup
 1. Install the dependencies
