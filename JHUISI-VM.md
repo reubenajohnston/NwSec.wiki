@@ -25,19 +25,19 @@
 * `# apt-get upgrade`
 * Install terminator `# apt-get install terminator`
 <br/><img src="https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png" width="100"><br/>
+* Safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * Install minicom using `# apt-get install minicom`
 * Install gparted using `# apt-get install gparted`
 * Install [[tftp]] server using `# apt-get install tftpd-hpa`
 * Install Docker as described by [[Docker-On-Kali]]
 * Snapshot your VM and name it "clean install"
-* `# adduser --home /home/REPLACEME REPLACEME`
-* Add the following line to `/etc/sudoers` using vi
-<pre><code>
-REPLACEME ALL=(ALL:ALL) ALL
-</code></pre>
+* Create a user:
+    * `$ useradd -m REPLACEME`
+    * `$ passwd REPLACEME`
+    * `$ usermod -aG sudo REPLACEME` (gives sudo privileges)
+    * `$ usermod -aG dialout REPLACEME` (allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices)
+    * `$ usermod -s /bin/bash REPLACEME`
 * Logout and log back in as your new user
-* Add your user to the `dialout` group using `$ usermod -a -G dialout REPLACEME`
-    * This allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices
 * Disable sreen locker and power saver settings (it's a VM, let host OS do this)
     * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
     * Configure Settings, Power Manager
