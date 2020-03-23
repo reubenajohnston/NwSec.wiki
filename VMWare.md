@@ -14,3 +14,7 @@
     * Specify USB compatibility 3.0 for the guest VM USB controller (see `Configuring the USB Controller and Connecting USB Devices` of Workstation or `Configuring a USB Controller` of Fusion user guide linked above)
     * Descriptions for adding USB devices are also in the user guides (see `Connecting USB Devices to Virtual Machines
 ` of Workstation or `Connect and Disconnect USB Devices` of Fusion user guide linked above)
+* When using multiple USB serial devices, it is not straightforward to have their settings persist; this process assumes a Windows 10 Host OS running VMware Workstation 15 and supports persistently naming of 4 USB-serial devices
+    * Use Windows Device manager to specify COM port settings for each USB-serial device (in port settings->bits per second/data bits/parity/stop bits/flow control and in advanced port settings->COM port number)
+    * In your Guest VM, create Serial port hardware devices for each and specify `Use physical serial port` and select the desired COMX port
+    * The device mapping is: `Serial Port - /dev/ttyS0`, `Serial Port 2 - /dev/ttyS1`, `Serial Port 3 - /dev/ttyS2`, `Serial Port 4 - /dev/ttyS3`
