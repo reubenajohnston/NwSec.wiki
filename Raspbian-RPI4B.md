@@ -29,7 +29,7 @@ Raspberry Pi 4 Model B Rev 1.2
 �│                                                                               �│
 �└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─|          
 </code></pre>
-# select `5 Interfacing Options`
+* select `5 Interfacing Options`
 <pre><code>
 �┌�─�─�─�─�─�─�┤ Raspberry Pi Software Configuration Tool (raspi-config) �──┐
 �│                                                                               �│
