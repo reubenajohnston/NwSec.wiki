@@ -10,7 +10,7 @@
 * Enable vncserver using: `$ sudo raspi-config`
 <pre><code>
 Raspberry Pi 4 Model B Rev 1.2
-�┌�─�─�─�─�─�─�─�─�─�┤ Raspberry Pi Software Configuration Tool (raspi-config) �├�─�─�─�─�─�─�─�─�─�─�┐
+�┌�─�─�─�─�─�─�┤ Raspberry Pi Software Configuration Tool (raspi-config) �──┐
 �│                                                                               �│
 �│  1 Change User Password Change password for the 'pi' user                    �│
 �│  2 Network Options       Configure network settings                           �│
@@ -27,11 +27,11 @@ Raspberry Pi 4 Model B Rev 1.2
 �│                                                                               �│
 �│                      <Select>                     <Finish>                    �│
 �│                                                                               �│
-�└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�          
+�└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─|          
 </code></pre>
 # select `5 Interfacing Options`
 <pre><code>
-�┌�─�─�─�─�─�─�─�─�─�┤ Raspberry Pi Software Configuration Tool (raspi-config) �├�─�─�─�─�─�─�─�─�─�─�┐
+�┌�─�─�─�─�─�─�┤ Raspberry Pi Software Configuration Tool (raspi-config) �──┐
 �│                                                                               �│
 �│  P1 Camera      Enable/Disable connection to the Raspberry Pi Camera         �│
 �│  P2 SSH          Enable/Disable remote command line access to your Pi using   �│
@@ -48,11 +48,11 @@ Raspberry Pi 4 Model B Rev 1.2
 �│                                                                               �│
 �│                      <Select>                     <Back>                      �│
 �│                                                                               �│
-�└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�                      
+�└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─|                      
 </code></pre>
 # select `P3 VNC`
 <pre><code>
-         �┌�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─                                                ┐
+          �┌�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─┐
           �│                                                           �│
           �│ Would you like the VNC Server to be enabled?              �│
           �│                                                           �│
@@ -71,11 +71,11 @@ Raspberry Pi 4 Model B Rev 1.2
           �│                                                           �│
           �│                <Yes>                  <No>                �│
           �│                                                           �│
-          �└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─                      
+          └�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�|                      
 </code></pre>
 # select `Yes`
 <pre><code>
-          �┌�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─                                                ┐
+          �┌�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�────┐
           �│                                                           �│
           �│ The VNC Server is enabled                                 �│
           �│                                                           �│
@@ -94,7 +94,7 @@ Raspberry Pi 4 Model B Rev 1.2
           �│                                                           �│
           �│                           <Ok>                            �│
           �│                                                           �│
-          �└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─             
+          �└�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─�─|             
 </code></pre>
 * connect to the network and get the ip address
 * to determine the port that it is running on, use `$ sudo netstat -plnt`
