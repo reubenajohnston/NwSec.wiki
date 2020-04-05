@@ -18,3 +18,4 @@ framebuffer_height=720
     * [Configuration](https://learn.adafruit.com/adafruit-5-800x480-tft-hdmi-monitor-touchscreen-backpack/raspberry-pi-config)
 * A design for a desktop stand is [here](https://www.thingiverse.com/thing:1335430)
     * Fabricate it using [treatstock](https://www.treatstock.com)
+* Thin HDMI cables are highly recommended.  This one on [Amazon](https://www.amazon.com/Nanosecond-Super-Extreme-Speed-Cable/dp/B00LEELPTG) is excellent.
