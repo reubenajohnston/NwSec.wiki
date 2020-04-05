@@ -1,0 +1,20 @@
+# Adafruit 5" display backpack
+The Adafruit 5" display backpack works well with the RPI-4B.  Here are some configuration tips.
+* add these lines to /boot/config.txt
+<pre><code>
+hdmi_group=2
+hdmi_mode=87
+hdmi_cvt=800 480 60 6 0 0 0
+hdmi_drive=1
+</code></pre>
+* uncomment these lines in /boot/config.txt
+<pre><code>
+framebuffer_width=1280
+framebuffer_height=720
+</code></pre>
+
+# Useful websites
+* Adafruit [website](https://www.adafruit.com/product/2232) for product
+    * [Configuration](https://learn.adafruit.com/adafruit-5-800x480-tft-hdmi-monitor-touchscreen-backpack/raspberry-pi-config)
+* A desktop stand for the monitor that can be 3d-printed is [here](https://www.thingiverse.com/thing:1335430)
+    * Fabricate it using [treatstock](https://www.treatstock.com)
