@@ -3,4 +3,5 @@
 * Install on kali using: `$ sudo apt-get install suricata`
 * Basic [configuration](https://redmine.openinfosecfoundation.org/projects/suricata/wiki/Basic_Setup)
 * Logstash [configuration](https://redmine.openinfosecfoundation.org/projects/suricata/wiki/_Logstash_Kibana_and_Suricata_JSON_output)
+* Source on [GitHub](https://github.com/OISF/suricata)
 
