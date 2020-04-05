@@ -5,3 +5,5 @@
 * Logstash [configuration](https://redmine.openinfosecfoundation.org/projects/suricata/wiki/_Logstash_Kibana_and_Suricata_JSON_output)
 * Source code repository on [GitHub](https://github.com/OISF/suricata)
 
+# Useful websites
+* https://learning.oreilly.com/videos/understanding-intrusion-detection/9781491962701
