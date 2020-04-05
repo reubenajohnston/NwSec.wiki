@@ -6,3 +6,4 @@
 
 # Useful websites
 * https://help.ubuntu.com/lts/serverguide/kerberos.html
+* https://help.ubuntu.com/community/Kerberos
