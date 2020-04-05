@@ -16,5 +16,5 @@ framebuffer_height=720
 # Useful websites
 * Adafruit [website](https://www.adafruit.com/product/2232) for product
     * [Configuration](https://learn.adafruit.com/adafruit-5-800x480-tft-hdmi-monitor-touchscreen-backpack/raspberry-pi-config)
-* A desktop stand for the monitor that can be 3d-printed is [here](https://www.thingiverse.com/thing:1335430)
+* A design for a desktop stand is [here](https://www.thingiverse.com/thing:1335430)
     * Fabricate it using [treatstock](https://www.treatstock.com)
