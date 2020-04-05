@@ -20,7 +20,10 @@
 # sysctl -w vm.max_map_count=262144
 # docker run -p 5601:5601 -p 9200:9200 -p 5044:5044 -it --name elk sebp/elk
 </code></pre>
+<pre><code>
 edit /etc/sysctl.conf (to persist vm.max_map_count over reboot)
 vm.max_map_count=262144
-
-http://localhost:5601 - kibana webserver
+</code></pre>
+* https://www.youtube.com/watch?v=U8Iq4vm2Ekk - running elk stack in docker containers
+* https://github.com/justmeandopensource/elk/tree/master/docker
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html
