@@ -1,6 +1,9 @@
 # Adafruit 5" display backpack
 The Adafruit 5" display backpack works well with the RPI-4B.  Here are some configuration tips.
-* add these lines to /boot/config.txt
+NOOBS/Lakka/Raspbian all use the same settings for boot (see [here](http://www.raspberrypi.org/documentation/configuration/config-txt.md))
+* NOOBS: In Raspbian, mount partition mmcblk0p1 and create a file config.txt in it that contains the lines below
+* Lakka: In Raspbian, edit the file /media/pi/System/config.txt and add the lines below
+* Raspbian: Edit the file /boot/config.txt and add the lines below
 <pre><code>
 hdmi_group=2
 hdmi_mode=87
@@ -12,10 +15,6 @@ hdmi_drive=1
 framebuffer_width=1280
 framebuffer_height=720
 </code></pre>
-* NOOBS/Lakka/Raspbian all use the same settings for boot (see [here](http://www.raspberrypi.org/documentation/configuration/config-txt.md))
-    * NOOBS: In Raspbian, mount partition mmcblk0p1 and create a file config.txt in it
-    * Lakka: In Raspbian, edit the file /media/pi/System/config.txt
-    * Raspbian: Edit the file /boot/config.txt
 
 # Useful websites
 * Adafruit [website](https://www.adafruit.com/product/2232) for product
