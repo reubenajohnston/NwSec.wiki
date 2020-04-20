@@ -27,5 +27,46 @@
 * USB flash drive (APU4s specifically need Kingston DataTraveler 100 G3 series)
 * 6 Port USB Charging Station (for powering the RPI4Bs)
 * [[Custom 12VDC-8A-Power]] setup shared between the APU4s and the BPI-R64s
+# Addresses
+* NS-UBNT18LTS-OVPN
+  * External Network:
+    * FQDN: netsec.isi.jhu.edu
+    * IP: 128.220.249.5/28	
+    * GW: 128.220.249.1
+  * Internal Network:
+    * FQDN: ovpn.netsec.isi.jhu.edu
+    * Name: ovpn
+    * IP: 172.16.0.1
+* NS-UBNT18LTS-WWWDMZ
+  * External Network:
+    * FQDN: netsec.isi.jhu.edu
+    * IP: 128.220.249.6/28
+    * GW: 128.220.249.1
+    * DNS: 127.0.0.53
+    * SM: 128.220.249.0/28
+* NS-UBNT18LTS-DHCP
+  * Internal Network:
+    * FQDN: dhcp.netsec.isi.jhu.edu
+    * Name: dhcp
+    * IP: 172.16.0.5
+* NS-UBNT18LTS-DNS
+  * Internal Network:
+    * FQDN: dns.netsec.isi.jhu.edu
+    * Name: dns
+    * IP: 172.16.0.10
+* NS-UBNT18LTS-CA
+  * Internal Network:
+    * FQDN: ca.netsec.isi.jhu.edu
+    * Name: ca
+    * IP: 172.16.0.15
+* NS-DEB-SELKSDMZ
+  * External Network:
+    * FQDN: netsec.isi.jhu.edu
+    * IP: 128.220.249.14/28
+    * GW: 128.220.249.1
+    * DNS: 127.0.0.53
+    * SM: 128.220.249.0/28
+  * Internal Network:
+    * IP: 172.16.0.162
 
 
