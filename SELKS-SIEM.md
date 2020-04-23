@@ -24,18 +24,18 @@
 1. Upgrade SELKS by running: `$ sudo selks-upgrade_stamus`
 1. Setup Moloch/Geoip (see details [here](https://molo.ch/faq#maxmind and [here](https://github.com/maxmind/geoipupdate))
 1. Once [geoipupdate](https://github.com/maxmind/geoipupdate) is installed and licensed, run: `$ sudo selks-molochdb-init-setup_stamus`
-1. `/etc/kibana/kibana.yml`
+1. Add the lines below to: `/etc/kibana/kibana.yml`
     <pre><code>
     server.host: "172.16.0.20"
     elasticsearch.ssl.verificationMode: none
     </code></pre>
-1. `/etc/logstash/logstash.yml`
+1. Add the lines below to: `/etc/logstash/logstash.yml`
     <pre><code>
     modules:
         - name: netflow
           var.input.udp.port: 2055
     </code></pre>
-1. `/etc/logstash/conf.d/logstash-netflow.conf `
+1. Insert the contents below into a new file: `/etc/logstash/conf.d/logstash-netflow.conf `
     <pre><code>
     input {
       udp {
