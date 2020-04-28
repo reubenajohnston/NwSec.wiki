@@ -17,3 +17,25 @@
 * Use parted to resize the root file system to the available remaining size of the mSATA drive
 * Reboot the APU4
 # Build OpenWrt
+* See the Dockerfile in the repo
+# Setup OpenWrt
+1. Install softflowd using `$ opkg install softflowd`
+1. Edit `/etc/config/softflowd`:
+    <pre><code>
+    config softflowd
+	option enabled        '1'
+	option interface      'tap0'
+	option pcap_file      ''
+	option timeout        'maxlife=60'
+	option max_flows      '8192'
+	option host_port      '172.16.0.20:2055'
+	option pid_file       '/var/run/softflowd.pid'
+	option control_socket '/var/run/softflowd.ctl'
+	option export_version '5'
+	option hoplimit       ''
+	option tracking_level 'full'
+	option track_ipv6     '0'
+	option sampling_rate  '5'
+    </code></pre>
+1. Start the service: `$ /etc/init.d/softflowd start`
+1. Check whether it is running by looking for softflowd in results from `ps`
