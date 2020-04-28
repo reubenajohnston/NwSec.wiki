@@ -38,9 +38,9 @@
     modules:
       - name: netflow
         var.input.udp.port: 2055
-        var.elasticsearch.hosts: "http://localhost:9200"
+        var.elasticsearch.hosts: "http://172.16.0.20:9200"
         var.elasticsearch.ssl.enabled: false
-        var.kibana.host: "localhost:5601"
+        var.kibana.host: "172.16.0.20:5601"
         var.kibana.scheme: http
         var.kibana.ssl.enabled: false
         var.kibana.ssl.verification_mode: disable
