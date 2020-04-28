@@ -20,9 +20,13 @@
 # Installation
 1. Download the SELKS, Debian-based *.iso [here](https://www.stamus-networks.com/scirius-open-source) and install it in a VM
 1. Setup networking in the VM
+1. `$ sudo apt-get update`
 1. Read the instructions [here](https://github.com/StamusNetworks/SELKS/wiki/First-time-setup) and run: `$ sudo selks-first-time-setup_stamus.sh script
 1. Upgrade SELKS by running: `$ sudo selks-upgrade_stamus`
+1. `$ sudo apt-get install openssh-server`
 1. Setup Moloch/Geoip (see details [here](https://molo.ch/faq#maxmind and [here](https://github.com/maxmind/geoipupdate))
+    * `$ sudo dpkg -i geoipupdate_4.3.0_linux_amd64.deb`
+    * `$ sudo cp GeoIP.conf /etc/.`
 1. Once [geoipupdate](https://github.com/maxmind/geoipupdate) is installed and licensed, run: `$ sudo selks-molochdb-init-setup_stamus`
 1. Add the lines below to: `/etc/kibana/kibana.yml`
     <pre><code>
@@ -32,28 +36,55 @@
 1. Add the lines below to: `/etc/logstash/logstash.yml`
     <pre><code>
     modules:
-        - name: netflow
-          var.input.udp.port: 2055
+      - name: netflow
+        var.input.udp.port: 2055
+        var.elasticsearch.hosts: "http://localhost:9200"
+        var.elasticsearch.ssl.enabled: false
+        var.kibana.host: "localhost:5601"
+        var.kibana.scheme: http
+        var.kibana.ssl.enabled: false
+        var.kibana.ssl.verification_mode: disable
     </code></pre>
-1. Insert the contents below into a new file: `/etc/logstash/conf.d/logstash-netflow.conf `
+1. Add the missing lines below to: `/etc/logstash/conf.d/logstash.conf`
     <pre><code>
     input {
+      file { 
+        path => ["/var/log/suricata/*.json"]
+        #sincedb_path => ["/var/lib/logstash/"]
+        sincedb_path => ["/var/cache/logstash/sincedbs/since.db"]
+        codec =>   json 
+        type => "SELKS" 
+      }
       udp {
         port => 2055
         codec => netflow
+        type => "netflow"
       }
     }
 
     output {
-      if ( [type]=="netflow" ) {
-        elasticsearch {
-          index => "logstash-netflow-%{host}-%{+YYYY.MM.dd}"
-          host => "localhost"
+      if [event_type] and [event_type] != 'stats' {
+        if [type] == "netflow" {
+          elasticsearch {
+            hosts => "127.0.0.1"
+            index => "logstash-netflow-%{event_type}-%{+YYYY.MM.dd}"
+            template_overwrite => true
+            template => "/etc/logstash/elasticsearch6-template.json"
+          }
+        } else {
+          elasticsearch {
+            hosts => "127.0.0.1"
+            index => "logstash-%{event_type}-%{+YYYY.MM.dd}"
+            template_overwrite => true
+            template => "/etc/logstash/elasticsearch6-template.json"
+          }
         }
       } else {
         elasticsearch {
-          index => "logstash-%{type}-%{+YYYY.MM.dd}"
-	  host => "localhost"
+          hosts => "127.0.0.1"
+          index => "logstash-%{+YYYY.MM.dd}"
+          template_overwrite => true
+          template => "/etc/logstash/elasticsearch6-template.json"
         }
       }
     }
