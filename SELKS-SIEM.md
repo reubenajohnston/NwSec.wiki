@@ -89,6 +89,7 @@
       }
     }
     </code></pre>
+1. Setup logstash: `$ sudo /usr/share/logstash/bin/logstash --setup --path.settings /etc/logstash`
 1. Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
 # Useful links
 * https://github.com/StamusNetworks/SELKS
