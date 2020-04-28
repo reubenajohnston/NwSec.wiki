@@ -89,7 +89,7 @@
       }
     }
     </code></pre>
-
+1. Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
 # Useful links
 * https://github.com/StamusNetworks/SELKS
 * https://molo.ch/faq#maxmind
