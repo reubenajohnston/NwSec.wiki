@@ -22,16 +22,21 @@
 1. Setup networking in the VM
 1. `$ sudo apt-get update`
 1. Read the instructions [here](https://github.com/StamusNetworks/SELKS/wiki/First-time-setup) and run: `$ sudo selks-first-time-setup_stamus.sh script
-1. Upgrade SELKS by running: `$ sudo selks-upgrade_stamus`
-1. `$ sudo apt-get install openssh-server`
 1. Setup Moloch/Geoip (see details [here](https://molo.ch/faq#maxmind and [here](https://github.com/maxmind/geoipupdate))
     * `$ sudo dpkg -i geoipupdate_4.3.0_linux_amd64.deb`
     * `$ sudo cp GeoIP.conf /etc/.`
 1. Once [geoipupdate](https://github.com/maxmind/geoipupdate) is installed and licensed, run: `$ sudo selks-molochdb-init-setup_stamus`
+1. Upgrade SELKS by running: `$ sudo selks-upgrade_stamus`
 1. Add the lines below to: `/etc/kibana/kibana.yml`
     <pre><code>
-    server.host: "172.16.0.20"
+    server.host: "0.0.0.0"
+    server.port: 5601
     elasticsearch.ssl.verificationMode: none
+    </code></pre>
+1. Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
+    <pre><code>
+    network.host: "0.0.0.0"
+    http.port: 9200
     </code></pre>
 1. Add the lines below to: `/etc/logstash/logstash.yml`
     <pre><code>
@@ -89,7 +94,7 @@
       }
     }
     </code></pre>
-1. Setup logstash: `$ sudo /usr/share/logstash/bin/logstash --setup --path.settings /etc/logstash`
+1. Setup logstash: `$ cd /usr/share/logstash && sudo bin/logstash --setup --path.settings /etc/logstash -e`
 1. From Kibana web interface, select Monitoring and enable monitoring
 1. Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
 # Useful links
