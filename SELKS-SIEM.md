@@ -97,6 +97,20 @@
 1. Setup logstash: `$ cd /usr/share/logstash && sudo bin/logstash --setup --path.settings /etc/logstash -e`
 1. From Kibana web interface, select Monitoring and enable monitoring
 1. Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
+
+# Packetbeat
+
+# Metricbeat
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.8.8-amd64.deb`
+1. `$ sudo dpkg -i metricbeat-6.8.8-amd64.deb`
+1. `$ cat /usr/share/metricbeat/README.md`
+1. `$ edit /etc/metricbeat/metricbeat.yml`
+1. in `/etc/metricbeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
+1. cd into `/usr/share/metricbeat`
+1. `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
+
+# Filebeat
+
 # Useful links
 * https://github.com/StamusNetworks/SELKS
 * https://molo.ch/faq#maxmind
