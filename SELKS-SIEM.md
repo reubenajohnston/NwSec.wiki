@@ -104,7 +104,14 @@
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.8.8-amd64.deb`
 1. `$ sudo dpkg -i metricbeat-6.8.8-amd64.deb`
 1. `$ cat /usr/share/metricbeat/README.md`
-1. `$ edit /etc/metricbeat/metricbeat.yml`
+1. Add the lines below to: `$ edit /etc/metricbeat/metricbeat.yml`
+    <pre><code>
+    setup.kibana:
+      host: "http://128.220.249.14:5601"
+
+    output.elasticsearch:
+      hosts: ["128.220.249.14:9200"]
+    </code></pre>
 1. in `/etc/metricbeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
 1. cd into `/usr/share/metricbeat`
 1. `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
