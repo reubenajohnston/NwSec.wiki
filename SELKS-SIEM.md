@@ -99,12 +99,25 @@
 1. Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
 
 # Packetbeat
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/packetbeat/packetbeat-6.8.8-amd64.deb`
+1. `$ sudo dpkg -i packetbeat-6.8.8-amd64.deb`
+1. `$ cat /usr/share/packetbeat/README.md`
+1. Add the lines below to: `/etc/packetbeat/packetbeat.yml`
+    <pre><code>
+    setup.kibana:
+      host: "http://172.16.0.20:5601"
+
+    output.elasticsearch:
+      hosts: ["172.16.0.20:9200"]
+    </code></pre>
+1.  cd into `/usr/share/packetbeat`
+1. `$ sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
 
 # Metricbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.8.8-amd64.deb`
 1. `$ sudo dpkg -i metricbeat-6.8.8-amd64.deb`
 1. `$ cat /usr/share/metricbeat/README.md`
-1. Add the lines below to: `$ edit /etc/metricbeat/metricbeat.yml`
+1. Add the lines below to: `/etc/metricbeat/metricbeat.yml`
     <pre><code>
     setup.kibana:
       host: "http://128.220.249.14:5601"
@@ -117,6 +130,20 @@
 1. `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
 
 # Filebeat
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-6.8.8-amd64.deb`
+1. `$ sudo dpkg -i filebeat-6.8.8-amd64.deb`
+1. `$ cat /usr/share/filebeat/README.md`
+1. Add the lines below to: `/etc/filebeat/filebeat.yml`
+    <pre><code>
+    setup.kibana:
+      host: "http://128.220.249.14:5601"
+
+    output.elasticsearch:
+      hosts: ["128.220.249.14:9200"]
+    </code></pre>
+1. in `/etc/filebeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
+1. cd into `/usr/share/filebeat`
+1. `$ sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
 
 # Useful links
 * https://github.com/StamusNetworks/SELKS
