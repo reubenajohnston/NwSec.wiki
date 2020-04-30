@@ -116,6 +116,8 @@
     </code></pre>
 1.  cd into `/usr/share/packetbeat`
 1. `$ sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
+1. Version for elastic-stack components should match; to query packetbeat version, use:
+    * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
 
 # Metricbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.8.8-amd64.deb`
@@ -132,6 +134,8 @@
 1. in `/etc/metricbeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
 1. cd into `/usr/share/metricbeat`
 1. `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
+1. Version for elastic-stack components should match; to query metricbeat version, use:
+    * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
 
 # Filebeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-6.8.8-amd64.deb`
@@ -148,6 +152,8 @@
 1. in `/etc/filebeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
 1. cd into `/usr/share/filebeat`
 1. `$ sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
+1. Version for elastic-stack components should match; to query filebeat version, use:
+    * `$ sudo /usr/share/filebeat/bin/filebeat --version`
 
 # Useful links
 * https://github.com/StamusNetworks/SELKS
