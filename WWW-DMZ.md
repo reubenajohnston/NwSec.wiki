@@ -13,3 +13,11 @@
     ufw reload
     ufw status
     </code></pre>
+* network details
+    <pre><code>
+    FQDN: netsec.isi.jhu.edu
+    IP: 128.220.249.6/28
+    GW: 128.220.249.1
+    DNS: 127.0.0.53
+    SM: 128.220.249.0/28
+    </code></pre>
