@@ -13,8 +13,7 @@
 * [[GSS108E]] - 8-port Smart Managed Gigabit ethernet switch
 
 # Operating Systems
-* [[OpenWrt]] - for the BPI-R64s
-* [[OPNSense]] - for the APU4s
+* [[OpenWrt]] - for the BPI-R64s and APU4s
 * [[Ubuntu-Server]] - for the RPI4bs
 
 # Support Hardware
@@ -37,7 +36,7 @@
     * FQDN: ovpn.netsec.isi.jhu.edu
     * Name: ovpn
     * IP: 172.16.0.1
-* NS-UBNT18LTS-WWWDMZ
+* [NS-UBNT18LTS-WWWDMZ](WWWDMZ)
   * External Network:
     * FQDN: netsec.isi.jhu.edu
     * IP: 128.220.249.6/28
