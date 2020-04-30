@@ -43,6 +43,15 @@
     * GW: 128.220.249.1
     * DNS: 127.0.0.53
     * SM: 128.220.249.0/28
+* [NS-DEB-SELKSDMZ](SELKS-SIEM)
+  * External Network:
+    * FQDN: netsec.isi.jhu.edu
+    * IP: 128.220.249.14/28
+    * GW: 128.220.249.1
+    * DNS: 127.0.0.53
+    * SM: 128.220.249.0/28
+  * Internal Network:
+    * IP: 172.16.0.20
 * NS-UBNT18LTS-DHCP
   * Internal Network:
     * FQDN: dhcp.netsec.isi.jhu.edu
@@ -58,14 +67,5 @@
     * FQDN: ca.netsec.isi.jhu.edu
     * Name: ca
     * IP: 172.16.0.15
-* NS-DEB-SELKSDMZ
-  * External Network:
-    * FQDN: netsec.isi.jhu.edu
-    * IP: 128.220.249.14/28
-    * GW: 128.220.249.1
-    * DNS: 127.0.0.53
-    * SM: 128.220.249.0/28
-  * Internal Network:
-    * IP: 172.16.0.20
 
 
