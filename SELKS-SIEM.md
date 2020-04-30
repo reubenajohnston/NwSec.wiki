@@ -49,6 +49,9 @@
         var.kibana.scheme: http
         var.kibana.ssl.enabled: false
         var.kibana.ssl.verification_mode: disable
+
+    http.host: "172.16.0.20"
+    http.port: 9600-9700
     </code></pre>
 1. Add the missing lines below to: `/etc/logstash/conf.d/logstash.conf`
     <pre><code>
@@ -98,13 +101,17 @@
 1. From Kibana web interface, select Monitoring and enable monitoring
 
 ## Miscellaneous notes for SELKS
+* Query elasticsearch status using [API](https://www.elastic.co/guide/en/elasticsearch/reference/current/cluster-health.html): `$ curl -XGET '172.16.0.20:9200/_cluster/health?pretty'`
+* Query logstash status using [API](https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html): `$ sudo curl -XGET '172.16.0.20:9600/?pretty'`
+* Query kibana status using [API](https://www.elastic.co/guide/en/kibana/current/access.html): `$ curl -XGET http://172.16.0.20:5601/status` (use `-I` to view headers only)
 * Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
 * Version for elastic-stack components should match; to query versions for elastic-stack software components, use:
     * `$ sudo /usr/share/kibana/bin/kibana --version`
     * `$ sudo /usr/share/elasticsearch/bin/elasticsearch --version`
     * `$ sudo /usr/share/logstash/bin/logstash --version`
-* Clear out elasticsearch database, `$ sudo curl -X DELETE 'http://172.16.0.20:9200/_all'`
+* Clear out elasticsearch database using JSON, `$ sudo curl -X DELETE 'http://172.16.0.20:9200/_all'`
 * Default settings replicate shards; having only one cluster, duplicated shards will be unassigned and generate warnings; this is expected behavior and not an issue
+* https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html
 
 # Packetbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/packetbeat/packetbeat-6.8.8-amd64.deb`
