@@ -1,4 +1,4 @@
-# WWW server on DMZ
+# NS-UBNT18LTS-WWWDMZ server
 * Ubuntu 18.04 LTS server OS
 * Installed nginx, filebeat, metricbeat
     * filebeat and metricbeat send data to elasticsearch VM on port 9200
