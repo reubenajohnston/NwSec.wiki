@@ -105,6 +105,10 @@
 * Query logstash status using [API](https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html): `$ sudo curl -XGET '172.16.0.20:9600/?pretty'`
 * Query kibana status using [API](https://www.elastic.co/guide/en/kibana/current/access.html): `$ curl -XGET http://172.16.0.20:5601/status` (use `-I` to view headers only)
 * Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
+* Verify components are listening on appropriate ports:
+    * logstash - `$ netstat -an | grep 9600`
+    * elasticsearch - `$ netstat -an | grep 9200`
+    * kibana - `$ netstat -an | grep 5601`
 * Version for elastic-stack components should match; to query versions for elastic-stack software components, use:
     * `$ sudo /usr/share/kibana/bin/kibana --version`
     * `$ sudo /usr/share/elasticsearch/bin/elasticsearch --version`
