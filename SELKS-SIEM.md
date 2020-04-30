@@ -96,11 +96,15 @@
     </code></pre>
 1. Setup logstash: `$ cd /usr/share/logstash && sudo bin/logstash --setup --path.settings /etc/logstash -e`
 1. From Kibana web interface, select Monitoring and enable monitoring
-1. Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
-1. Version for elastic-stack components should match; to query versions for elastic-stack software components, use:
+
+## Miscellaneous notes for SELKS
+* Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
+* Version for elastic-stack components should match; to query versions for elastic-stack software components, use:
     * `$ sudo /usr/share/kibana/bin/kibana --version`
     * `$ sudo /usr/share/elasticsearch/bin/elasticsearch --version`
     * `$ sudo /usr/share/logstash/bin/logstash --version`
+* Clear out elasticsearch database, `$ sudo curl -X DELETE 'http://172.16.0.20:9200/_all'`
+* Default settings replicate shards; having only one cluster, duplicated shards will be unassigned and generate warnings; this is expected behavior and not an issue
 
 # Packetbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/packetbeat/packetbeat-6.8.8-amd64.deb`
