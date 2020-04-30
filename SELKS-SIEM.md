@@ -101,10 +101,13 @@
 1. From Kibana web interface, select Monitoring and enable monitoring
 
 ## Miscellaneous notes for SELKS
-* Query elasticsearch status using [API](https://www.elastic.co/guide/en/elasticsearch/reference/current/cluster-health.html): `$ curl -XGET '172.16.0.20:9200/_cluster/health?pretty'`
-* Query logstash status using [API](https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html): `$ sudo curl -XGET '172.16.0.20:9600/?pretty'`
-* Query kibana status using [API](https://www.elastic.co/guide/en/kibana/current/access.html): `$ curl -XGET http://172.16.0.20:5601/status` (use `-I` to view headers only)
-* Troubleshoot netflow receipt from collectors: `$ sudo tcpdump -ni ens224 udp port 2055 -v`
+* Query elastic-stack components using:
+    * [logstash API](https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html): `$ sudo curl -XGET '172.16.0.20:9600/?pretty'`
+    * [elasticsearch API](https://www.elastic.co/guide/en/elasticsearch/reference/current/cluster-health.html): `$ curl -XGET '172.16.0.20:9200/_cluster/health?pretty'`
+    * [logstash API](https://www.elastic.co/guide/en/kibana/current/access.html): `$ curl -XGET http://172.16.0.20:5601/status` (use `-I` to view headers only)
+* Troubleshoot receipt from collectors: 
+    * netflow input to logstash - `$ sudo tcpdump -ni ens224 udp port 2055 -v`
+    * filebeat and metricbeat input to elasticsearch - `$ sudo tcpdump -ni ens192 tcp port 9200 -v`
 * Verify components are listening on appropriate ports:
     * logstash - `$ netstat -an | grep 9600`
     * elasticsearch - `$ netstat -an | grep 9200`
