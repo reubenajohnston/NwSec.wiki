@@ -109,7 +109,7 @@
     * `$ sudo /usr/share/kibana/bin/kibana --version`
     * `$ sudo /usr/share/elasticsearch/bin/elasticsearch --version`
     * `$ sudo /usr/share/logstash/bin/logstash --version`
-* Clear out elasticsearch database using JSON, `$ sudo curl -X DELETE 'http://172.16.0.20:9200/_all'`
+* Clear out elasticsearch database using: `$ sudo curl -X DELETE 'http://172.16.0.20:9200/_all'`
 * Default settings replicate shards; having only one cluster, duplicated shards will be unassigned and generate warnings; this is expected behavior and not an issue
 * https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html
 
