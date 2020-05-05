@@ -67,5 +67,15 @@
     * FQDN: ca.netsec.isi.jhu.edu
     * Name: ca
     * IP: 172.16.0.15
+* openwrt-blue APU4 router
+  * Internal Network:
+    * FQDN: openwrt-blue.netsec.isi.jhu.edu
+    * Name: openwrt-blue
+    * IP: 172.16.0.16
+* NS-UBNT18LTS-KDC
+  * Internal Network:
+    * FQDN: kdc.netsec.isi.jhu.edu
+    * Name: kdc
+    * IP: 172.16.0.30
 
 
