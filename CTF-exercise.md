@@ -4,6 +4,9 @@
     * teamX-nfs2: secure nfs
     * teamX-kdc: kerberos kdc
     * teamX-attack: attack VM performing attacks and also hosting an insecure email server to spam
+* teamX-attack needs to be its own VM or PC separate from the other servers
+* teamX-nfs1, teamX-nfs2, and teamX-kdc may be any combination of VMs, PCs, or Docker containers
+    * Docker containers would share the MAC address of their host but would need to run on different ports
 * NFS servers need at least two users, with usernames
     * root
     * first name of one of your team members
@@ -12,7 +15,7 @@
 # Scoring
 * nginx server (todo: url here) will post the team names and names of their members, as well as current score for the team
 * Points
-    * 1 point for identifying another team's nfs server
+    * 1 point for identifying another team's nfs server ip address and port for nfs server
     * 1 point for identifying another team's kdc server
     * 1 point for identifying another team's attack-vm (email server)
     * 5 points for determining username/password on another team's nfs server
