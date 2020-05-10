@@ -1,7 +1,7 @@
 # Rules
 * Teams will have 4 servers
     * teamX-nfs1: insecure nfs
-        * golden key file will need to be placed in /root
+        * golden key file will need to be placed in /root (if running in a Docker container, place the key file in that container's /root directory)
         * /root should have drwx------ permissions
     * teamX-nfs2: secure nfs
     * teamX-kdc: kerberos kdc
