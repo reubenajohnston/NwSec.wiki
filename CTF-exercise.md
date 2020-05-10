@@ -1,20 +1,21 @@
 # Overview
 * Teams will host their own insecure and secure nfs, kdc, and attack servers
+    * teamX-nfs1: insecure nfs
+    * teamX-nfs2: secure nfs
+    * teamX-kdc: kerberos kdc
+    * teamX-attack: attack VM performing attacks and also hosting an insecure email server to spam
 * Teams will maintain their servers (to ensure they are operational and accessible) during the event
 * Teams will attack other student servers to obtain points
 * Instructor will maintain webpage with current team scores
 
 # Rules
-* Teams will have 4 servers
-    * teamX-nfs1: insecure nfs
-        * golden key file will need to be placed in /root (if running in a Docker container, place the key file in that container's /root directory)
-        * /root should have drwx------ permissions
-    * teamX-nfs2: secure nfs
-    * teamX-kdc: kerberos kdc
-    * teamX-attack: attack VM performing attacks and also hosting an insecure email server to spam
 * teamX-attack needs to be its own VM or PC separate from the other servers
 * teamX-nfs1, teamX-nfs2, and teamX-kdc may be any combination of VMs, PCs, or Docker containers
     * Docker containers would share the MAC address of their host but would need to run on different ports
+* teamX-nfs1 needs
+    * nfs share with rw, insecure, and no_root_squash attributes
+    * goldenkey.txt key file will need to be placed in /root (if running in a Docker container, place in that container's /root directory)
+    * /root should have drwx------ permissions
 * NFS servers need at least two users, with usernames
     * root
     * first name of one of your team members
