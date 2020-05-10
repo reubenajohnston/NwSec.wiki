@@ -40,4 +40,5 @@
 * Function of servers (nfs insecure, nfs secure, kdc, or attack/email)
 * Usernames on servers
 * Passwords on servers
+* Open relay server IP
 
