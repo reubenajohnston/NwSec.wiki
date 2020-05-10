@@ -1,6 +1,8 @@
 # Rules
 * Teams will have 4 servers
     * teamX-nfs1: insecure nfs
+        * golden key file will need to be placed in /root
+        * /root should have drwx------ permissions
     * teamX-nfs2: secure nfs
     * teamX-kdc: kerberos kdc
     * teamX-attack: attack VM performing attacks and also hosting an insecure email server to spam
@@ -20,6 +22,7 @@
     * 1 point for identifying another team's attack-vm (email server)
     * 5 points for determining username/password on another team's nfs server
     * 25 points for obtaining root access on another team's nfs server (do not do anything malicious that would bring the server down)
+        * will need to acquire the golden key as proof
     * 5 points for spamming another team's attack VM
     * 10 points for spamming another team's attack VM via open relay server (include your team name in the email somewhere so we can score appropriately)
 
