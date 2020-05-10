@@ -26,6 +26,7 @@
         * acquire the golden key as proof
     * 5 points for spamming another team's attack VM
     * 10 points for spamming another team's attack VM via open relay server (include your team name in the email somewhere so we can score appropriately)
+    * 1 point for unique, creative versions of attacks (e.g., something funny added)
 
 # Knowledge to gather
 * Ip addresses of servers
