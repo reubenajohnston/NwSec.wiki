@@ -13,6 +13,7 @@
     * root
     * first name of one of your team members
 * User passwords on NFS servers need to be a combination of words and no more than 10 characters
+* Do not do anything malicious that would bring servers for other teams down or make them inaccessible (e.g., dos)
 
 # Scoring
 * nginx server (todo: url here) will post the team names and names of their members, as well as current score for the team
@@ -21,8 +22,8 @@
     * 1 point for identifying another team's kdc server
     * 1 point for identifying another team's attack-vm (email server)
     * 5 points for determining username/password on another team's nfs server
-    * 25 points for obtaining root access on another team's nfs server (do not do anything malicious that would bring the server down)
-        * will need to acquire the golden key as proof
+    * 25 points for obtaining root access on another team's nfs server via privilege escalation
+        * acquire the golden key as proof
     * 5 points for spamming another team's attack VM
     * 10 points for spamming another team's attack VM via open relay server (include your team name in the email somewhere so we can score appropriately)
 
