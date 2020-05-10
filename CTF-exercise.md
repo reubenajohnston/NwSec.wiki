@@ -1,5 +1,5 @@
 # Rules
-* nginx server will post the team names and names of their members, as well as current score for the team
+* nginx server (todo: url here) will post the team names and names of their members, as well as current score for the team
 * Teams will have 4 servers
     * teamX-nfs1: insecure nfs
     * teamX-nfs2: secure nfs
