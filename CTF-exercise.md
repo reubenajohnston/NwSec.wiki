@@ -7,6 +7,7 @@
 * Teams will maintain their servers (to ensure they are operational and accessible) during the event
 * Teams will attack other student servers to obtain points
 * Instructor will maintain webpage with current team scores
+* Kibana running on selks.netsec.isi.jhu.edu server will be available to support recon
 
 # Rules
 * teamX-attack needs to be its own VM or PC separate from the other servers
