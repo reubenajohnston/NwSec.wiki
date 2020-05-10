@@ -1,3 +1,9 @@
+# Overview
+* Teams will host their own insecure and secure nfs, kdc, and attack servers
+* Teams will maintain their servers (to ensure they are operational and accessible) during the event
+* Teams will attack other student servers to obtain points
+* Instructor will maintain webpage with current team scores
+
 # Rules
 * Teams will have 4 servers
     * teamX-nfs1: insecure nfs
