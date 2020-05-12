@@ -42,4 +42,5 @@
 * Usernames on servers
 * Passwords on servers
 * Open relay server IP
+* Dictionary for cracking passwords (see //sitatunga.mssi-lab.isi.jhu.edu/shared/nwsec/john)
 
