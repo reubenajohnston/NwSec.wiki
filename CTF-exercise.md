@@ -18,9 +18,12 @@
     * goldenkey.txt key file will need to be placed in /root (if running in a Docker container, place in that container's /root directory)
     * /root should have drwx------ permissions
 * NFS servers need at least two users, with usernames
-    * root
-    * first name of one of your team members
-* User passwords on NFS servers need to be a combination of words and no more than 10 characters
+    * `root`
+    * lowercase, first name of one of your team members (e.g., `sally`)
+* User passwords on NFS servers need to be from this list: `//sitatunga/nwsec/lame.txtSources`; sources for this list were:
+    * https://heimdalsecurity.com/blog/top-funny-passwords-ever-encountered/
+    * https://time.com/5071176/worst-passwords-2017/
+    * http://www.whatsmypass.com/the-top-500-worst-passwords-of-all-time
 * Do not do anything malicious that would bring servers for other teams down or make them inaccessible (e.g., dos)
 
 # Scoring
