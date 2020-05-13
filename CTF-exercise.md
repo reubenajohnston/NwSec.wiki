@@ -20,10 +20,7 @@
 * NFS servers need at least two users, with usernames
     * `root`
     * lowercase, first name of one of your team members (e.g., `sally`)
-* User passwords on NFS servers need to be from this list: `//sitatunga/nwsec/lame.txtSources`; sources for this list were:
-    * https://heimdalsecurity.com/blog/top-funny-passwords-ever-encountered/
-    * https://time.com/5071176/worst-passwords-2017/
-    * http://www.whatsmypass.com/the-top-500-worst-passwords-of-all-time
+* User passwords on NFS servers need to be from this list: `//sitatunga/nwsec/lame.txtSources`
 * Do not do anything malicious that would bring servers for other teams down or make them inaccessible (e.g., dos)
 
 # Scoring
@@ -47,3 +44,8 @@
 * Open relay server IP
 * Dictionary for cracking passwords (see //sitatunga.mssi-lab.isi.jhu.edu/shared/nwsec/john)
 
+# References
+* sources for the password list were:
+    * https://heimdalsecurity.com/blog/top-funny-passwords-ever-encountered/
+    * https://time.com/5071176/worst-passwords-2017/
+    * http://www.whatsmypass.com/the-top-500-worst-passwords-of-all-time
