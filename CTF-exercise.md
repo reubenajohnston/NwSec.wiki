@@ -27,22 +27,27 @@
 * nginx server (live scores are available [here](http://128.220.249.6/)) will post the team names and names of their members, as well as current score for the team
 * Points
     * 1 point for identifying another team's nfs server ip address and port for nfs server
-    * 1 point for identifying another team's kdc server
+        * send me the ip address as proof
     * 1 point for identifying another team's attack-vm (email server)
+        * send me the ip address as proof
     * 5 points for determining username/password on another team's nfs server
+        * send me the credentials and ip address as proof
     * 25 points for obtaining root access on another team's nfs server via privilege escalation
         * acquire the golden key as proof
     * 5 points for spamming another team's attack VM
+        * cc me on the email as proof
     * 10 points for spamming another team's attack VM via open relay server (include your team name in the email somewhere so we can score appropriately)
+        * cc me on the email as proof
     * 1 point for unique, creative versions of attacks (e.g., something funny added)
+        * include details when submitting proof for the verification of items above
 
 # Knowledge to gather
 * Ip addresses of servers
-* Function of servers (nfs insecure, nfs secure, kdc, or attack/email)
+* Function of servers (nfs insecure, nfs secure, or attack/email)
 * Usernames on servers
 * Passwords on servers
 * Open relay server IP
-* Dictionary for cracking passwords (see //sitatunga.mssi-lab.isi.jhu.edu/shared/nwsec/john)
+* Dictionary for cracking passwords (see dictionary link above)
 
 # References
 * sources for the password list were:
