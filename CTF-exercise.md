@@ -24,7 +24,7 @@
 * Do not do anything malicious that would bring servers for other teams down or make them inaccessible (e.g., dos)
 
 # Scoring
-* nginx server (live scores are [here](http://128.220.249.6/) will post the team names and names of their members, as well as current score for the team
+* nginx server (live scores are available [here](http://128.220.249.6/)) will post the team names and names of their members, as well as current score for the team
 * Points
     * 1 point for identifying another team's nfs server ip address and port for nfs server
     * 1 point for identifying another team's kdc server
