@@ -21,6 +21,7 @@
     * `root`
     * lowercase, first name of one of your team members (e.g., `sally`)
 * User passwords on NFS servers need to be from this list: `//sitatunga/nwsec/lame.txtSources`
+    * also available temporarily on our demo NFS server: `$ mount -t nfs 172.16.0.189:/home localdirectorygoeshere`
 * Do not do anything malicious that would bring servers for other teams down or make them inaccessible (e.g., dos)
 
 # Scoring
