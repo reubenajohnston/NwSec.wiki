@@ -1,3 +1,3 @@
 # Reset to factory default
-$ firstboot
-$ reboot
+`$ firstboot`  
+`$ reboot`
