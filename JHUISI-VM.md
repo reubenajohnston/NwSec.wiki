@@ -10,7 +10,7 @@
 * Download the *.iso [here](https://www.kali.org/downloads)
 * Create a new VM guest
     * Typically I create all VMs in separate folders that are within a top-level `VMs` folder on the host (e.g., `C:\VMs` or `/VMs`)
-    * Recommend 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
+    * Recommend at least 30GB disk space, 4-8GB memory, 1x2 or 2x2 CPUsxCores
     * Set virtual network adapter to host-NAT
     * Specify USB3.0 controller
     * Set downloaded *.iso for Kali to mount in virtual dvd drive
