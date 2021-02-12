@@ -67,36 +67,31 @@
     * Click Add and create a folder on your host PC for the share between the host and the VM
     * In Linux VMs, drive will be mounted in `/mnt/hgfs`
     * Typically, i create a folder on the host in the `VMs` folder named `shared` for this purpose
-* As `su`, Edit `/etc/apt/sources.list` to set it to use last snapshot (i.e., not rolling)
+* As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
+* As `su`, edit `/etc/apt/sources.list` to set it to use last snapshot (i.e., not rolling)
     ```
     # See https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/
     deb http://http.kali.org/kali kali-last-snapshot main contrib non-free
     # Additional line for source packages
     deb-src http://http.kali.org/kali kali-last-snapshot main contrib non-free
     ```
-* As `su`, Run an update
+* As `su`, run an update
     * `# apt-get update`
     * `# apt-get upgrade`
-* Shut the VM down, snapshot your VM, and name it "Clean install"
-* Install terminator `# apt-get install terminator`
-<br/><img src="https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png" width="100"><br/>
-* Safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
-* Install minicom using `# apt-get install minicom`
-* Install gparted using `# apt-get install gparted`
-* Install [[tftp]] server using `# apt-get install tftpd-hpa`
-* Install Docker as described by [[Docker-On-Kali]]
-* Create a user:
-    * `$ useradd -m REPLACEME`
-    * `$ passwd REPLACEME`
-    * `$ usermod -aG sudo REPLACEME` (gives sudo privileges)
-    * `$ usermod -aG dialout REPLACEME` (allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices)
-    * `$ usermod -s /bin/bash REPLACEME`
-* Logout and log back in as your new user
 * Disable sreen locker and power saver settings (it's a VM, let host OS do this)
     * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
     * Configure Settings, Power Manager
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
+* Shut the VM down, snapshot your VM, and name it "Clean install"
+
+# Applications
+* Install Terminator `# apt-get install terminator`
+<br/><img src="https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png" width="100"><br/>
+* Install minicom using `# apt-get install minicom`
+* Install gparted using `# apt-get install gparted`
+* Install [[tftp]] server using `# apt-get install tftpd-hpa`
+* Install Docker as described by [[Docker-On-Kali]]
 
 ## RPI4B development in Docker container
 * RPI4B devices are running [[Noobs]] bootloader and [[Kali-RPI]] or [[Ubuntu-Server-RPI]] OS
@@ -106,6 +101,14 @@
 
 ## APU4 development in Docker container
 * APU4 devices are running [[Coreboot]] bootloader and [[OPNSense]] OS
+
+# Miscellaneous notes
+* Create a user:
+    * `$ useradd -m REPLACEME`
+    * `$ passwd REPLACEME`
+    * `$ usermod -aG sudo REPLACEME` (gives sudo privileges)
+    * `$ usermod -aG dialout REPLACEME` (allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices)
+    * `$ usermod -s /bin/bash REPLACEME`
 
 # Useful websites
 * https://www.kali.org/news/official-kali-linux-docker-images/
