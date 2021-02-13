@@ -135,16 +135,15 @@
         `$ sudo tasksel`
         `$ sudo tasksel install xubuntu-core`
         `$ sudo service lightdm start`
-
-
     * Install VMWare tools
         * Mount the linux *.iso that is in your VMWare installation folder
-        `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
+            * On Kali, `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
+            * On Ubuntu, `$ cp /media/<USER>/VMware\ Tools/VMwareTools-*.tar.gz /tmp/.`
         `$ cd /tmp`
         `$ tar -xzvf VMwareTools-*.tar.gz`
         `$ cd vmware-tools-distrib`
         `$ sudo ./vmware-install.pl`
-        * Make sure that you specify yes when asked to overwrite /usr/bin/vmware-hgfsclient and /sbin/mount.vmhgfs
+        * Make sure that you specify yes when asked to overwrite /usr/bin/vmware-hgfsclient, /sbin/mount.vmhgfs, and /usr/bin/vmhgfs-fuse
     * Reboot the VM (now you can copy/paste from your host into the VM guest)
 * Create a shared folder between the host and the VM for file transfers
     * VM->Settings
@@ -155,23 +154,16 @@
     * In Linux VMs, drive will be mounted in `/mnt/hgfs`
     * Typically, i create a folder on the host in the `VMs` folder named `shared` for this purpose
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
-* As `su`, edit `/etc/apt/sources.list` to set it to use last snapshot (i.e., not rolling)
-    ```
-    # See https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/
-    deb http://http.kali.org/kali kali-last-snapshot main contrib non-free
-    # Additional line for source packages
-    deb-src http://http.kali.org/kali kali-last-snapshot main contrib non-free
-    ```
+* As `su`, edit `/etc/apt/sources.list` and enable all of the deb-src archives
 * As `su`, run an update
     * `# apt-get update`
     * `# apt-get upgrade`
 * Disable sreen locker and power saver settings (it's a VM, let host OS do this)
-    * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
+    * Turn off Screensaver and Lock Screen features in Settings, Screensaver
     * Configure Settings, Power Manager
-        * On Display tab, set never blank, never put to sleep, and never switch off
-        * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
+        * On Display tab, Disable
+        * On System tab, Deselect Lock screen when system is going to sleep
 * Shut the VM down, snapshot your VM, and name it "Clean install"
-
 
 # Applications
 * Install Terminator `# apt-get install terminator`
