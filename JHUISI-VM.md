@@ -1,10 +1,11 @@
 <img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
 <img src="https://user-images.githubusercontent.com/11320686/74438968-47078900-4e39-11ea-8d33-d6acc3f0b554.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/107850579-6da42b00-6dd1-11eb-9143-933596dcb00d.png" width="50">
 <img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
 <img src="https://user-images.githubusercontent.com/11320686/74438968-47078900-4e39-11ea-8d33-d6acc3f0b554.png" width="50">
-<img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/107850579-6da42b00-6dd1-11eb-9143-933596dcb00d.png" width="50"><img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
 <img src="https://user-images.githubusercontent.com/11320686/74438968-47078900-4e39-11ea-8d33-d6acc3f0b554.png" width="50">
-<img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/107850579-6da42b00-6dd1-11eb-9143-933596dcb00d.png" width="50">
 
 # Kali in VM
 * Prerequisites
@@ -84,6 +85,9 @@
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
 * Shut the VM down, snapshot your VM, and name it "Clean install"
+
+
+
 
 # Applications
 * Install Terminator `# apt-get install terminator`
