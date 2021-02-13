@@ -128,15 +128,15 @@
         * Setup your user profile
         * Select to install OpenSSH server
         * Skip installing featured server snaps
-
-
-        * Configure your user/password
-        * Configure your clock
-        * Partition the new disk (use all files in one partition option)
-        * Write the changes to disk (must select Yes)
-        * Choose default software collection
-        * Install the GRUB bootloader to your partitioned device
     * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
+    * Install a minimal desktop
+        `$ sudo apt-get install lightdm`
+        `$ sudo apt-get install tasksel`
+        `$ sudo tasksel`
+        `$ sudo tasksel install xubuntu-core`
+        `$ sudo service lightdm start`
+
+
     * Install VMWare tools
         * Mount the linux *.iso that is in your VMWare installation folder
         `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
