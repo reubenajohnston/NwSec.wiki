@@ -78,7 +78,6 @@
     ```
 * As `su`, run an update
     * `# apt-get update`
-    * `# apt-get upgrade`
 * Disable sreen locker and power saver settings (it's a VM, let host OS do this)
     * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
     * Configure Settings, Power Manager
