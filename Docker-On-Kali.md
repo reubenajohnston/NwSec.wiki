@@ -14,7 +14,8 @@
 * Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
 * Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
 * Setup new ext4 partition to automount by editing `/etc/fstab` and adding the line below:
-    ```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
+
+```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
 
 # Docker usage overview for Kali
 * Start and enable docker
