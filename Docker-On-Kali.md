@@ -4,7 +4,17 @@
 * Configure Docker APT repository `$ echo 'deb [arch=amd64] https://download.docker.com/linux/debian buster stable' > /etc/apt/sources.list.d/docker.list`
 * Update APT: `# apt-get update`
 * Install Docker: `# apt-get install docker-ce`
+* Enable Docker service to start after boot: `# systemctl enable docker --now`
+* Enable permissions for your user (requires logout or reboot): `# usermod -aG docker rjohn177`
 * Test Docker was installed correctly: `$ docker run hello-world`
+
+# Managing storage for Docker containers
+* Create a new hard disk device and ext4 partition (e.g., /dev/sdb and /dev/sdb1)
+* Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup`
+* Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
+* Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
+* Setup new ext4 partition to automount by editing `/etc/fstab` and adding the line below:
+```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
 
 # Docker usage overview for Kali
 * Start and enable docker
