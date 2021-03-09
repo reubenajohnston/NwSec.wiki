@@ -1,5 +1,5 @@
 # Programming instructions
-1. Download and copy this [latest kali rpi image](https://images.offensive-security.com/arm-images/kali-linux-2020.1-rpi3-nexmon-64.img.xz) to the VM and cd into the directory with it
+1. Download and copy this [latest kali rpi image](https://www.offensive-security.com/kali-linux-arm-images/) to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
     <pre><code>
     $ ls kali-linux-2020.1-rpi3-nexmon-64.img.xz
