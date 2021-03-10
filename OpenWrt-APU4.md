@@ -7,7 +7,7 @@
 * Wired ethernet connected to development machine
 * Spare Wireless transceiver connected to development machine
 # Install sequence (is a super PITA)
-* Boot the APU4 with Debian installer on USB thumb drive
+* Boot the APU4 with live Debian image (see [here](https://www.debian.org/CD/live/)) on USB thumb drive
 * Install Debian on the APU4 mSATA
 * Boot Debian on the APU4 mSATA
 * Build OpenWrt as described below
