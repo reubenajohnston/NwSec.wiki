@@ -148,6 +148,7 @@ Once you have sshd up, identify the ip address for your RPI4B and exit out of mi
     </code></pre>
 1. Start it using `vncserver` (on first run it will ask you to set the password)
 1. Connect to the server using a vncclient running on your Kali VM (need your ip address of the RPI4B and port should be 5901)
+1. List open vnc sessions using `ps -ef | grep vnc`
 1. Kill vncserver using `vncserver -kill:<DISPLAY#>`
 
 # Useful websites
