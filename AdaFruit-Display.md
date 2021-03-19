@@ -3,7 +3,7 @@ The Adafruit 5" display backpack works well with the RPI-4B.  Here are some conf
 NOOBS/Lakka/Raspbian all use the same settings for boot (see [here](http://www.raspberrypi.org/documentation/configuration/config-txt.md))
 * NOOBS: In Raspbian, mount partition mmcblk0p1 and create a file config.txt in it that contains the lines below
 * Lakka: In Raspbian, edit the file /media/pi/System/config.txt and add the lines below
-* Raspbian: Edit the file /boot/config.txt and add the lines below
+* Raspbian: Edit the file /boot/config.txt and add the lines below (see docs (here)[https://www.raspberrypi.org/documentation/configuration/config-txt/])
 <pre><code>
 hdmi_group=2
 hdmi_mode=87
