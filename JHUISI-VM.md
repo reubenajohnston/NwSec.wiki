@@ -206,7 +206,8 @@
     * `$ usermod -aG sudo REPLACEME` (gives sudo privileges)
     * `$ usermod -aG dialout REPLACEME` (allows running minicom as a normal user by setting appropriate permissions for accessing /dev/ttyUSB* devices)
     * `$ usermod -s /bin/bash REPLACEME`
-
+* Remove a user:
+    * `$ userdel -r REPLACEME`
 # Useful websites
 * https://www.kali.org/news/official-kali-linux-docker-images/
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
