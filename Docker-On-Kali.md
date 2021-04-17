@@ -2,7 +2,7 @@
 * `# cd /tmp`
 * `# printf "%s\n" "deb [arch=amd64] https://download.docker.com/linux/debian buster stable" | tee /etc/apt/sources.list.d/docker-ce.list`
 * Add Docker PGP key: `# curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -`
-* Configure Docker APT repository `$ echo 'deb [arch=amd64] https://download.docker.com/linux/debian buster stable' > /etc/apt/sources.list.d/docker.list`
+* Configure Docker APT repository `# echo 'deb [arch=amd64] https://download.docker.com/linux/debian buster stable' > /etc/apt/sources.list.d/docker.list`
 * Fingerprint checking: `# apt-key fingerprint 0EBFCD88`
 * Update APT: `# apt-get update`
 * Install Docker: `# apt-get install -y docker-ce docker-ce-cli containerd.io`
@@ -13,7 +13,7 @@
 # Managing storage for Docker containers
 * Create a new hard disk device and ext4 partition (e.g., /dev/sdb and /dev/sdb1)
     * See [here](https://github.com/jhu-information-security-institute/NwSec/wiki/JHUISI-VM#create-additional-disks)
-* Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup`
+* Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker
 * Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
 * Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
 * Setup new ext4 partition to automount by editing `/etc/fstab` and adding the line below:
