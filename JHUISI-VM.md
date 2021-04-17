@@ -129,19 +129,24 @@
         * Skip installing featured server snaps
     * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
     * Install a minimal desktop
+        ```
         `$ sudo apt-get install lightdm`
         `$ sudo apt-get install tasksel`
         `$ sudo tasksel`
-        `$ sudo tasksel install xubuntu-core`
+        `$ sudo tasksel install xubuntu-desktop`
         `$ sudo service lightdm start`
-    * Install VMWare tools
-        * Mount the linux *.iso that is in your VMWare installation folder
-            * On Kali, `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
-            * On Ubuntu, `$ cp /media/<USER>/VMware\ Tools/VMwareTools-*.tar.gz /tmp/.`
-        `$ cd /tmp`
-        `$ tar -xzvf VMwareTools-*.tar.gz`
-        `$ cd vmware-tools-distrib`
-        `$ sudo ./vmware-install.pl`
+        ```
+* Install VMWare tools
+    * Mount the linux *.iso that is in your VMWare installation folder
+        * On Kali, `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
+        * On Ubuntu, 
+            ```
+            `$ cp /media/<USER>/VMware\ Tools/VMwareTools-*.tar.gz /tmp/.`
+            `$ cd /tmp`
+            `$ tar -xzvf VMwareTools-*.tar.gz`
+            `$ cd vmware-tools-distrib`
+            `$ sudo ./vmware-install.pl`
+            ```
         * Make sure that you specify yes when asked to overwrite /usr/bin/vmware-hgfsclient, /sbin/mount.vmhgfs, and /usr/bin/vmhgfs-fuse
     * Reboot the VM (now you can copy/paste from your host into the VM guest)
 * Create a shared folder between the host and the VM for file transfers
