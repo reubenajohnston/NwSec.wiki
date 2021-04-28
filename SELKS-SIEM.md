@@ -175,7 +175,7 @@
 * https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html
 
 # Packetbeat
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/packetbeat/packetbeat-6.8.8-amd64.deb`
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/packetbeat/packetbeat-7.12.1-amd64.deb`
 1. `$ sudo dpkg -i packetbeat-6.8.8-amd64.deb`
 1. `$ cat /usr/share/packetbeat/README.md`
 1. Add the lines below to: `/etc/packetbeat/packetbeat.yml`
@@ -192,7 +192,7 @@
     * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
 
 # Metricbeat
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.8.8-amd64.deb`
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-7.12.1-amd64.deb`
 1. `$ sudo dpkg -i metricbeat-6.8.8-amd64.deb`
 1. `$ cat /usr/share/metricbeat/README.md`
 1. Add the lines below to: `/etc/metricbeat/metricbeat.yml`
@@ -210,7 +210,7 @@
     * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
 
 # Filebeat
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-6.8.8-amd64.deb`
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-7.12.1-amd64.deb`
 1. `$ sudo dpkg -i filebeat-6.8.8-amd64.deb`
 1. `$ cat /usr/share/filebeat/README.md`
 1. Add the lines below to: `/etc/filebeat/filebeat.yml`
@@ -226,6 +226,12 @@
 1. `$ sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
 1. Version for elastic-stack components should match; to query filebeat version, use:
     * `$ sudo /usr/share/filebeat/bin/filebeat --version`
+
+# Heartbeat
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/heartbeat/heartbeat-7.12.1-amd64.deb`
+
+# Auditbeat
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/auditbeat/auditbeat-7.12.1-amd64.deb`
 
 # Useful links
 * https://github.com/StamusNetworks/SELKS
