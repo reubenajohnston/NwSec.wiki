@@ -73,11 +73,11 @@
 1. Configure the settings
     * Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
         <pre><code>
-        cluster.name: my-application
+        cluster.name: nwsecdocker
         node.name: node-1
-        network.host: 192.168.25.110
+        network.host: selks.nwsecdocker.jhu.edu
         http.port: 9200
-        discovery.seed_hosts: ["192.168.15.110"]
+        discovery.seed_hosts: ["selks.nwsecdocker.jhu.edu"]
         cluster.initial_master_nodes: ["node_1"]
         </code></pre>
 ## Setup Kibana
@@ -100,9 +100,9 @@
     modules:
       - name: netflow
         var.input.udp.port: 2055
-        var.elasticsearch.hosts: "http://172.16.0.20:9200"
+        var.elasticsearch.hosts: "http://selks.nwsecdocker.jhu.edu:9200"
         var.elasticsearch.ssl.enabled: false
-        var.kibana.host: "172.16.0.20:5601"
+        var.kibana.host: "selks.nwsecdocker.jhu.edu:5601"
         var.kibana.scheme: http
         var.kibana.ssl.enabled: false
         var.kibana.ssl.verification_mode: disable
@@ -128,14 +128,14 @@
       if [event_type] and [event_type] != 'stats' {
         if [type] == "netflow" {
           elasticsearch {
-            hosts => "127.0.0.1"
+            hosts => "selks.nwsecdocker.jhu.edu"
             index => "logstash-netflow-%{event_type}-%{+YYYY.MM.dd}"
             template_overwrite => true
             template => "/etc/logstash/elasticsearch6-template.json"
           }
         } else {
           elasticsearch {
-            hosts => "127.0.0.1"
+            hosts => "selks.nwsecdocker.jhu.edu"
             index => "logstash-%{event_type}-%{+YYYY.MM.dd}"
             template_overwrite => true
             template => "/etc/logstash/elasticsearch6-template.json"
@@ -143,7 +143,7 @@
         }
       } else {
         elasticsearch {
-          hosts => "127.0.0.1"
+          hosts => "selks.nwsecdocker.jhu.edu"
           index => "logstash-%{+YYYY.MM.dd}"
           template_overwrite => true
           template => "/etc/logstash/elasticsearch6-template.json"
@@ -156,12 +156,12 @@
 
 ## Miscellaneous notes for SELKS
 * Query elastic-stack components using:
-    * [logstash API](https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html): `$ sudo curl -XGET '172.16.0.20:9600/?pretty'`
-    * [elasticsearch API](https://www.elastic.co/guide/en/elasticsearch/reference/current/cluster-health.html): `$ curl -XGET '172.16.0.20:9200/_cluster/health?pretty'`
-    * [logstash API](https://www.elastic.co/guide/en/kibana/current/access.html): `$ curl -XGET http://172.16.0.20:5601/status` (use `-I` to view headers only)
+    * [logstash API](https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html): `$ sudo curl -XGET 'selks.nwsecdocker.jhu.edu:9600/?pretty'`
+    * [elasticsearch API](https://www.elastic.co/guide/en/elasticsearch/reference/current/cluster-health.html): `$ curl -XGET 'selks.nwsecdocker.jhu.edu:9200/_cluster/health?pretty'`
+    * [logstash API](https://www.elastic.co/guide/en/kibana/current/access.html): `$ curl -XGET http://selks.nwsecdocker.jhu.edu:5601/status` (use `-I` to view headers only)
 * Troubleshoot receipt from collectors: 
-    * netflow input to logstash - `$ sudo tcpdump -ni ens224 udp port 2055 -v`
-    * filebeat and metricbeat input to elasticsearch - `$ sudo tcpdump -ni ens192 tcp port 9200 -v`
+    * netflow input to logstash - `$ sudo tcpdump -ni ens34 udp port 2055 -v`
+    * filebeat and metricbeat input to elasticsearch - `$ sudo tcpdump -ni ens34 tcp port 9200 -v`
 * Verify components are listening on appropriate ports:
     * logstash - `$ netstat -an | grep 9600`
     * elasticsearch - `$ netstat -an | grep 9200`
@@ -170,7 +170,7 @@
     * `$ sudo /usr/share/kibana/bin/kibana -c /etc/kibana/kibana.yml --allow-root --version`
     * `$ sudo /usr/share/elasticsearch/bin/elasticsearch --version`
     * `$ sudo /usr/share/logstash/bin/logstash --version`
-* Clear out elasticsearch database using: `$ sudo curl -X DELETE 'http://172.16.0.20:9200/_all'`
+* Clear out elasticsearch database using: `$ sudo curl -X DELETE 'http://selks.nwsecdocker.jhu.edu:9200/_all'`
 * Default settings replicate shards; having only one cluster, duplicated shards will be unassigned and generate warnings; this is expected behavior and not an issue
 * https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html
 
@@ -181,10 +181,10 @@
 1. Add the lines below to: `/etc/packetbeat/packetbeat.yml`
     <pre><code>
     setup.kibana:
-      host: "http://172.16.0.20:5601"
+      host: "http://selks.nwsecdocker.jhu.edu:5601"
 
     output.elasticsearch:
-      hosts: ["172.16.0.20:9200"]
+      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
     </code></pre>
 1.  cd into `/usr/share/packetbeat`
 1. `$ sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
@@ -198,10 +198,10 @@
 1. Add the lines below to: `/etc/metricbeat/metricbeat.yml`
     <pre><code>
     setup.kibana:
-      host: "http://128.220.249.14:5601"
+      host: "http://selks.nwsecdocker.jhu.edu:5601"
 
     output.elasticsearch:
-      hosts: ["128.220.249.14:9200"]
+      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
     </code></pre>
 1. in `/etc/metricbeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
 1. cd into `/usr/share/metricbeat`
@@ -216,10 +216,10 @@
 1. Add the lines below to: `/etc/filebeat/filebeat.yml`
     <pre><code>
     setup.kibana:
-      host: "http://128.220.249.14:5601"
+      host: "http://selks.nwsecdocker.jhu.edu:5601"
 
     output.elasticsearch:
-      hosts: ["128.220.249.14:9200"]
+      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
     </code></pre>
 1. in `/etc/filebeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
 1. cd into `/usr/share/filebeat`
