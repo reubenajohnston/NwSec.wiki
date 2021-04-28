@@ -19,13 +19,40 @@
 
 # Installation
 1. Download the SELKS, Debian-based *.iso [here](https://www.stamus-networks.com/scirius-open-source) and install it in a VM
-1. Setup networking in the VM
+    * Create a VM (64-bit Debian template) using the *.iso downloaded from above
+    * Create a disk that is at least 35GB
+    * Create a second network adapter that is attached to VMnet1
+    * Select the non-graphical install
+    * Specify the first network adapter (e.g., ens33) as the primary network interface (Internet connected)
+    * Specify the hostname as SELKS the domain for the primary network interface does not matter
+1. Boot the new VM
+    * default credentials are selks-user, selks-user
+1. add the following lines to `/etc/sysctl.conf`
+    <pre><code>
+        net.ipv6.conf.all.disable_ipv6 = 1
+        net.ipv6.conf.ens33.disable_ipv6 = 1
+        net.ipv6.conf.ens34.disable_ipv6 = 1
+    </code></pre>
+1. edit /etc/NetworkManager/NetworkManager.conf and ensure the lines below are present (i.e., not managed=false)
+    <pre><code>
+        [ifupdown]
+        managed=true
+    </code></pre>
+1. setup the second network adapter
+    * start nm-connection-editor
+    * Create a Wired connection 2 that connects to ens34 on VMnet1
+    * On IPv4 SEttings:
+        * Specify 192.168.25.10 as additional dns servers
+        * Specify nwsecdocker.jhu.edu as additional search domain
+        * Select Routes and click the ignore automatically obtained routes checkbox
+1. Run FirstTime-Setup and select ens34 and FPC
 1. `$ sudo apt-get update`
 1. Read the instructions [here](https://github.com/StamusNetworks/SELKS/wiki/First-time-setup) and run: `$ sudo selks-first-time-setup_stamus.sh script
 1. Setup Moloch/Geoip (see details [here](https://molo.ch/faq#maxmind and [here](https://github.com/maxmind/geoipupdate))
     * `$ sudo dpkg -i geoipupdate_4.3.0_linux_amd64.deb`
     * `$ sudo cp GeoIP.conf /etc/.`
 1. Once [geoipupdate](https://github.com/maxmind/geoipupdate) is installed and licensed, run: `$ sudo selks-molochdb-init-setup_stamus`
+1. Shutdown the VM and take a snapshot
 1. Elasticsearch setup docs [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html)
 1. Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
     <pre><code>
