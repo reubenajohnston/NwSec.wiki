@@ -68,11 +68,11 @@
 1. Shutdown the VM and take a snapshot
 ## Setup elasticsearch
 1. Elasticsearch setup docs [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html)
-1. Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
-    <pre><code>
-    network.host: "0.0.0.0"
-    http.port: 9200
-    </code></pre>
+1. Configure the network settings
+    * Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
+        <pre><code>
+        network.host: 192.168.25.110
+        </code></pre>
 ## Setup Kibana
 1. Kibana setup docs [here](https://www.elastic.co/guide/en/kibana/current/setup.html)
 1. Add the lines below to: `/etc/kibana/kibana.yml`
