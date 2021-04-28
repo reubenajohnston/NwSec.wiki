@@ -229,9 +229,37 @@
 
 # Heartbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/heartbeat/heartbeat-7.12.1-amd64.deb`
+1. `$ sudo dpkg -i heartbeat-7.12.1-amd64.deb`
+1. `$ cat /usr/share/heartbeat/README.md`
+1. Add the lines below to: `/etc/heartbeat/heartbeat.yml`
+    <pre><code>
+    setup.kibana:
+      host: "http://selks.nwsecdocker.jhu.edu:5601"
+
+    output.elasticsearch:
+      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
+    </code></pre>
+1. cd into `/usr/share/heartbeat`
+1. `$ sudo heartbeat setup --path.config /etc/heartbeat -c heartbeat.yml -e`
+1. Version for elastic-stack components should match; to query heartbeat version, use:
+    * `$ sudo /usr/share/heartbeat/bin/heartbeat --version`
 
 # Auditbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/auditbeat/auditbeat-7.12.1-amd64.deb`
+1. `$ sudo dpkg -i auditbeat-7.12.1-amd64.deb`
+1. `$ cat /usr/share/auditbeat/README.md`
+1. Add the lines below to: `/etc/auditbeat/auditbeat.yml`
+    <pre><code>
+    setup.kibana:
+      host: "http://selks.nwsecdocker.jhu.edu:5601"
+
+    output.elasticsearch:
+      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
+    </code></pre>
+1. cd into `/usr/share/auditbeat`
+1. `$ sudo auditbeat setup --path.config /etc/auditbeat-c auditbeat.yml --dashboards -e`
+1. Version for elastic-stack components should match; to query auditbeatversion, use:
+    * `$ sudo /usr/share/auditbeat/bin/auditbeat--version`
 
 # Useful links
 * https://github.com/StamusNetworks/SELKS
