@@ -26,18 +26,20 @@
     * `$ sudo dpkg -i geoipupdate_4.3.0_linux_amd64.deb`
     * `$ sudo cp GeoIP.conf /etc/.`
 1. Once [geoipupdate](https://github.com/maxmind/geoipupdate) is installed and licensed, run: `$ sudo selks-molochdb-init-setup_stamus`
-1. Upgrade SELKS by running: `$ sudo selks-upgrade_stamus`
+1. Elasticsearch setup docs [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html)
+1. Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
+    <pre><code>
+    network.host: "0.0.0.0"
+    http.port: 9200
+    </code></pre>
+1. Kibana setup docs [here](https://www.elastic.co/guide/en/kibana/current/setup.html)
 1. Add the lines below to: `/etc/kibana/kibana.yml`
     <pre><code>
     server.host: "0.0.0.0"
     server.port: 5601
     elasticsearch.ssl.verificationMode: none
     </code></pre>
-1. Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
-    <pre><code>
-    network.host: "0.0.0.0"
-    http.port: 9200
-    </code></pre>
+1. Logstash setup docks [here](https://www.elastic.co/guide/en/logstash/current/setup-logstash.html)
 1. Add the lines below to: `/etc/logstash/logstash.yml`
     <pre><code>
     modules:
