@@ -70,11 +70,15 @@
 1. Shutdown the VM and take a snapshot
 ## Setup elasticsearch
 1. Elasticsearch setup docs [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html)
-1. Configure the network settings
+1. Configure the settings
     * Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
         <pre><code>
-        network.host: "selks.nwsecdocker.jhu.edu"
+        cluster.name: my-application
+        node.name: node-1
+        network.host: 192.168.25.110
         http.port: 9200
+        discovery.seed_hosts: ["192.168.15.110"]
+        cluster.initial_master_nodes: ["node_1"]
         </code></pre>
 ## Setup Kibana
 1. Kibana setup docs [here](https://www.elastic.co/guide/en/kibana/current/setup.html)
