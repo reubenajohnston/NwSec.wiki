@@ -45,6 +45,8 @@
         * Specify 192.168.25.10 as additional dns servers
         * Specify nwsecdocker.jhu.edu as additional search domain
         * Select Routes and click the ignore automatically obtained routes checkbox
+    * edit /etc/NetworkManager/system-connections/Wired\ connection\ 2.nmconnection and specify 'dns-priority=1' in [ipv4]
+    * edit /etc/NetworkManager/system-connections/Wired\ connection\ 1 and specify 'dns-priority=2' in [ipv4]
 1. setup dhcp
     * Run sudo ifconfig and determine the mac address of ens34
     * Update your entry for selks.nwsecdocker.jhu.edu in the etc_dhcp_dhcpd.conf file of our dhcp server Docker container with the above mac address
@@ -71,20 +73,26 @@
 1. Configure the network settings
     * Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
         <pre><code>
-        network.host: 192.168.25.110
+        network.host: "selks.nwsecdocker.jhu.edu"
+        http.port: 9200
         </code></pre>
 ## Setup Kibana
 1. Kibana setup docs [here](https://www.elastic.co/guide/en/kibana/current/setup.html)
-1. Add the lines below to: `/etc/kibana/kibana.yml`
-    <pre><code>
-    server.host: "0.0.0.0"
-    server.port: 5601
-    elasticsearch.ssl.verificationMode: none
-    </code></pre>
+1. Configure the network settings
+    * Add the lines below to: `/etc/kibana/kibana.yml`
+        <pre><code>
+        server.port: 5601
+        server.host: "selks.nwsecdocker.jhu.edu"
+        server.name: "selks"
+        elasticsearch.hosts: ["http://selks.nwsecdocker.jhu.edu:9200"]
+        elasticsearch.ssl.verificationMode: none
+        </code></pre>
 ## Setup Logstash
 1. Logstash setup docks [here](https://www.elastic.co/guide/en/logstash/current/setup-logstash.html)
 1. Add the lines below to: `/etc/logstash/logstash.yml`
     <pre><code>
+    http.host: "selks.nwsecdocker.jhu.edu"
+    http.port: 9600-9700
     modules:
       - name: netflow
         var.input.udp.port: 2055
@@ -94,9 +102,6 @@
         var.kibana.scheme: http
         var.kibana.ssl.enabled: false
         var.kibana.ssl.verification_mode: disable
-
-    http.host: "172.16.0.20"
-    http.port: 9600-9700
     </code></pre>
 1. Add the missing lines below to: `/etc/logstash/conf.d/logstash.conf`
     <pre><code>
