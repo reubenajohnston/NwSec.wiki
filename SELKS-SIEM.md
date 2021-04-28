@@ -41,24 +41,39 @@
 1. setup the second network adapter
     * start nm-connection-editor
     * Create a Wired connection 2 that connects to ens34 on VMnet1
-    * On IPv4 SEttings:
+    * On IPv4 Settings:
         * Specify 192.168.25.10 as additional dns servers
         * Specify nwsecdocker.jhu.edu as additional search domain
         * Select Routes and click the ignore automatically obtained routes checkbox
+1. setup dhcp
+    * Run sudo ifconfig and determine the mac address of ens34
+    * Update your entry for selks.nwsecdocker.jhu.edu in the etc_dhcp_dhcpd.conf file of our dhcp server Docker container with the above mac address
+    * Upload the etc_dhcp_dhcpd.conf file into the dhcp server Docker container
+    * On the dhcp server, run 
+        * `# systemctl daemon-reload`
+        * `# systemctl restart isc-dhcp-server`
+    * On the SELKS VM, reboot, or run `$ sudo dhclient -v ens34`
 1. Run FirstTime-Setup and select ens34 and FPC
 1. `$ sudo apt-get update`
 1. Read the instructions [here](https://github.com/StamusNetworks/SELKS/wiki/First-time-setup) and run: `$ sudo selks-first-time-setup_stamus.sh script
 1. Setup Moloch/Geoip (see details [here](https://molo.ch/faq#maxmind and [here](https://github.com/maxmind/geoipupdate))
     * `$ sudo dpkg -i geoipupdate_4.3.0_linux_amd64.deb`
+1. Download the config file and copy it to your VM (e.g., using a shared folder)
     * `$ sudo cp GeoIP.conf /etc/.`
 1. Once [geoipupdate](https://github.com/maxmind/geoipupdate) is installed and licensed, run: `$ sudo selks-molochdb-init-setup_stamus`
+    * For setup retention policy, specify y
+    * For maxFileSizeG, specify 1
+    * For maximum rotation time (minutes), specify 10
+1. $ sudo selks-upgrade_stamus
 1. Shutdown the VM and take a snapshot
+## Setup elasticsearch
 1. Elasticsearch setup docs [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/setup.html)
 1. Add the lines below to: `/etc/elasticsearch/elasticsearch.yml`
     <pre><code>
     network.host: "0.0.0.0"
     http.port: 9200
     </code></pre>
+## Setup Kibana
 1. Kibana setup docs [here](https://www.elastic.co/guide/en/kibana/current/setup.html)
 1. Add the lines below to: `/etc/kibana/kibana.yml`
     <pre><code>
@@ -66,6 +81,7 @@
     server.port: 5601
     elasticsearch.ssl.verificationMode: none
     </code></pre>
+## Setup Logstash
 1. Logstash setup docks [here](https://www.elastic.co/guide/en/logstash/current/setup-logstash.html)
 1. Add the lines below to: `/etc/logstash/logstash.yml`
     <pre><code>
