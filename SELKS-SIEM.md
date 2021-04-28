@@ -167,7 +167,7 @@
     * elasticsearch - `$ netstat -an | grep 9200`
     * kibana - `$ netstat -an | grep 5601`
 * Version for elastic-stack components should match; to query versions for elastic-stack software components, use:
-    * `$ sudo /usr/share/kibana/bin/kibana --version`
+    * `$ sudo /usr/share/kibana/bin/kibana -c /etc/kibana/kibana.yml --allow-root --version`
     * `$ sudo /usr/share/elasticsearch/bin/elasticsearch --version`
     * `$ sudo /usr/share/logstash/bin/logstash --version`
 * Clear out elasticsearch database using: `$ sudo curl -X DELETE 'http://172.16.0.20:9200/_all'`
