@@ -54,31 +54,17 @@
 * Default settings replicate shards; having only one cluster, duplicated shards will be unassigned and generate warnings; this is expected behavior and not an issue
 * https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html
 
-# Packetbeat
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/packetbeat/packetbeat-7.12.1-amd64.deb`
-1. `$ sudo dpkg -i packetbeat-6.8.8-amd64.deb`
-1. `$ cat /usr/share/packetbeat/README.md`
-1. Add the lines below to: `/etc/packetbeat/packetbeat.yml`
-    <pre><code>
-    setup.kibana:
-      host: "http://selks.nwsecdocker.jhu.edu:5601"
-
-    output.elasticsearch:
-      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
-    </code></pre>
-1.  cd into `/usr/share/packetbeat`
-1. `$ sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
-1. Version for elastic-stack components should match; to query packetbeat version, use:
-    * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
-1. ` sudo systemctl enable packetbeat`
-1. ` sudo systemctl start packetbeat`
-
 # Beats
 1. Download the *.deb packages using `$ ./downloadbeats.sh`
 1. Install Filebeat using `$ ./installbeats.sh -c <CONTAINERNAME> -f
 1. Install Heartbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -H
 1. Install Metricbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -m
 1. Install Packetbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -p
+1. To query versions, use:
+    * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
+    * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
+    * `$ sudo /usr/share/filebeat/bin/filebeat --version`
+    * `$ sudo /usr/share/heartbeat/bin/heartbeat --version`
 
 # Auditbeat
 It doesn't look like we can install Auditbeat in a Docker container.  Install it to the VM instead.
@@ -95,8 +81,15 @@ It doesn't look like we can install Auditbeat in a Docker container.  Install it
     </code></pre>
 1. cd into `/usr/share/auditbeat`
 1. `$ sudo auditbeat setup --path.config /etc/auditbeat-c auditbeat.yml --dashboards -e`
-1. Version for elastic-stack components should match; to query auditbeatversion, use:
-    * `$ sudo /usr/share/auditbeat/bin/auditbeat--version`
+1. To query auditbeatversion, use: * `$ sudo /usr/share/auditbeat/bin/auditbeat--version`
+
+# Upload Dashboards for Beats
+It is only necessary to run once for each Beat type
+1. cd into `/usr/share/packetbeat` and `$ sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
+1. cd into `/usr/share/metricbeat` and `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
+1. cd into `/usr/share/filebeat` and `$ sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
+1. cd into `/usr/share/heartbeat` and `$ sudo heartbeat setup --path.config /etc/heartbeat -c heartbeat.yml -e`
+1. cd into `/usr/share/auditbeat` and `$ sudo auditbeat setup --path.config /etc/auditbeat-c auditbeat.yml --dashboards -e`  
 
 # Useful links
 * https://github.com/StamusNetworks/SELKS
