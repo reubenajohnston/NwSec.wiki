@@ -190,6 +190,8 @@
 1. `$ sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
 1. Version for elastic-stack components should match; to query packetbeat version, use:
     * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
+1. ` sudo systemctl enable packetbeat`
+1. ` sudo systemctl start packetbeat`
 
 # Metricbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-7.12.1-amd64.deb`
@@ -208,6 +210,8 @@
 1. `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
 1. Version for elastic-stack components should match; to query metricbeat version, use:
     * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
+1. ` sudo systemctl enable metricbeat`
+1. ` sudo systemctl start metricbeat`
 
 # Filebeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-7.12.1-amd64.deb`
@@ -226,6 +230,8 @@
 1. `$ sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
 1. Version for elastic-stack components should match; to query filebeat version, use:
     * `$ sudo /usr/share/filebeat/bin/filebeat --version`
+1. ` sudo systemctl enable filebeat`
+1. ` sudo systemctl start filebeat`
 
 # Heartbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/heartbeat/heartbeat-7.12.1-amd64.deb`
@@ -243,6 +249,8 @@
 1. `$ sudo heartbeat setup --path.config /etc/heartbeat -c heartbeat.yml -e`
 1. Version for elastic-stack components should match; to query heartbeat version, use:
     * `$ sudo /usr/share/heartbeat/bin/heartbeat --version`
+1. ` sudo systemctl enable heartbeat-elastic`
+1. ` sudo systemctl start heartbeat-elastic`
 
 # Auditbeat
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/auditbeat/auditbeat-7.12.1-amd64.deb`
