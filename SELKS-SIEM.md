@@ -151,7 +151,7 @@
       }
     }
     </code></pre>
-1. Setup logstash: `$ cd /usr/share/logstash && sudo bin/logstash --setup --path.settings /etc/logstash -e`
+1. Load logstash index templates into Elasticsearch and dashboards into Kibana: `$ cd /usr/share/logstash && sudo bin/logstash --setup --path.settings /etc/logstash -e`
 1. From Kibana web interface, select Monitoring and enable monitoring
 
 ## Miscellaneous notes for SELKS
