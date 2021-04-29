@@ -73,66 +73,15 @@
 1. ` sudo systemctl enable packetbeat`
 1. ` sudo systemctl start packetbeat`
 
-# Metricbeat
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-7.12.1-amd64.deb`
-1. `$ sudo dpkg -i metricbeat-6.8.8-amd64.deb`
-1. `$ cat /usr/share/metricbeat/README.md`
-1. Add the lines below to: `/etc/metricbeat/metricbeat.yml`
-    <pre><code>
-    setup.kibana:
-      host: "http://selks.nwsecdocker.jhu.edu:5601"
-
-    output.elasticsearch:
-      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
-    </code></pre>
-1. in `/etc/metricbeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
-1. cd into `/usr/share/metricbeat`
-1. `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
-1. Version for elastic-stack components should match; to query metricbeat version, use:
-    * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
-1. ` sudo systemctl enable metricbeat`
-1. ` sudo systemctl start metricbeat`
-
-# Filebeat
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-7.12.1-amd64.deb`
-1. `$ sudo dpkg -i filebeat-6.8.8-amd64.deb`
-1. `$ cat /usr/share/filebeat/README.md`
-1. Add the lines below to: `/etc/filebeat/filebeat.yml`
-    <pre><code>
-    setup.kibana:
-      host: "http://selks.nwsecdocker.jhu.edu:5601"
-
-    output.elasticsearch:
-      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
-    </code></pre>
-1. in `/etc/filebeat/modules.d/` rename `nginx.yml.disabled` to `nginx.yml`
-1. cd into `/usr/share/filebeat`
-1. `$ sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
-1. Version for elastic-stack components should match; to query filebeat version, use:
-    * `$ sudo /usr/share/filebeat/bin/filebeat --version`
-1. ` sudo systemctl enable filebeat`
-1. ` sudo systemctl start filebeat`
-
-# Heartbeat
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/heartbeat/heartbeat-7.12.1-amd64.deb`
-1. `$ sudo dpkg -i heartbeat-7.12.1-amd64.deb`
-1. `$ cat /usr/share/heartbeat/README.md`
-1. Add the lines below to: `/etc/heartbeat/heartbeat.yml`
-    <pre><code>
-    setup.kibana:
-      host: "http://selks.nwsecdocker.jhu.edu:5601"
-
-    output.elasticsearch:
-      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
-    </code></pre>
-1. cd into `/usr/share/heartbeat`
-1. `$ sudo heartbeat setup --path.config /etc/heartbeat -c heartbeat.yml -e`
-1. Version for elastic-stack components should match; to query heartbeat version, use:
-    * `$ sudo /usr/share/heartbeat/bin/heartbeat --version`
-1. ` sudo systemctl enable heartbeat-elastic`
-1. ` sudo systemctl start heartbeat-elastic`
+# Beats
+1. Download the *.deb packages using `$ ./downloadbeats.sh`
+1. Install Filebeat using `$ ./installbeats.sh -c <CONTAINERNAME> -f
+1. Install Heartbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -H
+1. Install Metricbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -m
+1. Install Packetbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -p
 
 # Auditbeat
+It doesn't look like we can install Auditbeat in a Docker container.  Install it to the VM instead.
 1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/auditbeat/auditbeat-7.12.1-amd64.deb`
 1. `$ sudo dpkg -i auditbeat-7.12.1-amd64.deb`
 1. `$ cat /usr/share/auditbeat/README.md`
