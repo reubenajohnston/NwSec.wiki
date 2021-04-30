@@ -33,7 +33,8 @@
 1. Share a cloned copy of our NwSec repository with the VM
 1. Run `$ sudo config_networking.sh` (this [file](https://github.com/jhu-information-security-institute/NwSec/blob/master/applications/selkssvr/selks/config_networking.sh)), when it finishes VM reboots
 1. Run `$ sudo config_selks.sh` (this [file](https://github.com/jhu-information-security-institute/NwSec/blob/master/applications/selkssvr/selks/config_selks.sh), when it finishes VM reboots
-1. From Kibana web interface, select Monitoring and enable monitoring
+1. Rules management is via this [page](https://selks.nwsecdocker.jhu.edu/rules)
+1. Kibana access is via this [page](https://selks.nwsecdocker.jhu.edu:5601)
 
 ## Miscellaneous notes for SELKS
 * Query elastic-stack components using:
