@@ -36,6 +36,12 @@
 1. Rules management is via this [page](https://selks.nwsecdocker.jhu.edu/rules)
 1. Kibana access is via this [page](https://selks.nwsecdocker.jhu.edu:5601)
 
+# Configuration
+1. In Kibana, go to Management->Stack Management
+1. Select Index patterns
+    * Create index patterns for aliases `filebeat-7.12.1`, `heartbeat-7.12.1`, `metricbeat-7.12.1`, `packetbeat-7.12.1`, and `logstash-*`
+    * Each is created separately and should have `@timestamp` selected for their time field
+
 ## Miscellaneous notes for SELKS
 * Query elastic-stack components using:
     * [logstash API](https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html): `$ sudo curl -XGET 'selks.nwsecdocker.jhu.edu:9600/?pretty'`
