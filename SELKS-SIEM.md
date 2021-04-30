@@ -30,8 +30,9 @@
 1. Install VMware tools and create shared folders
 1. Shut the VM down and take a snapshot
 1. Boot the VM again
-1. Run `$ sudo config_networking.sh`, when it finishes VM reboots
-1. Run `$ sudo config_selks.sh`, when it finishes VM reboots
+1. Share a cloned copy of our NwSec repository with the VM
+1. Run `$ sudo config_networking.sh` (this [file](https://github.com/jhu-information-security-institute/NwSec/blob/master/applications/selkssvr/selks/config_networking.sh)), when it finishes VM reboots
+1. Run `$ sudo config_selks.sh` (this [file](https://github.com/jhu-information-security-institute/NwSec/blob/master/applications/selkssvr/selks/config_selks.sh), when it finishes VM reboots
 1. From Kibana web interface, select Monitoring and enable monitoring
 
 ## Miscellaneous notes for SELKS
