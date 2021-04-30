@@ -17,7 +17,7 @@
 * [Heartbeat](https://www.elastic.co/beats/heartbeat) monitors services for their availability with active probing.
 * [Auditbeat](https://www.elastic.co/beats/auditbeat) collects your Linux audit framework data and monitors the integrity of your files.
 
-# Installation
+# SELKS installation (SELKS VM)
 1. Download the SELKS, Debian-based *.iso [here](https://www.stamus-networks.com/scirius-open-source) and install it in a VM
     * Create a VM (64-bit Debian template) using the *.iso downloaded from above
     * Create a disk that is at least 35GB
@@ -36,11 +36,48 @@
 1. Rules management is via this [page](https://selks.nwsecdocker.jhu.edu/rules)
 1. Kibana access is via this [page](https://selks.nwsecdocker.jhu.edu:5601)
 
-# Configuration
+# Beats installation (hosts running in Docker containers)
+1. Download the *.deb packages using `$ ./downloadbeats.sh`
+1. Install Filebeat using `$ ./installbeats.sh -c <CONTAINERNAME> -f
+1. Install Heartbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -H
+1. Install Metricbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -m
+1. Install Packetbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -p
+1. To query versions, use:
+    * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
+    * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
+    * `$ sudo /usr/share/filebeat/bin/filebeat --version`
+    * `$ sudo /usr/share/heartbeat/bin/heartbeat --version`
+
+## Auditbeat
+It doesn't look like we can install Auditbeat in a Docker container.  Install it to the VM instead.
+1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/auditbeat/auditbeat-7.12.1-amd64.deb`
+1. `$ sudo dpkg -i auditbeat-7.12.1-amd64.deb`
+1. `$ cat /usr/share/auditbeat/README.md`
+1. Add the lines below to: `/etc/auditbeat/auditbeat.yml`
+    <pre><code>
+    setup.kibana:
+      host: "http://selks.nwsecdocker.jhu.edu:5601"
+
+    output.elasticsearch:
+      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
+    </code></pre>
+1. cd into `/usr/share/auditbeat`
+1. `$ sudo auditbeat setup --path.config /etc/auditbeat-c auditbeat.yml --dashboards -e`
+1. To query auditbeatversion, use: * `$ sudo /usr/share/auditbeat/bin/auditbeat--version`
+
+# SELKS configuration
 1. In Kibana, go to Management->Stack Management
 1. Select Index patterns
     * Create index patterns for aliases `filebeat-7.12.1`, `heartbeat-7.12.1`, `metricbeat-7.12.1`, `packetbeat-7.12.1`, and `logstash-*`
     * Each is created separately and should have `@timestamp` selected for their time field
+1. Upload Dashboards for Beats
+    * Note: it is only necessary to run once for each Beat type
+    * From a beats host:
+        * To import packetbeat dashboard: `cd /usr/share/packetbeat && sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
+        * To import metricbeat dashboard: `cd /usr/share/metricbeat && sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
+        * To import filebeat dashboard: `cd /usr/share/filebeat && sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
+        * To import heartbeat dashboard: `cd /usr/share/heartbeat && sudo heartbeat setup --path.config /etc/heartbeat -c heartbeat.yml -e`
+        * To import auditbeat dashboard: `cd /usr/share/auditbeat && sudo auditbeat setup --path.config /etc/auditbeat-c auditbeat.yml --dashboards -e`  
 
 ## Miscellaneous notes for SELKS
 * Query elastic-stack components using:
@@ -61,43 +98,6 @@
 * Clear out elasticsearch database using: `$ sudo curl -X DELETE 'http://selks.nwsecdocker.jhu.edu:9200/_all'`
 * Default settings replicate shards; having only one cluster, duplicated shards will be unassigned and generate warnings; this is expected behavior and not an issue
 * https://www.elastic.co/guide/en/logstash/current/monitoring-logstash.html
-
-# Beats
-1. Download the *.deb packages using `$ ./downloadbeats.sh`
-1. Install Filebeat using `$ ./installbeats.sh -c <CONTAINERNAME> -f
-1. Install Heartbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -H
-1. Install Metricbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -m
-1. Install Packetbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -p
-1. To query versions, use:
-    * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
-    * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
-    * `$ sudo /usr/share/filebeat/bin/filebeat --version`
-    * `$ sudo /usr/share/heartbeat/bin/heartbeat --version`
-
-# Auditbeat
-It doesn't look like we can install Auditbeat in a Docker container.  Install it to the VM instead.
-1. `$ curl -L -O https://artifacts.elastic.co/downloads/beats/auditbeat/auditbeat-7.12.1-amd64.deb`
-1. `$ sudo dpkg -i auditbeat-7.12.1-amd64.deb`
-1. `$ cat /usr/share/auditbeat/README.md`
-1. Add the lines below to: `/etc/auditbeat/auditbeat.yml`
-    <pre><code>
-    setup.kibana:
-      host: "http://selks.nwsecdocker.jhu.edu:5601"
-
-    output.elasticsearch:
-      hosts: ["selks.nwsecdocker.jhu.edu:9200"]
-    </code></pre>
-1. cd into `/usr/share/auditbeat`
-1. `$ sudo auditbeat setup --path.config /etc/auditbeat-c auditbeat.yml --dashboards -e`
-1. To query auditbeatversion, use: * `$ sudo /usr/share/auditbeat/bin/auditbeat--version`
-
-# Upload Dashboards for Beats
-It is only necessary to run once for each Beat type
-1. cd into `/usr/share/packetbeat` and `$ sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
-1. cd into `/usr/share/metricbeat` and `$ sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
-1. cd into `/usr/share/filebeat` and `$ sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
-1. cd into `/usr/share/heartbeat` and `$ sudo heartbeat setup --path.config /etc/heartbeat -c heartbeat.yml -e`
-1. cd into `/usr/share/auditbeat` and `$ sudo auditbeat setup --path.config /etc/auditbeat-c auditbeat.yml --dashboards -e`  
 
 # Useful links
 * https://github.com/StamusNetworks/SELKS
