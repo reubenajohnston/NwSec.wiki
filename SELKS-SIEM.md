@@ -76,7 +76,7 @@ It doesn't look like we can install Auditbeat in a Docker container.  Install it
         * To import packetbeat dashboard: `cd /usr/share/packetbeat && sudo packetbeat setup --path.config /etc/packetbeat -c packetbeat.yml --dashboards -e`
         * To import metricbeat dashboard: `cd /usr/share/metricbeat && sudo metricbeat setup --path.config /etc/metricbeat -c metricbeat.yml --dashboards -e`
         * To import filebeat dashboard: `cd /usr/share/filebeat && sudo filebeat setup --path.config /etc/filebeat -c filebeat.yml --dashboards -e`
-        * To import heartbeat dashboard: `cd /usr/share/heartbeat && sudo heartbeat setup --path.config /etc/heartbeat -c heartbeat.yml --dashboards -e`
+        * It doesn't look as if heartbeat has dashboards to import
         * To import auditbeat dashboard: `cd /usr/share/auditbeat && sudo auditbeat setup --path.config /etc/auditbeat -c auditbeat.yml --dashboards -e`  
 
 ## Miscellaneous notes for SELKS
