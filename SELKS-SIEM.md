@@ -43,7 +43,7 @@
 1. From the VM, install Heartbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -H
 1. From the VM, install Metricbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -m
 1. From the VM, install Packetbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -p
-1. To query versions, use:
+1. To query versions, from the container, use:
     * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
     * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
     * `$ sudo /usr/share/filebeat/bin/filebeat --version`
