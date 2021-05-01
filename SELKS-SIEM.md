@@ -37,11 +37,12 @@
 1. Kibana access is via this [page](https://selks.nwsecdocker.jhu.edu:5601)
 
 # Beats installation (hosts running in Docker containers)
-1. Download the *.deb packages using `$ ./downloadbeats.sh`
-1. Install Filebeat using `$ ./installbeats.sh -c <CONTAINERNAME> -f
-1. Install Heartbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -H
-1. Install Metricbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -m
-1. Install Packetbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -p
+1. From the VM, download the *.deb packages using `$ ./downloadbeats.sh`
+1. From the VM, install Filebeat using `$ ./installbeats.sh -c <CONTAINERNAME> -f
+    * From the container, enable Filebeat modules (e.g., system) using `# filebeat modules enable <MODULENAME>`
+1. From the VM, install Heartbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -H
+1. From the VM, install Metricbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -m
+1. From the VM, install Packetbeat using `$ ./installbeats.sh -c <CONTAINERNAME> -p
 1. To query versions, use:
     * `$ sudo /usr/share/packetbeat/bin/packetbeat --version`
     * `$ sudo /usr/share/metricbeat/bin/metricbeat --version`
