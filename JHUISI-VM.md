@@ -131,7 +131,6 @@
     * Install a minimal desktop
         ```
         `$ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute`
-        `$ sudo tasksel`
         `$ sudo tasksel install xubuntu-desktop`
         `$ sudo service lightdm start`
         ```
