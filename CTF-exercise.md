@@ -2,9 +2,14 @@
 * Players will host their own insecure nfs, mail, nginx, and terminal servers
 * Players will also host their own suricata server that monitors the servers above
 * Players will host their own attack VM
+* All player hosted systems will need an Internet-connected network interface, as well as a netsec.isi.jhu.edu-connected network interface
 * Teams will maintain their servers (to ensure they are operational and accessible) during the event
 * Teams will attack other student servers to obtain points
+* Teams will monitor their vulnerable servers to obtain points
 * Instructor will maintain webpage with current team scores
+* netsec.isi.jhu.edu infrastructure provides dns, dhcp, and email server used for submitting proof of scores
+    * netsec.isi.jhu.edu email server can also be used as an open relay server
+* Watch out for the tar pits and honeypots your sneaky Professor installed!
 
 # Rules
 * Attack system needs to be its own VM or PC separate from the other servers
