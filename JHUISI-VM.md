@@ -131,7 +131,7 @@
     * Install a minimal desktop
         ```
         `$ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y`
-        `$ sudo tasksel install xubuntu-desktop -y`
+        `$ sudo tasksel install xubuntu-desktop`
         `$ sudo service lightdm start`
         ```
 * Install VMWare tools
