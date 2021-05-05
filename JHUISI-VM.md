@@ -130,8 +130,8 @@
     * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
     * Install a minimal desktop
         ```
-        `$ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute`
-        `$ sudo tasksel install xubuntu-desktop`
+        `$ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y`
+        `$ sudo tasksel install xubuntu-desktop -y`
         `$ sudo service lightdm start`
         ```
 * Install VMWare tools
