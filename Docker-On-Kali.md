@@ -9,6 +9,7 @@
 * Enable Docker service to start after boot: `# systemctl enable docker --now`
 * Enable permissions for your user (requires logout or reboot): `# usermod -aG docker rjohn177`
 * Test Docker was installed correctly: `$ docker run hello-world`
+** If you are having troubles installing via apt, just download the *.deb packages directly (see [here](https://docs.docker.com/engine/install/ubuntu/))**
 
 # Managing storage for Docker containers
 * Create a new hard disk device and ext4 partition (e.g., /dev/sdb and /dev/sdb1)
