@@ -1,5 +1,8 @@
 # Overview
 * Players will host their own insecure nfs, mail, nginx, and terminal servers
+* Players will send instructor 
+    * ip addresses of their vulnerable servers (once the dhcp server assigns them one) and the open ports
+    * user names and passwords for accounts on their vulnerable servers
 * Players will also host their own suricata server that monitors the servers above
 * Players will host their own attack VM
 * All player hosted systems will need an Internet-connected network interface, as well as a netsec.isi.jhu.edu-connected network interface
@@ -29,24 +32,26 @@
 # Scoring
 * nginx server (live scores are available [here](http://128.220.249.6/)) will post the team names and names of their members, as well as current score for the team
 * Points
-    * 1 point for identifying another team's nfs server ip address and port for nfs server
-        * send me the ip address as proof
-    * 1 point for identifying another team's attack-vm (email server)
-        * send me the ip address as proof
-    * 5 points for determining username/password on another team's nfs server
+    * 1 point for identifying another team's server ip address and port for server
+        * send me the ip address and port as proof
+    * 1 point for identifying a honeypot server's ip address and ports
+        * send me the ip address and port as proof
+    * 1 point for identifying a tar pit server's ip address and port
+        * send me the ip address and port as proof
+    * 5 points for determining username/password on another team's server
         * send me the credentials and ip address as proof
     * 25 points for obtaining root access on another team's nfs server via privilege escalation
         * acquire the golden key as proof
-    * 5 points for spamming another team's attack VM
+    * 5 points for spamming another team's email server
         * cc me on the email as proof
-    * 10 points for spamming another team's attack VM via open relay server (include your team name in the email somewhere so we can score appropriately)
+    * 10 points for spamming another team's email server via open relay server (include your team name in the email somewhere so we can score appropriately)
         * cc me on the email as proof
     * 1 point for unique, creative versions of attacks (e.g., something funny added)
         * include details when submitting proof for the verification of items above
 
 # Knowledge to gather
 * Ip addresses of servers
-* Function of servers (nfs insecure, nfs secure, or attack/email)
+* Function of servers (nfs, email, terminal, honeypot, tar pit, etc.)
 * Usernames on servers
 * Passwords on servers
 * Open relay server IP
