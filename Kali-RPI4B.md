@@ -36,6 +36,10 @@
     13671874+0 records out
     6999999488 bytes (7.0 GB, 6.5 GiB) copied, 1449.97 s, 4.8 MB/s
     </code></pre>
+    * If the image is compressed via xz, then use something like:
+        <pre><code>
+        $ xzcat kali-linux-2020.1-rpi3-nexmon-64.img.xz | sudo dd of=/dev/sdc status=progress
+        </code></pre>
 1. Mount the first logical partition to edit cmdline.txt and config.txt
 `$ sudo mount /dev/sdc1 /mnt`
 1. Edit /mnt/cmdline.txt to contain the following
