@@ -2,10 +2,10 @@
 * To setup ns-public vpn, ensure that your VM has Internet connectivity
 * Install openvpn using: `$ sudo apt-get install openvpn`
 * Next, edit `/etc/network/interfaces` and add these lines:
-    <code>
-    allow-hotplug tap0
-    iface tap0 inet dhcp
-    </code>
+    ```
+    allow-hotplug tap0  
+    iface tap0 inet dhcp  
+    ````
 * Reload and restart networking using `$ sudo systemctl daemon-reload && sudo systemctl restart networking`
 * Start openvpn manually using: `$ sudo openvpn --config YOUROVPNFILENAME.ovpn`
 
