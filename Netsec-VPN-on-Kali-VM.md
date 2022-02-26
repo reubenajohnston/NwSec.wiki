@@ -1,5 +1,6 @@
 # NS-Public vpn on Kali VM
-* To setup ns-public vpn, install openvpn using: `$ sudo apt-get install openvpn`
+* To setup ns-public vpn, ensure that your VM has Internet connectivity
+* Install openvpn using: `$ sudo apt-get install openvpn`
 * Next, edit `/etc/network/interfaces` and add these lines:
     <code>
     allow-hotplug tap0
