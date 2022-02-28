@@ -6,7 +6,8 @@
 * Wired ethernet connected to internet
 * Wired ethernet connected to development machine
 * Spare Wireless transceiver connected to development machine
-# Install sequence (is a super PITA)
+# Initial install sequence (is a super PITA)
+* It is necessary to initially use the serial console terminal interface
 * Boot the APU4 with live Debian image (see [here](https://www.debian.org/CD/live/)) on USB thumb drive
 * Install Debian on the APU4 mSATA
 * Boot Debian on the APU4 mSATA
@@ -16,6 +17,9 @@
 * Power down the APU4 and boot it using a Debian live USB thumb drive
 * Use parted to resize the root file system to the available remaining size of the mSATA drive
 * Reboot the APU4
+# Upgrade install sequence
+* Log in to the LuCI web interface
+* There is a firmware upgrade section under Administration that allows for uploading+programming of updated images
 # Build OpenWrt
 * See the Dockerfile in the repo
 # Setup OpenWrt
