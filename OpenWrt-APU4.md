@@ -5,7 +5,6 @@
 * x2 Kingston DataTraveler 100G3 USB3.0 16GB thumb drives (note: this device has compatibility issues with USB thumb drives and this one is confirmed to work)
 * Wired ethernet connected to internet
 * Wired ethernet connected to development machine
-* Spare Wireless transceiver connected to development machine
 # Initial install sequence (is a super PITA)
 * It is necessary to initially use the serial console terminal interface
 * Boot the APU4 with live Debian image (see [here](https://www.debian.org/CD/live/)) on USB thumb drive
