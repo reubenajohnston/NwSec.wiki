@@ -22,6 +22,8 @@
 # Build OpenWrt
 * See the Dockerfile in the repo
 # Setup OpenWrt
+1. /etc/config has many configuration files
+## Setup Softflowd
 1. Install softflowd using `$ opkg install softflowd`
 1. Edit `/etc/config/softflowd`:
     <pre><code>
