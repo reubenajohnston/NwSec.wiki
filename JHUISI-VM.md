@@ -52,6 +52,7 @@
         * Install the GRUB bootloader to your partitioned device
     * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
     * Install VMWare tools
+        `$ apt install open-vm-tools-desktop open-vm-tools`
         * Mount the linux *.iso that is in your VMWare installation folder
         `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
         `$ cd /tmp`
