@@ -8,6 +8,8 @@
     * Kali
     * Ubuntu server
     * OpenWrt
+* Networking
+    * [netsec vpn](https://github.com/jhu-information-security-institute/NwSec/wiki/Netsec-VPN-on-Kali-VM)
 * Hardware
     * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
