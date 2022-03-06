@@ -12,6 +12,7 @@
         * [OpenWrt-BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt-BPIR64)
 * Networking
     * [netsec vpn](https://github.com/jhu-information-security-institute/NwSec/wiki/Netsec-VPN-on-Kali-VM)
+    * [SELKS SIEM](https://github.com/jhu-information-security-institute/NwSec/wiki/SELKS-SIEM)
 * Hardware
     * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
