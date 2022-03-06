@@ -27,3 +27,21 @@
     * When attached, exit it using `$ exit`
     * Gracefully stop a running container from outside the attached terminal using `$ docker stop [option] container_id`
     * Kill a running container from outside the attached terminal using `$ docker kill [option] container_id`
+
+# Setup VM hard disk for Docker
+* Create the device:
+    * VM->Settings, Add new device
+    * Specify Hard Disk and select next
+    * Specify SCSI and select next
+    * Specify Create a new virtual disk and select next
+    * Specify the size (I typically use 50GB) and split the virtual disk into multiple files, then select next
+    * Name the disk file <OS> <VER>-Docker and save it in the same directory as your VM (e.g., Kali 2020.3-docker) and select finish
+    * Reboot the VM
+* Prepare the partition
+    * Run gparted to determine the device of the new disk ($ sudo gparted)
+    * New device should be unallocated and the same size that was specified above (e.g., /dev/sdb)
+    * Create a msdos partition table on the device using Device->Create Partition Table
+    * Create a new ext4 partition on it using Partition->New and specify docker for Label, ext4 for File system
+    * Select apply all operations (checkbox in toolbar)
+    * Close gparted
+* Your new partition will show up in /dev with a 1 appended to the device (e.g., /dev/sdb1)
