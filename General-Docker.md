@@ -9,6 +9,10 @@
 * Copy a file to a container using `$ docker cp hostsrcfile container_id:containerdstfile`
 * Save the state of a container using `$ docker commit container_id username/imagename`
     * Optionally you can include commit messages with `-m 'message details in quotes'`
+* See the commit history of a container (similar to VMware snapshots)
+    * `$ docker history imagename`
+* Revert to a previous commit (similar to reverting to a VMware snapshot)
+    * `$ docker tag tagnumber imagename
 * Run or attach to running containers
     * Run a container using `$ docker run container_image /bin/bash`
     * Run a container interactively using `$ docker run -t -i container_image /bin/bash`
