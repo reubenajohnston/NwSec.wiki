@@ -13,11 +13,12 @@
     * Run a container using `$ docker run container_image /bin/bash`
     * Run a container interactively using `$ docker run -t -i container_image /bin/bash`
         * `-d`-containers started in detached mode exit when the root process used to run the container exits
-        * `-d=false`-starts container in foreground mode (default) and optionally
-            * `-a=[]`-Attach to `STDIN`, `STDOUT` and/or `STDERR`
-            * `-t`-Allocate a pseudo-tty
-            * `-i`-Keep STDIN open even if not attached 
-    * Attach to an already running container using `$ docker attach container_id`
+        * `-d=false`-starts container in foreground mode (default)
+    * Attach to a container terminal’s standard input, output, and error
+        * Options below can be included in the run command above
+        * `-a=[]`-Attach to `STDIN`, `STDOUT` and/or `STDERR`
+        * `-t`-Allocate a pseudo-tty
+        * `-i`-Keep STDIN open even if not attached 
 * Leave and shutdown running containers (be sure to first save its state)
     * When attached, exit it using `$ exit`
     * Gracefully stop a running container from outside the attached terminal using `$ docker stop [option] container_id`
