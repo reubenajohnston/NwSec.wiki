@@ -9,6 +9,15 @@
 * Copy a file to a container using `$ docker cp hostsrcfile container_id:containerdstfile`
 * Save the state of a container using `$ docker commit container_id username/imagename`
     * Optionally you can include commit messages with `-m 'message details in quotes'`
+* Run or attach to running containers
+    * Run a container using `$ docker run container_image /bin/bash`
+    * Run a container interactively using `$ docker run -t -i container_image /bin/bash`
+        * `-d`-containers started in detached mode exit when the root process used to run the container exits
+        * `-d=false`-starts container in foreground mode (default) and optionally
+            * `-a=[]`-Attach to `STDIN`, `STDOUT` and/or `STDERR`
+            * `-t`-Allocate a pseudo-tty
+            * `-i`-Keep STDIN open even if not attached 
+    * Attach to an already running container using `$ docker attach container_id`
 * Leave and shutdown running containers (be sure to first save its state)
     * When attached, exit it using `$ exit`
     * Gracefully stop a running container from outside the attached terminal using `$ docker stop [option] container_id`
