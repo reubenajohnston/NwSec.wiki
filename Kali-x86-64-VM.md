@@ -86,43 +86,6 @@
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
-
-
-# Create additional disks
-* Create the device:
-    * VM->Settings, Add new device
-    * Specify Hard Disk and select next
-    * Specify SCSI and select next
-    * Specify Create a new virtual disk and select next
-    * Specify the size (I typically use 50GB) and split the virtual disk into multiple files, then select next
-    * Name the disk file <OS> <VER>-Docker and save it in the same directory as your VM (e.g., Kali 2020.3-docker) and select finish
-    * Reboot the VM
-* Prepare the partition
-    * Run gparted to determine the device of the new disk ($ sudo gparted)
-    * New device should be unallocated and the same size that was specified above (e.g., /dev/sdb)
-    * Create a msdos partition table on the device using Device->Create Partition Table
-    * Create a new ext4 partition on it using Partition->New and specify docker for Label, ext4 for File system
-    * Select apply all operations (checkbox in toolbar)
-    * Close gparted
-* Your new partition will show up in /dev with a 1 appended to the device (e.g., /dev/sdb1)
-
-# Applications
-* Install Terminator `# apt-get install terminator`
-<br/><img src="https://user-images.githubusercontent.com/11320686/74389117-39b3b580-4dcb-11ea-88d2-bb825042d1ec.png" width="100"><br/>
-* Install minicom using `# apt-get install minicom`
-* Install gparted using `# apt-get install gparted`
-* Install [[tftp]] server using `# apt-get install tftpd-hpa`
-* Install Docker as described by [[Docker-On-Kali]]
-
-## RPI4B development in Docker container
-* RPI4B devices are running [[Noobs]] bootloader and [[Kali-RPI]] or [[Ubuntu-Server-RPI]] OS
-
-## BPIR64 development in Docker container
-* BPIR64 devices are running [[Uboot]] bootloader and [[OpenWrt]] OS
-
-## APU4 development in Docker container
-* APU4 devices are running [[Coreboot]] bootloader and [[OPNSense]] OS
-
 # Useful websites
 * https://www.kali.org/news/official-kali-linux-docker-images/
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
