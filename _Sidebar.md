@@ -13,5 +13,5 @@
 * Hardware
     * RPI-4B
     * APU4
-    * BPI-R64
+    * [BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/BPIR64)
     * Switches
