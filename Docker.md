@@ -47,8 +47,7 @@
 * Your new partition will show up in /dev with a 1 appended to the device (e.g., /dev/sdb1)
 
 # Managing storage for Docker containers
-* Create a new hard disk device and ext4 partition (e.g., /dev/sdb and /dev/sdb1)
-    * See [here](https://github.com/jhu-information-security-institute/NwSec/wiki/JHUISI-VM#create-additional-disks)
+* Create a new hard disk device and ext4 partition as described above (e.g., /dev/sdb and /dev/sdb1)
 * Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker
 * Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
 * Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
