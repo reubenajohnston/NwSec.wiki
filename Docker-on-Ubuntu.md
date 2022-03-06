@@ -12,5 +12,9 @@
 * Test Docker was installed correctly: `$ docker run hello-world`
 * If you are having troubles installing via apt, just download the *.deb packages directly (see [here](https://docs.docker.com/engine/install/debian/) and note other OS are also described at similar links)
 
+# Docker usage specifics for Ubuntu
+* Create a default Ubuntu container
+    * Pull a default docker container for Ubuntu using `$ sudo docker pull ubuntu:20.04`
+
 # Useful websites
 * https://docs.docker.com/engine/install/ubuntu
