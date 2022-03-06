@@ -11,7 +11,7 @@
     * Ubuntu server
     * OpenWrt
 * Hardware
-    * RPI-4B
+    * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
     * [BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/BPIR64)
     * Switches
