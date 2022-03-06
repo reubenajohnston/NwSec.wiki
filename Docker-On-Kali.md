@@ -23,7 +23,7 @@
 
 # Docker usage specifics for Kali
 * Create a default Kali container
-    * Pull a default docker container for kali using `$ sudo docker pull kalilinux/kali-last-release`
+    * Pull a default docker container for kali using `$ docker pull kalilinux/kali-last-release`
 
 # Useful websites
 * Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
