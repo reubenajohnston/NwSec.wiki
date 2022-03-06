@@ -24,10 +24,6 @@
 # Docker usage specifics for Kali
 * Create a default Kali container
     * Pull a default docker container for kali using `$ sudo docker pull kalilinux/kali-last-release`
-* Run or attach to running containers
-    * Run a container using `$ docker run kalilinux/kali-last-release /bin/bash`
-    * Run a container interactively using `$ docker run -t -i kalilinux/kali-last-release /bin/bash`
-    * Attach to an already running container using `$ docker attach container_id`
 
 # Useful websites
 * Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
