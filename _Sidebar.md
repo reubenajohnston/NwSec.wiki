@@ -13,6 +13,8 @@
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
     * [BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/BPIR64)
     * Switches
+        * [Buffalo BS-GS2024]()
+        * [Netgear GSS1XXE](https://github.com/jhu-information-security-institute/NwSec/wiki/GSS108E)
     * Miscellaneous
         * [HDMI backpack](https://github.com/jhu-information-security-institute/NwSec/wiki/AdaFruit-Display)
         * [Custom 12VDC 8A](https://github.com/jhu-information-security-institute/NwSec/wiki/Custom-12VDC-8A-Power)
