@@ -54,3 +54,6 @@
 * Setup new ext4 partition to automount by editing `/etc/fstab` and adding the line below:
 
 ```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
+
+# Useful links
+* Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
