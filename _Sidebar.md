@@ -1,4 +1,4 @@
-* VMware
+* [VMware](https://github.com/jhu-information-security-institute/NwSec/wiki/VMWare)
     * Kali x86-64
     * Ubuntu x86-64
 * [Docker](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
