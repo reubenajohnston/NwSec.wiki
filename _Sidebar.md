@@ -7,7 +7,7 @@
 * [Linux](https://github.com/jhu-information-security-institute/NwSec/wiki/General-Linux)
     * Kali
     * Ubuntu server
-    * OpenWrt
+    * [OpenWrt](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt)
 * Networking
     * [netsec vpn](https://github.com/jhu-information-security-institute/NwSec/wiki/Netsec-VPN-on-Kali-VM)
 * Hardware
