@@ -12,7 +12,6 @@
 * If you are having troubles installing via apt, just download the *.deb packages directly (see [here](https://docs.docker.com/engine/install/debian/) and note other OS are also described at similar links)
 
 # Useful websites
-* Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
 * https://www.kali.org/docs/containers/installing-docker-on-kali/
 * https://www.kali.org/news/official-kali-linux-docker-images
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
