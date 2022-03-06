@@ -6,7 +6,7 @@
     * Kali RPI-4B
     * Ubuntu server x86-64
     * Ubuntu server RPI-4B
-* Linux
+* [Linux](https://github.com/jhu-information-security-institute/NwSec/wiki/General-Linux)
     * Kali
     * Ubuntu server
     * OpenWrt
