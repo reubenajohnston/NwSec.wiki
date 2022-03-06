@@ -1,6 +1,6 @@
-# Install Docker on Kali x86-64
+# Install Docker on Kali
 * `# cd /tmp`
-* `# printf "%s\n" "deb [arch=amd64] https://download.docker.com/linux/debian buster stable" | tee /etc/apt/sources.list.d/docker-ce.list`
+* `# printf "%s\n" "deb [arch=$(dpkg --print-architecture)] https://download.docker.com/linux/debian buster stable" | tee /etc/apt/sources.list.d/docker-ce.list`
 * Add Docker PGP key: `# $ curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/docker-ce-archive-keyring.gpg`
 * Update APT: `# apt-get update`
 * Install Docker: `# apt-get install -y docker-ce docker-ce-cli containerd.io`
