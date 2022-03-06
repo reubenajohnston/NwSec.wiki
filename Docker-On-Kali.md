@@ -7,7 +7,7 @@
 * Update APT: `# apt-get update`
 * Install Docker: `# apt-get install -y docker-ce docker-ce-cli containerd.io`
 * Enable Docker service to start after boot: `# systemctl enable docker --now`
-* Enable permissions for your user (requires logout or reboot): `# usermod -aG docker rjohn177`
+* Enable permissions for your user (requires logout or reboot): `# usermod -aG docker <USERNAME>`
 * Test Docker was installed correctly: `$ docker run hello-world`
 * If you are having troubles installing via apt, just download the *.deb packages directly (see [here](https://docs.docker.com/engine/install/debian/) and note other OS are also described at similar links)
 
