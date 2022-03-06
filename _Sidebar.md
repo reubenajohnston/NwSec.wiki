@@ -13,3 +13,8 @@
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
     * [BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/BPIR64)
     * Switches
+    * Miscellaneous
+        * [HDMI backpack](https://github.com/jhu-information-security-institute/NwSec/wiki/AdaFruit-Display)
+        * [Custom 12VDC 8A](https://github.com/jhu-information-security-institute/NwSec/wiki/Custom-12VDC-8A-Power)
+        * [FTDI USB serial](https://github.com/jhu-information-security-institute/NwSec/wiki/FTDI-USB-Serial)
+        * [SiLabs USB serial](https://github.com/jhu-information-security-institute/NwSec/wiki/SiLabs-USB-Serial)
