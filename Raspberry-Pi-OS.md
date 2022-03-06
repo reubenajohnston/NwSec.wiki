@@ -1,5 +1,5 @@
-# Raspbian on RPI
-* Download images [here](https://www.raspberrypi.org/downloads/raspbian)
+# RPI4B
+* Download images [here](https://www.raspberrypi.com/software/operating-systems/)
 * Use dd to image the sdcard (e.g., `# dd if=2020-02-13-raspbian-buster-full.img of=/dev/sdX status=progress; sync;`, where X is the number for your device)
     * Or, if it is compressed (e.g., `# unzip -p 2020-02-13-raspbian-buster-full.img | sudo dd of=/dev/sdX status=progress; sync;`, where X is the number for your device)
 * Default image needs editing of `config.txt`
