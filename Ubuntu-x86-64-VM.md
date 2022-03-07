@@ -80,7 +80,7 @@
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
 # Custom VMNet1 network between x2 Ubuntu server VMs
-** All files mentioned below are in https://github.com/jhu-information-security-institute/NwSec/tree/master/config/network-ubuntu**
+** All files mentioned below are in https://github.com/jhu-information-security-institute/NwSec/tree/master/config/network-ubuntu **
 * Create x7 additional network interfaces that are attached to VMnet1 and disable DHCP on VMnet1
 * Copy the Ubuntu server VM to a second version
     * Name the original Ubuntu server 1
