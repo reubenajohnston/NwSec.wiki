@@ -1,16 +1,20 @@
 * [VMware](https://github.com/jhu-information-security-institute/NwSec/wiki/VMWare)
-    * [Kali x86-64](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali-x86-64-VM)
-    * [Ubuntu x86-64](https://github.com/jhu-information-security-institute/NwSec/wiki/Ubuntu-x86-64-VM)
+    * [Kali x86-64 VM](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali-x86-64-VM)
+    * [Ubuntu Server x86-64 VM](https://github.com/jhu-information-security-institute/NwSec/wiki/Ubuntu-x86-64-VM)
 * [Docker](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
     * [Kali](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker-On-Kali)
-    * [Ubuntu server](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker-on-Ubuntu)
+    * [Ubuntu Server](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker-on-Ubuntu)
 * [Linux](https://github.com/jhu-information-security-institute/NwSec/wiki/General-Linux)
     * Kali
+        * [Kali-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali-RPI4B)
     * Ubuntu server
+        * [Ubuntu-Server-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Ubuntu-Server-RPI4B)
     * [OpenWrt](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt)
         * [OpenWrt-APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt-APU4)
         * [OpenWrt-BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt-BPIR64)
     * Raspberry Pi OS
+        * [RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Raspberry-Pi-OS)
+        * [Zero]()
 * Networking
     * [netsec vpn](https://github.com/jhu-information-security-institute/NwSec/wiki/Netsec-VPN-on-Kali-VM)
     * [wireshark](https://github.com/jhu-information-security-institute/NwSec/wiki/WireShark)
