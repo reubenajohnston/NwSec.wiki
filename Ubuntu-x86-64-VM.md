@@ -100,10 +100,10 @@ managed=false
 
 Boot order:
 * Boot Ubuntu server 2
-    * Start dnssvr (uses ens38, static ip)
-    * Start dhcpsvr (uses ens39, static ip)
-    * Configure dhcp assigned addresses by running the following commands
-	* `# ~/netplan/warmstart_netplan.sh -c ~/100_config.yaml`
+    * Start dnssvr (uses ens38, static ip) using: `$ docker start dnssvr`
+    * Start dhcpsvr (uses ens39, static ip) using: `$ docker start dhcpsvr`
+    * Configure dhcp assigned addresses by running the following commands (from repository config/network-ubuntu/netplan directory)
+	* `# ./warmstart_netplan.sh -c 100_config.yaml`
     * Start other containers
 * Boot Ubuntu server 1
     * Start desired containers
