@@ -80,6 +80,6 @@
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
 # Custom VMNet1 network between x2 Ubuntu server VMs
-Setup two Ubuntu server VMs by following the two README.md files referenced [here](https://github.com/jhu-information-security-institute/NwSec/blob/master/config/README.md)
+Setup target and infrastructure Ubuntu server VMs by following the two README.md files referenced [here](https://github.com/jhu-information-security-institute/NwSec/blob/master/config/README.md)
 
 
