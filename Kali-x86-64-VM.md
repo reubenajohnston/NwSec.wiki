@@ -32,6 +32,7 @@
         * Select New CD/DVD (SATA) settings and specify
             * Connect at power on 
             * Use ISO image file and browse to your *.iso downloaded earlier
+        * Create an additional virtual network adapter and connect it to VMNet1 VLAN
         * Close the Hardware dialog
     * Select finish
     * Put a description in the created VM (e.g., VM for JHU NwSec)
