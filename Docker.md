@@ -55,5 +55,17 @@
 
 ```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
 
+# Systemd fails to run in a docker container when using cgroupv2
+See the discussion [here](https://serverfault.com/questions/1053187/systemd-fails-to-run-in-a-docker-container-when-using-cgroupv2-cgroupns-priva/1054414#1054414).  Around 2021, some Linux distributions began migrating to using cgroup v2.  Many of our Docker containers are setup to work with earlier versions.  The problem will manifest when attempting to run one of these older Docker container setups on a Linux distribution using cgroup v2.  Symptoms of the failed Docker run will likely include:
+   ```
+   ...
+   Failed to create /init.scope control group: Read-only file system
+   Failed to allocate manager object: Read-only file system
+   [!!!!!!] Failed to allocate manager object.
+   Exiting PID 1...
+   ...
+   ```
+The root cause is that "when systemd sees a unified cgroupfs at /sys/fs/cgroup it assumes it should be able to write to it which normally should be possible but is not the case here".  When the issue arises, you'll need to modify the Dockerfile and also the commands used to run it as we did in our termsvr application [here](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/termsvr).
+
 # Useful links
 * Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
