@@ -22,6 +22,7 @@
         * Select New CD/DVD (SATA) settings and specify
             * Connect at power on 
             * Use ISO image file and browse to your *.iso downloaded earlier
+        * Create x4 additional virtual network adapter and connect them to VMNet1 VLAN
         * Close the Hardware dialog
     * Select finish
     * Put a description in the created VM (e.g., VM for JHU NwSec)
@@ -80,6 +81,8 @@
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
 # Custom VMNet1 network between x2 Ubuntu server VMs
-Setup target and infrastructure Ubuntu server VMs by following the two README.md files referenced [here](https://github.com/jhu-information-security-institute/NwSec/blob/master/config/README.md)
+* Ensure that virtual networking for VMNet1 has the VMWare DHCP server disabled
+* Setup target and infrastructure Ubuntu server VMs by following the two README.md files referenced [here](https://github.com/jhu-information-security-institute/NwSec/blob/master/config/README.md)
+
 
 
