@@ -11,7 +11,7 @@
 * Test Docker was installed correctly: `$ docker run hello-world`
 * If you are having troubles installing via apt, just download the *.deb packages directly (see [here](https://docs.docker.com/engine/install/debian/) and note other OS are also described at similar links)
 
-# Managing storage for Docker containers
+## Managing storage for Docker containers
 * Create a new hard disk device and ext4 partition (e.g., /dev/sdb and /dev/sdb1)
 * Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker`
 * Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
