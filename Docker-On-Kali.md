@@ -6,14 +6,14 @@
 * Fingerprint checking: `# apt-key fingerprint 0EBFCD88`
 * Update APT: `# apt-get update`
 * Install Docker: `# apt-get install -y docker-ce docker-ce-cli containerd.io`
+* Create virtual disk for Docker as outlined [here](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
+* Customize storage management for Docker as outlined [here](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
 * Enable Docker service to start after boot: `# systemctl enable docker --now`
 * Enable permissions for your user (requires logout or reboot): `# usermod -aG docker <USERNAME>`
 * Test Docker was installed correctly: `$ docker run hello-world`
-* If you are having troubles installing via apt, just download the *.deb packages directly (see [here](https://docs.docker.com/engine/install/debian/) and note other OS are also described at similar links)
+* Shut the VM down, snapshot your VM, and name it "Docker install"
 
 # Useful websites
-* Official [documentation](https://docs.docker.com/engine/reference/commandline/docker)
 * https://www.kali.org/docs/containers/installing-docker-on-kali/
 * https://www.kali.org/news/official-kali-linux-docker-images
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
-* https://github.com/jhu-information-security-institute/NwSec/wiki/JHUISI-VM#create-additional-disks
