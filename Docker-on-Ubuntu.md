@@ -19,7 +19,8 @@
     * Pull a default docker container for Ubuntu using `$ sudo docker pull ubuntu:20.04`
 
 # Notes
-* If you are having troubles installing via apt, just download the *.deb packages directly (see [here](https://docs.docker.com/engine/install/debian/) and note other OS are also described at similar links)
+* If you are having troubles installing via apt, just download the *.deb packages directly
+    * Go to https://download.docker.com/linux/ubuntu/dists/, choose your Ubuntu version, then browse to pool/stable/, choose amd64 and download the .deb file for the Docker Engine version you want to install
 
 # Useful websites
 * https://docs.docker.com/engine/install/ubuntu
