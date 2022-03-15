@@ -46,7 +46,7 @@
     * Close gparted
 * Your new partition will show up in /dev with a 1 appended to the device (e.g., /dev/sdb1)
 
-# Managing storage for Docker containers
+# Customizing storage management for Docker containers
 * Create a new hard disk device and ext4 partition as described above (e.g., /dev/sdb and /dev/sdb1)
 * Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker
 * Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
