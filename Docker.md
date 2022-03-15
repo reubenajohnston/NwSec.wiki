@@ -28,7 +28,7 @@
     * Gracefully stop a running container from outside the attached terminal using `$ docker stop [option] container_id`
     * Kill a running container from outside the attached terminal using `$ docker kill [option] container_id`
 
-# Setup VM hard disk for Docker
+# Setup virtual hard disk for Docker
 * Create the device:
     * VM->Settings, Add new device
     * Specify Hard Disk and select next
