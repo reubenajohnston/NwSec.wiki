@@ -47,6 +47,7 @@
         `$ sudo tasksel install xubuntu-desktop`
         `$ sudo service lightdm start`
         ```
+    * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
 * Install VMWare tools
     * Mount the linux *.iso that is in your VMWare installation folder
         * On Kali, `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
