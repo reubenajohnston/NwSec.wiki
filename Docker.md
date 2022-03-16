@@ -48,9 +48,12 @@
 
 # Customizing storage management for Docker containers
 * Create a new hard disk device and ext4 partition as described above (e.g., /dev/sdb and /dev/sdb1)
-* Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker
-* Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
-* Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
+* If you have installed Docker already
+    * Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker
+    * Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
+    * Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
+* Otherwise
+    * Create a directory for the mount: `$ sudo mkdir /var/lib/docker`
 * Setup new ext4 partition to automount by editing `/etc/fstab` and adding the line below:
 
 ```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
