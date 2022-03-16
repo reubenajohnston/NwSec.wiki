@@ -60,6 +60,7 @@
             `$ sudo ./vmware-install.pl`
             ```
         * Make sure that you specify yes when asked to overwrite /usr/bin/vmware-hgfsclient, /sbin/mount.vmhgfs, and /usr/bin/vmhgfs-fuse
+    * `$ sudo apt-get install open-vm-tools open-vm-tools-desktop`
     * Reboot the VM (now you can copy/paste from your host into the VM guest)
 * Create a shared folder between the host and the VM for file transfers
     * VM->Settings
