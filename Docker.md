@@ -34,7 +34,7 @@
     * Specify Hard Disk and select next
     * Specify SCSI and select next
     * Specify Create a new virtual disk and select next
-    * Specify the size (I typically use 50GB) and split the virtual disk into multiple files, then select next
+    * Specify the size (I typically use 50GB) and keep the virtual disk as a single file, then select next
     * Name the disk file <OS> <VER>-Docker and save it in the same directory as your VM (e.g., Kali 2020.3-docker) and select finish
     * Reboot the VM
 * Prepare the partition
