@@ -1,6 +1,6 @@
 # Install
 ```
-$ sudo apt-get install --install bind9 bind9utils bind9-doc bind9-host dnsutils resolvconf
+$ sudo apt-get install bind9 bind9utils bind9-doc bind9-host dnsutils resolvconf
 $ sudo systemctl enable named-resolvconf named
 $ sudo systemctl start named-resolvconf named
 ```
