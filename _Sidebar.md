@@ -24,6 +24,7 @@
     * [SpamAssassin](https://github.com/jhu-information-security-institute/NwSec/wiki/SpamAssassin)
     * [WWWDMZ](https://github.com/jhu-information-security-institute/NwSec/wiki/WWWDMZ)
     * [Miscellaneous](https://github.com/jhu-information-security-institute/NwSec/wiki/Miscellaneous)
+    * [Ports](https://github.com/jhu-information-security-institute/NwSec/wiki/Network-ports)
 * Hardware
     * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
