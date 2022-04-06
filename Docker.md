@@ -58,7 +58,10 @@
 
 ```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
 
-# Systemd fails to run in a docker container when using cgroupv2
+# Troubleshooting
+## Docker build fails and complains about network connectivity when the network is up
+It is possible that it failed previously during a build and the network was down but it has cached at a bad state.  Run the build and add the `--no-cache` option to force starting the build from a clean state.
+## Systemd fails to run in a docker container when using cgroupv2
 See the discussion [here](https://serverfault.com/questions/1053187/systemd-fails-to-run-in-a-docker-container-when-using-cgroupv2-cgroupns-priva/1054414#1054414).  Around 2021, some Linux distributions began migrating to using cgroup v2.  Many of our Docker containers are setup to work with earlier versions.  The problem will manifest when attempting to run one of these older Docker container setups on a Linux distribution using cgroup v2.  Symptoms of the failed Docker run will likely include:
    ```
    ...
