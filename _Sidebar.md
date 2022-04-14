@@ -26,6 +26,7 @@
     * [WWWDMZ](https://github.com/jhu-information-security-institute/NwSec/wiki/WWWDMZ)
     * [Miscellaneous](https://github.com/jhu-information-security-institute/NwSec/wiki/Miscellaneous)
     * [Ports](https://github.com/jhu-information-security-institute/NwSec/wiki/Network-ports)
+    * [IP control](https://github.com/jhu-information-security-institute/NwSec/wiki/IP-control)
 * Hardware
     * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
