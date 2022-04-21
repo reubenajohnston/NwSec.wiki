@@ -1,0 +1,12 @@
+# Setup RPI4B to PXE boot on startup
+1. Use a clean raspbian sd card to boot the devices that will be pxe booted
+1. View the eeprom config: `$ rpi-eeprom-config`
+1. Edit the eeprom config: `$ sudo -E rpi-eeprom-config --edit`
+    * E.g., for kali2-rpi, set
+        ```
+        BOOT_ORDER=0xf12
+        TFTP_PREFIX=1
+        TFTP_PREFIX_STR=kali2-rpi-2021.1/boot/
+        GATEWAY=172.16.0.1
+        ```
+1. Reboot to apply the eeprom update!
