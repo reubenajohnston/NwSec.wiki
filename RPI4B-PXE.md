@@ -7,6 +7,8 @@
         BOOT_ORDER=0xf21
         TFTP_PREFIX=1
         TFTP_PREFIX_STR=kali2-rpi-2021.1/boot/
-        GATEWAY=172.16.0.1
         ```
 1. Reboot to apply the eeprom update!
+
+
+There was an old note to set `GATEWAY=172.16.0.1` in the above but I do not believe it is needed
