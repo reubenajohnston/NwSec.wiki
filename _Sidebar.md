@@ -30,6 +30,7 @@
     * [PXE TFTP server](https://github.com/jhu-information-security-institute/NwSec/wiki/PXE-TFTP-server)
 * Hardware
     * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
+        *[RPI4B PXE boot](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B-PXE)
     * [APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/APU4)
     * [BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/BPIR64)
     * Switches
