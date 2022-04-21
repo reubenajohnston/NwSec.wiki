@@ -2,7 +2,7 @@
 1. Use a clean raspbian sd card to boot the devices that will be pxe booted
 1. View the eeprom config: `$ rpi-eeprom-config`
 1. Edit the eeprom config: `$ sudo -E rpi-eeprom-config --edit`
-    * E.g., for kali2-rpi with boot order 1. SD, 2. NETWORK, 3. REPEAT, set
+    * E.g., use below for kali2-rpi with repeating boot order sequence: 1. SD, 2. NETWORK
         ```
         BOOT_ORDER=0xf21
         TFTP_PREFIX=1
