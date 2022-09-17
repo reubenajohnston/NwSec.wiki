@@ -22,12 +22,6 @@ Use x11vnc for Kali (it just works)
 1. `$ sudo systemctl enable x11vnc`
 1. `$ sudo systemctl start x11vnc`
 
-## Start
-1. get the ip address of the server
-1. ssh in to the server
-1. start the server using: `$ x11vnc`
-    1. It will tell you the port (e.g., 5900) to connect with
-    1. Console stays running in the foreground
-
 ## Connect
-1. Use the vnc password you setup, ip address, and port (likely :0 or 5900) with your VNC client of choice (RealVNC works well)
+1. get the ip address of the server
+1. Use the vnc password you setup, ip address, and default port (either :0 or :5900) with your VNC client of choice (RealVNC works well)
