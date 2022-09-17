@@ -88,6 +88,9 @@
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
+# Notes
+* Useful tool to customize applications menu and make shortcuts from terminal commands - `$ sudo apt-get install alacarte`
+
 # Useful websites
 * https://www.kali.org/news/official-kali-linux-docker-images/
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
