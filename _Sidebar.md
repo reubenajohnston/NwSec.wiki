@@ -28,6 +28,7 @@
     * [Ports](https://github.com/jhu-information-security-institute/NwSec/wiki/Network-ports)
     * [IP control](https://github.com/jhu-information-security-institute/NwSec/wiki/IP-control)
     * [PXE TFTP server](https://github.com/jhu-information-security-institute/NwSec/wiki/PXE-TFTP-server)
+    * [vnc](https://github.com/jhu-information-security-institute/NwSec/wiki/vnc)
 * Hardware
     * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
         * [RPI4B PXE boot](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B-PXE)
