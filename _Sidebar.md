@@ -4,7 +4,7 @@
     * [CENTOS Stream x86-64 VM](CENTOS-Stream-x86-64-VM)
 * [Docker](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
     * [Docker On Kali](Docker-On-Kali)
-    * [Docker On Ubuntu Server](Docker-on-Ubuntu)
+    * [Docker On Ubuntu Server](Docker-On-Ubuntu)
     * [Docker On CENTOS Stream](Docker-On-CENTOS)
 * [Linux](https://github.com/jhu-information-security-institute/NwSec/wiki/General-Linux)
     * Kali
