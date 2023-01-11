@@ -1,14 +1,19 @@
 # Install Docker on Ubuntu server x86-64
-* `# cd /tmp`
-* `# apt-get install ca-certificates curl gnupg lsb-release`
-* Add Docker PGP key: `# curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg`
-* `# echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null`
-* Update APT: `# apt-get update`
-* Install Docker: `# apt-get install -y docker-ce docker-ce-cli containerd.io`
-* Create virtual disk for Docker as outlined [here](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
-* Customize storage management for Docker as outlined [here](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
-* Enable Docker service to start after boot: `# systemctl enable docker --now`
+* See [here](https://docs.docker.com/engine/install/ubuntu) for more information
+
+* `$ sudo apt-get install ca-certificates curl gnupg lsb-release`
+* Add Docker’s official GPG key: 
+    ```
+    $ sudo mkdir -p /etc/apt/keyrings
+    $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+    ```
+* Setup the repository using: `$ echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null`
+* Update APT: `$ sudo apt-get update`
+* Install Docker: `$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin`
 * Enable permissions for your user (requires logout or reboot): `# usermod -aG docker <USERNAME>`
+* Create virtual disk for Docker as outlined [here](Docker)
+* Customize storage management for Docker as outlined [here](Docker)
+* Enable the Docker daemon using `$ sudo systemctl enable docker`
 * Test Docker was installed correctly: `$ docker run hello-world`
 * Shut the VM down, snapshot your VM, and name it "Docker install"
 
