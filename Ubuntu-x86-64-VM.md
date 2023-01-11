@@ -6,9 +6,9 @@
     * Go through the steps to install Ubuntu Server in the virtual machine
         * Select "Try or Install Ubuntu Server" and press enter
         * Select your language (use English if you expect me to assist troubleshooting)
-        * Update the installer and then continue
+        * Continue without updating the installer
         * Configure your keyboard
-        * Select Ubuntu Server (minimized) install
+        * Select Ubuntu Server (default) install
         * Configure your network
         * Configure proxy (likely you don't need one)
         * Configure Ubuntu archive mirror (leave as default)
