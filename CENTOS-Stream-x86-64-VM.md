@@ -5,11 +5,11 @@
 * Boot the new CENTOS VM
     * Follow the OS install prompts
         * Go through the steps to install CENTOS in the virtual machine
+        * Select "Install CentOS Stream 9" and press enter
         * Select your language (use English if you expect me to assist troubleshooting)
-        * Select installation destination
+        * Select "sda" for installation destination and keep the default settings
         * Enable the root account and ssh for it (use a strong password)
-        * Select begin installation
-
+        * Select "Begin Installation"
     * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
 * Install VMware tools as detailed **HERE**
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
