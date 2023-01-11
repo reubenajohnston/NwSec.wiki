@@ -3,32 +3,32 @@
     * Download the latest, 64-bit Ubuntu Server **LTS** *.iso [here](https://ubuntu.com/download/server)
 * Create a new VM guest in Vmware by following the instructions [here](VMWare)
 * Boot the new VM
-    * Go through the steps to install Ubuntu Server in the virtual machine
-        * Select "Try or Install Ubuntu Server" and press enter
-        * Select your language (use English if you expect me to assist troubleshooting)
-        * Continue without updating the installer
-        * Configure your keyboard
-        * Select Ubuntu Server (default) install
-        * Configure your network
-        * Configure proxy (likely you don't need one)
-        * Configure Ubuntu archive mirror (leave as default)
-        * Configure your storage
-            * Use an entire disk
-            * /dev/sda
-        * Select continue to confirm destructive action
-        * Setup your user profile
-        * Select to install OpenSSH server
-        * Skip installing featured server snaps
-    * When installation finishes, detach the *.iso from the virtual DVD drive and shut down the VM
-    * Snapshot your VM, and name it "Clean install, no setup"
-    * Boot the Ubuntu Server VM
-    * Update the VM using `$ sudo apt-get update`
-    * Install a minimal desktop (make sure to select lightdm when prompted)
-        ```
-        `$ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y`
-        `$ sudo tasksel install xubuntu-desktop`
-        `$ sudo service lightdm start`
-        ```
+* Go through the steps to install Ubuntu Server in the virtual machine
+    * Select "Try or Install Ubuntu Server" and press enter
+    * Select your language (use English if you expect me to assist troubleshooting)
+    * Continue without updating the installer
+    * Configure your keyboard
+    * Select Ubuntu Server (default) install
+    * Configure your network
+    * Configure proxy (likely you don't need one)
+    * Configure Ubuntu archive mirror (leave as default as minimal fails to install)
+    * Configure your storage
+        * Use an entire disk
+        * /dev/sda
+    * Select continue to confirm destructive action
+    * Setup your user profile
+    * Select to install OpenSSH server
+    * Skip installing featured server snaps
+* When installation finishes, detach the *.iso from the virtual DVD drive and shut down the VM
+* Snapshot your VM, and name it "Clean install, no setup"
+* Boot the Ubuntu Server VM
+* Update the VM using `$ sudo apt-get update`
+* Install a minimal desktop (make sure to select lightdm when prompted)
+    ```
+    $ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y
+    $ sudo tasksel install xubuntu-desktop
+    $ sudo service lightdm start
+    ```
     * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
 * Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
