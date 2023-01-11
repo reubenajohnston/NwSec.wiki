@@ -19,7 +19,9 @@
         * Setup your user profile
         * Select to install OpenSSH server
         * Skip installing featured server snaps
-    * When installation finishes, detach the *.iso from the virtual DVD drive and restart the VM
+    * When installation finishes, detach the *.iso from the virtual DVD drive and shut down the VM
+    * Snapshot your VM, and name it "Clean install, no setup"
+    * Boot the Ubuntu Server VM
     * Install a minimal desktop
         ```
         `$ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y`
