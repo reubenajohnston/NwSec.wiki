@@ -40,6 +40,29 @@
     * Select finish
     * Put a description in the created VM (e.g., VM for JHU NwSec)
 
+# Install VMWare tools
+    * Mount the linux *.iso that is in your VMWare installation folder
+        * On Kali, `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
+        * On Ubuntu, 
+            ```
+            `$ cp /media/<USER>/VMware\ Tools/VMwareTools-*.tar.gz /tmp/.`
+            `$ cd /tmp`
+            `$ tar -xzvf VMwareTools-*.tar.gz`
+            `$ cd vmware-tools-distrib`
+            `$ sudo ./vmware-install.pl`
+            ```
+        * Make sure that you specify yes when asked to overwrite /usr/bin/vmware-hgfsclient, /sbin/mount.vmhgfs, and /usr/bin/vmhgfs-fuse
+    * `$ sudo apt-get install open-vm-tools open-vm-tools-desktop`
+    * Reboot the VM (now you can copy/paste from your host into the VM guest)
+* Create a shared folder between the host and the VM for file transfers
+    * VM->Settings
+    * Select the Options tab
+    * Select Shared Folders
+    * Click Always enabled
+    * Click Add and create a folder on your host PC for the share between the host and the VM
+    * In Linux VMs, drive will be mounted in `/mnt/hgfs`
+    * Typically, i create a folder on the host in the `VMs` folder named `shared` for this purpose
+
 # Miscellaneous recommendations for VMware guests
     * Install VMware tools to enable copy/paste and support for shared folders between host/guest (see the `Installing and Upgrading VMware Tools` section of Workstation or `Installing and Using VMware Tools` section of Fusion user guide linked above)
     * Enable shared folder on the guest (see the `Shared Folders` section of Options) to copy files between host and guest (see `Using Shared Folders` section of Workstation or `Creating a Shared Virtual Machine in Fusion` section of Fusion user guide linked above)
