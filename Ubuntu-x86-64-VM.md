@@ -22,7 +22,8 @@
     * When installation finishes, detach the *.iso from the virtual DVD drive and shut down the VM
     * Snapshot your VM, and name it "Clean install, no setup"
     * Boot the Ubuntu Server VM
-    * Install a minimal desktop
+    * Update the VM using `$ sudo apt-get update`
+    * Install a minimal desktop (make sure to select lightdm when prompted)
         ```
         `$ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y`
         `$ sudo tasksel install xubuntu-desktop`
@@ -32,16 +33,17 @@
 * Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
-* As `su`, edit `/etc/apt/sources.list` and enable all of the deb-src archives
 * As `su`, run an update
     * `# apt-get update`
-    * `# apt-get upgrade`
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
-    * Settings->Screensaver
-        * Turn off Screensaver and Lock Screen features
+    * Settings->Privacy->Screen
+        * Disable Blank Screen and Lock Screen features
     * Settings->Power Manager
-        * On Display tab, Disable
-        * On System tab, Deselect Lock screen when system is going to sleep
+        * Disable Screen Blank
+        * Disable Automatic Suspend
+* Install terminator and gparted packages
+    * `sudo yum install terminator gparted`
+* Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
 # Custom VMNet1 network between x2 Ubuntu server VMs
