@@ -9,6 +9,36 @@
     * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation ([docs](https://docs.vmware.com/en/VMware-Workstation-Pro))
     * For PCs running Apple-based host OS, install latest VMware Fusion ([docs](https://docs.vmware.com/en/VMware-Fusion))
     * MSSI-lab hosts a VMware VSphere server for creation of cloud-based VMs ([docs](https://docs.vmware.com/en/VMware-vSphere))
+# Create a new VM
+* Create a new VM guest in Vmware by selecting File->New Virtual Machine
+    * At the welcome dialog, select “Custom (advanced)” and click “Next”
+    * Click “Next” on the choose virtual machine hardware compatibility (I always use the latest, e.g., Workstation 16.x, for hardware compatibility)
+    * Select “I will install the operating system later” on the guest operating system installation dialog and click “Next”
+    * Select “Linux” and one of the selections listed below on the select a guest operating system dialog and click “Next”
+        * “Debian 10.x 64-bit” 
+        * “Ubuntu 64-bit”
+    * Name the VM and specify the disk location for storing it and click “Next”
+        * Typically, I create all VMs in separate folders that are within a top-level `VMs` folder on the host (e.g., `C:\VMs` or `/VMs`)
+    * Specify at least 2 processors and 1 core per processor on the processor configuration dialog and click “Next”
+    * Specify at least “4096” GB of memory for the virtual machine and click “Next”
+    * Specify Network Address Translation (NAT) for the network type and click “Next”
+    * Specify LSI logic for the I/O controller type and click “Next”
+    * Specify SCSI for the disk type and click “Next”
+    * Create a new virtual disk on the select a disk type dialog and click “Next”
+        * Recommend at least 30GB disk space
+    * Name the disk file and specify the disk location for storing it and click “Next”
+        * Typically, I create the virtual disks in the same folder as their corresponding VM 
+    * Select “Customize Hardware”
+        * Select “USB Controller” and change compatibility selection to USB 3.1
+        * Select New CD/DVD (SATA) settings and specify
+            * Connect at power on 
+            * Use ISO image file and browse to your *.iso downloaded earlier
+        * Create additional virtual network adapters and connect them to VMNet1 VLAN
+            * Kali VM only needs one additional
+            * Ubuntu Server and CENTOS VMs need four additional
+        * Close the Hardware dialog
+    * Select finish
+    * Put a description in the created VM (e.g., VM for JHU NwSec)
 
 # Miscellaneous recommendations for VMware guests
     * Install VMware tools to enable copy/paste and support for shared folders between host/guest (see the `Installing and Upgrading VMware Tools` section of Workstation or `Installing and Using VMware Tools` section of Fusion user guide linked above)
