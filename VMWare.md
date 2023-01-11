@@ -1,7 +1,7 @@
 # General information
 * To access licensed VMware products, JHUISI students and faculty must first have a subscription (PoC is Chris Venghaus)
     * You will receive an email with account information from `info@itacademy.brightspace.com`
-    * Create an account and login to [itacademy.vmware.com/](https://itacademy.vmware.com)
+    * Create an account and login to [itacademy.vmware.com](https://itacademy.vmware.com)
     * Use the site to download VMware products and activation details 
 * VMware product documentation
     * [Website](https://docs.vmware.com/)
