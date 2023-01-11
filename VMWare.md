@@ -61,7 +61,7 @@
     * Click Always enabled
     * Click Add and create a folder on your host PC for the share between the host and the VM
     * In Linux VMs, drive will be mounted in `/mnt/hgfs`
-    * Typically, i create a folder on the host in the `VMs` folder named `shared` for this purpose
+    * Typically, I create a VMs folder on the host, and then a subfolder named `shared` inside it
 
 # Miscellaneous recommendations for VMware guests
     * Install VMware tools to enable copy/paste and support for shared folders between host/guest (see the `Installing and Upgrading VMware Tools` section of Workstation or `Installing and Using VMware Tools` section of Fusion user guide linked above)
