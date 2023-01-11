@@ -1,16 +1,15 @@
 * Prerequisites
-    * Install Vmware Workstation or Fusion (software licensing and download available [here](https://jhu.onthehub.com/))
-    * Download the latest, 64-bit CENTOS Stream *.iso [here](https://www.centos.org/download/)
+    * Install Vmware Workstation or Fusion (licensing details [here](VMWare))
+    * Download the latest, 64-bit CENTOS Stream *.iso [here](https://www.centos.org/download)
 * Create a new VM guest in Vmware by following the instructions [here](VMWare)
 * Boot the new VM
-* Follow the installation prompts for CENTOS
-    * Go through the steps to install CENTOS in the virtual machine
+* Go through the steps to install CENTOS in the virtual machine
     * Select "Install CentOS Stream 9" and press enter
     * Select your language (use English if you expect me to assist troubleshooting)
     * Select "sda" for installation destination and keep the default settings
     * Enable the root account and ssh for it (use a strong password)
     * Select "Begin Installation"
-* When installation finishes, detach the *.iso from the virtual dvd drive and power down the VM
+* When installation finishes, detach the *.iso from the virtual DVD drive and power down the VM
 * Snapshot your VM, and name it "Clean install, no setup"
 * Boot the CENTOS VM 
 * Follow the setup prompts for CENTOS
@@ -19,6 +18,7 @@
     * Fill in about you and identify a username for yourself
     * Set your password (use a strong password)
 * Install VMware tools as detailed [here](VMWare)
+* Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
     * Settings->Privacy->Screen Lock
     * Settings->Power
