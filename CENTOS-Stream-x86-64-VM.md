@@ -11,7 +11,7 @@
         * Enable the root account and ssh for it (use a strong password)
         * Select "Begin Installation"
     * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
-* Install VMware tools as detailed **HERE**
+* Install VMware tools as detailed [here](VMWare)
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
