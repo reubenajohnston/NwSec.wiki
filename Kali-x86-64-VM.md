@@ -2,8 +2,8 @@
 <img src="https://user-images.githubusercontent.com/11320686/74438968-47078900-4e39-11ea-8d33-d6acc3f0b554.png" width="50">
 
 # Prerequisites
-    * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
-    * Download the latest, 64-bit Kali *.iso [here](https://www.kali.org/downloads)
+* Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
+* Download the latest, 64-bit Kali *.iso [here](https://www.kali.org/downloads)
 # Installation
 * Create a new VM guest in Vmware by following the instructions **HERE**
 * Boot the new VM
