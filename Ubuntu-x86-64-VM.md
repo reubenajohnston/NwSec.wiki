@@ -1,31 +1,7 @@
 * Prerequisites
     * Install Vmware Workstation or Fusion (software licensing and download available [here](https://jhu.onthehub.com/))
     * Download the latest, 64-bit Ubuntu server *.iso [here](https://ubuntu.com/download/server)
-* Create a new VM guest in Vmware by selecting File->New Virtual Machine
-    * At the welcome dialog, select “Custom (advanced)” and click “Next”
-    * Click “Next” on the choose virtual machine hardware compatibility (I always use the latest, e.g., Workstation 16.x, for hardware compatibility)
-    * Select “I will install the operating system later” on the guest operating system installation dialog and click “Next”
-    * Select “Linux” and “Ubuntu 64-bit” on the select a guest operating system dialog and click “Next”
-    * Name the VM and specify the disk location for storing it and click “Next”
-        * Typically, I create all VMs in separate folders that are within a top-level `VMs` folder on the host (e.g., `C:\VMs` or `/VMs`)
-    * Specify at least 2 processors and 1 core per processor on the processor configuration dialog and click “Next”
-    * Specify at least “4096” GB of memory for the virtual machine and click “Next”
-    * Specify Network Address Translation (NAT) for the network type and click “Next”
-    * Specify LSI logic for the I/O controller type and click “Next”
-    * Specify SCSI for the disk type and click “Next”
-    * Create a new virtual disk on the select a disk type dialog and click “Next”
-        * Recommend at least 30GB disk space
-    * Name the disk file and specify the disk location for storing it and click “Next”
-        * Typically, I create the virtual disks in the same folder as their corresponding VM 
-    * Select “Customize Hardware”
-        * Select “USB Controller” and change compatibility selection to USB 3.1
-        * Select New CD/DVD (SATA) settings and specify
-            * Connect at power on 
-            * Use ISO image file and browse to your *.iso downloaded earlier
-        * Create x4 additional virtual network adapter and connect them to VMNet1 VLAN
-        * Close the Hardware dialog
-    * Select finish
-    * Put a description in the created VM (e.g., VM for JHU NwSec)
+* Create a new VM guest in Vmware by following the instructions **HERE**
 * Boot the new Ubuntu Server VM
     * Follow the OS install prompts
         * Go through the steps to install Ubuntu in the virtual machine
