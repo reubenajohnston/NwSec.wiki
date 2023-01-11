@@ -9,27 +9,29 @@
 
 # Kali in VM
 * Prerequisites
-    * Install Vmware Workstation or Fusion (software licensing and download available [here](https://jhu.onthehub.com/))
+    * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
     * Download the latest, 64-bit Kali *.iso [here](https://www.kali.org/downloads)
 * Create a new VM guest in Vmware by following the instructions **HERE**
-* Boot the new Kali VM
-    * Follow the OS install prompts
-        * Go through the steps to install Kali in the virtual machine
-        * Select graphical install
-        * Select your language (use English if you expect me to assist troubleshooting)
-        * Select your location
-        * Configure your keyboard
-        * Configure your network
-        * Configure your user/password
-        * Configure your clock
-        * Configure your entire disk using “Guided”
-        * Partition the new disk (use all files in one partition option)
-        * Write the changes to disk (must select Yes)
-        * Choose default software collection
-        * Install the GRUB bootloader to your partitioned device
-    * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
-* Install VMWare tools as described **HERE**
-* Create a shared folder between the host and the VM for file transfers as described **HERE**
+* Boot the new VM
+* Go through the steps to install Kali in the virtual machine
+    * Select graphical install
+    * Select your language (use English if you expect me to assist troubleshooting)
+    * Select your location
+    * Configure your keyboard
+    * Configure your network
+    * Configure your user/password
+    * Configure your clock
+    * Configure your entire disk using “Guided”
+    * Partition the new disk (use all files in one partition option)
+    * Write the changes to disk (must select Yes)
+    * Choose default software collection
+    * Install the GRUB bootloader to your partitioned device
+* When installation finishes, detach the *.iso from the virtual DVD drive and shut down the VM
+* Snapshot your VM, and name it "Clean install, no setup"
+
+* Install VMware tools as detailed [here](VMWare)
+* Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
+
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * As `su`, edit `/etc/apt/sources.list` to set it to use last snapshot (i.e., not rolling)
     ```
@@ -40,11 +42,14 @@
     ```
 * As `su`, run an update
     * `# apt-get update`
-* Disable sreen locker and power saver settings (it's a VM, let host OS do this)
+* Disable screen locker and power saver settings (it's a VM, let host OS do this)
     * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
     * Configure Settings, Power Manager
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
+* Install terminator and gparted packages
+    * `sudo yum install terminator gparted`
+* Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
 # Notes
