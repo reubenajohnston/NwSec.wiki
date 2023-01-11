@@ -1,6 +1,5 @@
 # Install Docker on Ubuntu server x86-64
 * See [here](https://docs.docker.com/engine/install/ubuntu) for more information
-
 * `$ sudo apt-get install ca-certificates curl gnupg lsb-release`
 * Add Docker’s official GPG key: 
     ```
