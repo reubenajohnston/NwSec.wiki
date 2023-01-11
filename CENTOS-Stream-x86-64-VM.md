@@ -1,6 +1,6 @@
 * Prerequisites
     * Install Vmware Workstation or Fusion (software licensing and download available [here](https://jhu.onthehub.com/))
-    * Download the latest, 64-bit Ubuntu server *.iso [here](https://ubuntu.com/download/server)
+    * Download the latest, 64-bit CENTOS Stream *.iso [here](https://www.centos.org/download/)
 * Create a new VM guest in Vmware by selecting File->New Virtual Machine
     * At the welcome dialog, select “Custom (advanced)” and click “Next”
     * Click “Next” on the choose virtual machine hardware compatibility (I always use the latest, e.g., Workstation 16.x, for hardware compatibility)
