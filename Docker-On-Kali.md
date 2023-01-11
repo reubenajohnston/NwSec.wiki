@@ -17,4 +17,4 @@
 * Shut the VM down, snapshot your VM, and name it "Docker install"
 # Docker usage specifics for Kali
 * Create a default Kali container
-    * Pull a default docker container for Kali using `$ sudo docker pull kalilinux/kali-last-release:latest` or `$ sudo docker pull kalilinux/kali-last-release:2022.4`
+    * Pull a default docker container for Kali using `$ docker pull kalilinux/kali-last-release:latest` or `$ docker pull kalilinux/kali-last-release:2022.4`
