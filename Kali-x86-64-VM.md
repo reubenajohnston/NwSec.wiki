@@ -28,25 +28,8 @@
         * Choose default software collection
         * Install the GRUB bootloader to your partitioned device
     * When installation finishes, detach the *.iso from the virtual dvd drive and restart the VM
-    * Install VMWare tools
-        `$ apt install open-vm-tools-desktop open-vm-tools`
-        * Mount the linux *.iso that is in your VMWare installation folder
-        `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
-        `$ cd /tmp`
-        `$ tar -xzvf VMwareTools-*.tar.gz`
-        `$ cd vmware-tools-distrib`
-        `$ sudo ./vmware-install.pl`
-        * Make sure that you specify yes when asked to overwrite /usr/bin/vmware-hgfsclient and /sbin/mount.vmhgfs
-    * `$ sudo apt-get install open-vm-tools open-vm-tools-desktop`
-    * Reboot the VM (now you can copy/paste from your host into the VM guest)
-* Create a shared folder between the host and the VM for file transfers
-    * VM->Settings
-    * Select the Options tab
-    * Select Shared Folders
-    * Click Always enabled
-    * Click Add and create a folder on your host PC for the share between the host and the VM
-    * In Linux VMs, drive will be mounted in `/mnt/hgfs`
-    * Typically, i create a folder on the host in the `VMs` folder named `shared` for this purpose
+* Install VMWare tools as described **HERE**
+* Create a shared folder between the host and the VM for file transfers as described **HERE**
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * As `su`, edit `/etc/apt/sources.list` to set it to use last snapshot (i.e., not rolling)
     ```
