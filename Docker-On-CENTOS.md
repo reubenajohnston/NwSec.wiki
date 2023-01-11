@@ -11,6 +11,8 @@
     * `$ sudo groupadd docker`
     * `$ sudo usermod -aG docker <USERNAME>`
     * Logout and the log back in
+* Create virtual disk for Docker as outlined [here](Docker)
+* Customize storage management for Docker as outlined [here](Docker)
 * Enable the Docker daemon using `$ sudo systemctl enable docker`
 * Test the installation by running `$ docker run hello-world`
     
