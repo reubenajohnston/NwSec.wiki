@@ -1,5 +1,5 @@
 # Install Docker on CENTOS
-* See [here](https://docs.docker.com/engine/install/centos/) for more information
+* See [here](https://docs.docker.com/engine/install/centos) for more information
 * Setup the repository
     ```
     $ sudo yum install -y yum-utils
