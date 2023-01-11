@@ -35,15 +35,16 @@
     # See https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/
     deb http://http.kali.org/kali kali-last-snapshot main contrib non-free
     ```
+* Use nm-connection-editor to ensure configurations exist for your network interfaces and then enable those interfaces
 * As `su`, run an update
     * `# apt-get update`
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
     * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
-    * Configure Settings, Power Manager
+    * Settings->Power Manager
         * On Display tab, set never blank, never put to sleep, and never switch off
         * On Security tab, set automatically lock the session to never and disable lock screen when going to sleep
 * Install terminator and gparted packages
-    * `sudo yum install terminator gparted`
+    * `sudo apt-get install terminator gparted`
 * Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
