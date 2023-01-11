@@ -12,27 +12,28 @@
     * Select your language (use English if you expect me to assist troubleshooting)
     * Select your location
     * Configure your keyboard
-    * Configure your network
+    * Configure your network (select internet connected interface as your default)
+    * Specify a hostname
+    * Specify a domain name
     * Configure your user/password
     * Configure your clock
-    * Configure your entire disk using “Guided”
+    * Configure your storage
+        * Use an entire disk
+        * /dev/sda
     * Partition the new disk (use all files in one partition option)
     * Write the changes to disk (must select Yes)
     * Choose default software collection
-    * Install the GRUB bootloader to your partitioned device
+    * Install the GRUB bootloader to your partitioned device (/dev/sda)
 * When installation finishes, detach the *.iso from the virtual DVD drive and shut down the VM
 * Snapshot your VM, and name it "Clean install, no setup"
-
+* Boot the Kali VM
 * Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
-
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * As `su`, edit `/etc/apt/sources.list` to set it to use last snapshot (i.e., not rolling)
     ```
     # See https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/
     deb http://http.kali.org/kali kali-last-snapshot main contrib non-free
-    # Additional line for source packages
-    deb-src http://http.kali.org/kali kali-last-snapshot main contrib non-free
     ```
 * As `su`, run an update
     * `# apt-get update`
