@@ -1,4 +1,4 @@
-# Install Docker on CENTOS
+# Install Docker on CENTOS Stream
 * See [here](https://docs.docker.com/engine/install/centos) for more information
 * Setup the repository
     ```
@@ -13,4 +13,6 @@
 * Enable the Docker daemon using `$ sudo systemctl enable docker`
 * Test Docker was installed correctly: `$ docker run hello-world`
 * Shut the VM down, snapshot your VM, and name it "Docker install"
-    
+# Docker usage specifics for CentOS Stream
+* Create a default CentOS Stream container
+    * Pull a default docker container for CentOS Stream using `$ docker pull quay.io/centos/centos:stream9`
