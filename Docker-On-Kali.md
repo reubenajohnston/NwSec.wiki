@@ -15,8 +15,3 @@
 * Enable the Docker daemon using `$ sudo systemctl enable docker`
 * Test Docker was installed correctly: `$ docker run hello-world`
 * Shut the VM down, snapshot your VM, and name it "Docker install"
-
-# Useful websites
-* https://www.kali.org/docs/containers/installing-docker-on-kali/
-* https://www.kali.org/news/official-kali-linux-docker-images
-* https://gitlab.com/kalilinux/build-scripts/kali-docker
