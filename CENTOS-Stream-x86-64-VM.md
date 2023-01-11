@@ -1,6 +1,8 @@
 <img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
+<img src="https://user-images.githubusercontent.com/11320686/211885810-b57a20d0-5dbe-4570-8d4f-d5fa0ffa03b5.png" width="50">
 
 # Prerequisites
+
 * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
 * Download the latest, 64-bit CENTOS Stream *.iso [here](https://www.centos.org/download)
 # Installation
