@@ -41,6 +41,7 @@
 * Select finish
 * Put a description in the created VM (e.g., VM for JHU NwSec)
 # Install VMWare tools
+* Additional notes are within either the `Installing and Upgrading VMware Tools` section of Workstation or the `Installing and Using VMware Tools` section of Fusion user guide linked above
 * Mount the linux *.iso that is in your VMWare installation folder
     * On Kali, `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
     * On Ubuntu, 
@@ -55,6 +56,7 @@
 * Install the packages using `$ sudo apt-get install open-vm-tools open-vm-tools-desktop`
 * Reboot the VM (now you can copy/paste from your host into the VM guest)
 # Create a shared folder between the host and the VM for file transfers
+* Additional notes are within either the `Using Shared Folders` section of Workstation or the `Creating a Shared Virtual Machine in Fusion` section of Fusion user guide linked above
 * Typically, I create a VMs folder on the host, and then a subfolder named `shared` inside it
 * VM->Settings
 * Select the Options tab
@@ -63,8 +65,6 @@
 * Click Add and create a folder on your host PC for the share between the host and the VM
 * In Linux VMs, drive will be mounted in `/mnt/hgfs`
 # Miscellaneous recommendations for VMware guests
-* Install VMware tools to enable copy/paste and support for shared folders between host/guest (see the `Installing and Upgrading VMware Tools` section of Workstation or `Installing and Using VMware Tools` section of Fusion user guide linked above)
-* Enable shared folder on the guest (see the `Shared Folders` section of Options) to copy files between host and guest (see `Using Shared Folders` section of Workstation or `Creating a Shared Virtual Machine in Fusion` section of Fusion user guide linked above)
 * Specify USB compatibility 3.0 for the guest VM USB controller (see `Configuring the USB Controller and Connecting USB Devices` of Workstation or `Configuring a USB Controller` of Fusion user guide linked above)
 * Descriptions for adding USB devices are also in the user guides (see `Connecting USB Devices to Virtual Machines
 ` of Workstation or `Connect and Disconnect USB Devices` of Fusion user guide linked above)
