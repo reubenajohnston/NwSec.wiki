@@ -1,5 +1,5 @@
 * Prerequisites
-    * Install Vmware Workstation or Fusion (licensing details [here](VMWare))
+    * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
     * Download the latest, 64-bit Ubuntu Server **LTS** *.iso [here](https://ubuntu.com/download/server)
 * Create a new VM guest in Vmware by following the instructions [here](VMWare)
 * Boot the new VM
