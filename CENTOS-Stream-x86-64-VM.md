@@ -1,7 +1,7 @@
 * Prerequisites
     * Install Vmware Workstation or Fusion (software licensing and download available [here](https://jhu.onthehub.com/))
     * Download the latest, 64-bit CENTOS Stream *.iso [here](https://www.centos.org/download/)
-* Create a new VM guest in Vmware by following the instructions HERE
+* Create a new VM guest in Vmware by following the instructions [here](VMWare)
 * Boot the new CENTOS VM
     * Follow the OS install prompts
         * Go through the steps to install CENTOS in the virtual machine
