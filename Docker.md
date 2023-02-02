@@ -14,8 +14,8 @@
 * Revert to a previous commit (similar to reverting to a VMware snapshot)
     * `$ docker tag tagnumber imagename
 * Run or attach to running containers
-    * Run a container using `$ docker run container_image /bin/bash`
-    * Run a container interactively using `$ docker run -t -i container_image /bin/bash`
+    * Create new container and run a command in it using `$ docker run container_image /bin/bash`
+    * Create a new container and run a container interactively in it using `$ docker run -t -i container_image /bin/bash`
         * `-d`-containers started in detached mode exit when the root process used to run the container exits
         * `-d=false`-starts container in foreground mode (default)
     * Attach to a container terminal’s standard input, output, and error
