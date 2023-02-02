@@ -28,7 +28,7 @@
 * Boot the Ubuntu Server VM
 * Update the VM using `$ sudo apt-get update`
 * Install terminator package (so you have a usable terminal after you install the minimal desktop below)
-    * `sudo yum install terminator`
+    * `sudo apt-get install terminator`
 * Install a minimal desktop (make sure to select lightdm when prompted)
     ```
     $ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y
@@ -48,7 +48,7 @@
         * Disable Screen Blank
         * Disable Automatic Suspend
 * Install gparted packages
-    * `sudo yum install gparted`
+    * `sudo apt-get install gparted`
 * Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
