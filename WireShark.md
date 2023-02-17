@@ -12,9 +12,14 @@ eth0: flags=4419&lt;UP,BROADCAST,RUNNING,<b>PROMISC</b>,MULTICAST&gt;  mtu 1500
         TX packets 285  bytes 46558 (45.4 KiB)
         TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
 </code></pre>
+* To revert back, use `$ sudo ifconfig <INTERFACE> -promisc`
 
-# Notes for Kali RPI4B version
-* Yo
+# Notes for Kali RPI4B version and wifi
+* The Cypress radio in the RPI4B supports monitor mode.  Use airmon-ng, part of the aircrack-ng suite, to enable it.
+* Check and kill off processes that might interfere with the aircrack-ng suite using, `# airmon-ng check kill `
+* Because it conflicts with using wireless interfaces in monitor mode, kill NetworkManager using, `# systemctl stop NetworkManager`
+* Then, setup the wireless interface in monitor mode using, `# airmon-ng start wlan0 1`
+    * Reboot the raspberry pi to restore to normal operation
 
 # Useful sites
 * [website](https://www.wireshark.org/)
