@@ -14,6 +14,7 @@
     * [OpenWrt](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt)
         * [OpenWrt-APU4](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt-APU4)
         * [OpenWrt-BPI-R64](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt-BPIR64)
+        * [OpenWrt-x86-64](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt-x86-64)
     * Raspberry Pi OS
         * [RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Raspberry-Pi-OS)
         * [Zero]()
