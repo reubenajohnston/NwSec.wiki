@@ -19,6 +19,7 @@ option netmask '255.255.255.0'
 option gateway '<REPLACEME>'
 list dns '<REPLACEME>'
 list dns '8.8.8.8'
+list dns '1.1.1.1'
 ```
 * Reload network settings
 `# service network reload`
