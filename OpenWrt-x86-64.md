@@ -10,7 +10,18 @@
 `$ sudo dd if=openwrt-22.03.3-x86-64-generic-ext4-combined.img of=/dev/sda bs=1M`
 * Use gparted to expand rootfs on partition 2 (e.g., /dev/sda2)
 * Boot the OpenWrt image
-* Setup networking for it
+* Setup networking for it by editing "config interface 'lan' in `/etc/config/network`
+```
+option device 'br-lan'
+option proto 'static'
+option ipaddr '<REPLACEME>'
+option netmask '255.255.255.0'
+option gateway '<REPLACEME>'
+list dns '<REPLACEME>'
+list dns '8.8.8.8'
+```
+* Reload network settings
+`# service network reload`
 * Update
 `# opkg update`
 
