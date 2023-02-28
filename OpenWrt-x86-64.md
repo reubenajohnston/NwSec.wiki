@@ -4,11 +4,21 @@
 * Boot the system without an OS using the Kali live image
 * Unpack image
 `$ gunzip openwrt-*.img.gz`
-* Identify disk (to replace sdX in the following command below)
+* Identify disk to replace sdX in the following command below (likely to be sda)
 `$ lsblk`
 * Use dd to write image to /dev/sdX
 `$ sudo dd if=openwrt-22.03.3-x86-64-generic-ext4-combined.img of=/dev/sda bs=1M`
-* Use gparted to expand the rootfs to fill out the remaining size of the disk (/dev/sdX2 partition)
+* Boot the OpenWrt image
+* Setup networking for it
+* Update
+`# opkg update`
+* Resize the rootfs (partition 2)
+```
+# opkg install parted
+# echo fix | parted -l ---pretend-input-tty
+# parted -s /dev/sda resizepart 2 100% 
+```
+
 
 References
 * https://openwrt.org/docs/guide-user/installation/openwrt_x86
