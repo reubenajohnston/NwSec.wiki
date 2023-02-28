@@ -24,7 +24,8 @@ list dns '8.8.8.8'
 `# service network reload`
 * Update
 `# opkg update`
-
+* Set the root password using `passwd`
+* Open a browser from another system on the same network and open the OpenWrt Luci interface by going to the IP address of the VM
 
 References
 * https://openwrt.org/docs/guide-user/installation/openwrt_x86
