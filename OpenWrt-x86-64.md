@@ -8,16 +8,11 @@
 `$ lsblk`
 * Use dd to write image to /dev/sdX
 `$ sudo dd if=openwrt-22.03.3-x86-64-generic-ext4-combined.img of=/dev/sda bs=1M`
+* Use gparted to expand rootfs on partition 2 (e.g., /dev/sda2)
 * Boot the OpenWrt image
 * Setup networking for it
 * Update
 `# opkg update`
-* Resize the rootfs (partition 2)
-```
-# opkg install parted
-# echo fix | parted -l ---pretend-input-tty
-# parted -s /dev/sda resizepart 2 100% 
-```
 
 
 References
