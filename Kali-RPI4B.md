@@ -4,7 +4,7 @@
     <pre><code>
     $ ls kali-linux-2020.1-rpi3-nexmon-64.img.xz
     </code></pre>
-1. (Optionally, you can dd the compressed image later) Extract the image 
+1. (Optional step, as you can dd the compressed image later) Extract the image 
 `$ unxz kali-linux-2020.1-rpi3-nexmon-64.img.xz `
 1. Verify it extracted
     <pre><code>
