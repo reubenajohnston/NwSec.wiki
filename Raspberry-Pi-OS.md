@@ -1,7 +1,9 @@
 # RPI4B
 * Download images [here](https://www.raspberrypi.com/software/operating-systems/)
 * Use dd to image the sdcard (e.g., `# dd if=2020-02-13-raspbian-buster-full.img of=/dev/sdX status=progress; sync;`, where X is the number for your device)
-    * Or, if it is compressed (e.g., `# unzip -p 2020-02-13-raspbian-buster-full.img | sudo dd of=/dev/sdX status=progress; sync;`, where X is the number for your device)
+    * Or, if it is compressed
+        * e.g., `# unzip -p 2020-02-13-raspbian-buster-full.img | sudo dd of=/dev/sdX status=progress; sync;`, where X is the number for your device
+        * e.g., `# xzcat raspios_arm64-2023-02-22/2023-02-21-raspios-bullseye-arm64.img.xz | sudo dd of=/dev/sdX status=progress; sync;`, where X is the number for your device
 * Default image needs editing of `config.txt`
     * Mount the boot partition (first volume) in the newly imaged sdcard
     * Edit `config.txt` and add the line, `enable_uart=1`
