@@ -5,17 +5,19 @@
 * x2 Kingston DataTraveler 100G3 USB3.0 16GB thumb drives (note: this device has compatibility issues with USB thumb drives and this one is confirmed to work)
 * Wired ethernet connected to internet
 * Wired ethernet connected to development machine
+
 # Initial install sequence (is a super PITA)
 * It is necessary to initially use the serial console terminal interface
 * Boot the APU4 with live Debian image (see [here](https://www.debian.org/CD/live/)) on USB thumb drive
 * Install Debian on the APU4 mSATA
 * Boot Debian on the APU4 mSATA
-* Build OpenWrt as described below
+* Build OpenWrt as described below, or install the latest generic-ext4-combined.img.gz for PC BIOS systems [here](https://downloads.openwrt.org/releases/22.03.3/targets/x86/64/)
 * Copy the generated openwrt-x86-64-combined-ext4.img.gz into OpenWrt using a USB thumb drive
 * Extract the image and dd it to the mSATA device
 * Power down the APU4 and boot it using a Debian live USB thumb drive
 * Use parted to resize the root file system to the available remaining size of the mSATA drive
 * Reboot the APU4
+
 # Upgrade install sequence
 * Log in to the LuCI web interface
 * There is a firmware upgrade section under Administration that allows for uploading+programming of updated images
