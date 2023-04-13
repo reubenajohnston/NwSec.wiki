@@ -8,7 +8,6 @@ Netplan uses systemd-resolvd for name resolution and the /etc/resolve.conf file 
 ```
 $ sudo unlink /etc/resolv.conf
 $ sudo ln -sf /run/systemd/resolve/resolv.conf /etc/resolv.conf
-and restart systemd-resolved service
 $ sudo systemctl restart systemd-resolved.service 
 ```
 
