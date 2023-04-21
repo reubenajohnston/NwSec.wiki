@@ -1,5 +1,5 @@
 # WireGuard client setup for netsec.isi.jhu.edu tunnel
-* Create WireGuard Client configuration /etc/wireguard/wg0.conf with the following contents (make sure to update your address)
+* Create WireGuard Client configuration /etc/wireguard/wg0.conf with the following contents (make sure to update your ip address)
 ``` 
 [Interface]
 PrivateKey = <my_priv.key>
