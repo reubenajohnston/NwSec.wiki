@@ -12,7 +12,7 @@ AllowedIPs = 172.16.1.0/24, 172.16.0.0/24
 Endpoint = 128.220.249.5:51820
 PersistentKeepalive = 25
 ```
-* Once you are in the tunnel, you can log in to kali1-rpi.netsec.isi.jhu.edu, kali2-rpi, or kali3-rpi using your jhedid@NETSEC.ISI.JHU.EDU and your initial password, password1 (you will be forced to change it on your initial login). 
+* Once you are in the tunnel, you can log in to kali1-rpi.netsec.isi.jhu.edu, kali2-rpi, or kali3-rpi using your jhedid@NETSEC.ISI.JHU.EDU and your initial password you were provided (note, you will be forced to change it on your initial login). 
 * Other references
     * https://www.digitalocean.com/community/tutorials/how-to-set-up-wireguard-on-debian-11
     * https://serversideup.net/how-to-configure-a-wireguard-macos-client
