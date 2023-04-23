@@ -31,11 +31,12 @@
     * `sudo apt-get install terminator`
 * Install a minimal desktop (make sure to select lightdm when prompted)
     ```
-    $ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute -y
+    $ sudo apt-get install lightdm tasksel net-tools inetutils-traceroute gnome-tweaks -y
     $ sudo tasksel install xubuntu-desktop
     $ sudo service lightdm start
     ```
     * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
+* Run gnome-tweaks and enable Maximize/minimize buttons in Window Titlebars section
 * Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
