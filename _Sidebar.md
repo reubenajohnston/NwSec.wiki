@@ -1,7 +1,3 @@
-* [VMware](https://github.com/jhu-information-security-institute/NwSec/wiki/VMWare)
-    * [Kali x86-64 VM](Kali-x86-64-VM)
-    * [Ubuntu Server x86-64 VM](Ubuntu-x86-64-VM)
-    * [CENTOS Stream x86-64 VM](CENTOS-Stream-x86-64-VM)
 * [Docker](https://github.com/jhu-information-security-institute/NwSec/wiki/Docker)
     * [Docker On Kali](Docker-On-Kali)
     * [Docker On Ubuntu Server](Docker-On-Ubuntu)
