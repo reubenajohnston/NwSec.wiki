@@ -11,6 +11,7 @@
 * 2003, Spangler, Packet Sniffing on Layer 2 Switched Local Area Networks, Packetwatch Research
 * 2003, Stewart, DNS Cache Poisoning – The Next Generation, secureworks.com
 * 2004, Watson, SLIPPING IN THE WINDOW: TCP RESET ATTACKS, CanSecWest
+* 2004, Bellovin, A Look Back at “Security Problems in the TCP/IP Protocol Suite”, IEEE Computer Security Applications Conference
 * 2006, Gont, ICMP attacks against TCP, RFC 5927
 * 2006, Murphy, BGP Security Vulnerabilities Analysis, RFC 7272
 * 2006, Liang et al., The Index Poisoning Attack in P2P File Sharing Systems, INFOCOM
