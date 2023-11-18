@@ -27,6 +27,7 @@
 * 2017, Song et al., Novel Attacks in OSPF Networks to Poison Routing Table, IEEE Communication and Information Systems Security Symposium
 * 2018, Hu and Wang, Revisiting Email Spoofing Attacks, arXiv:1801.00853
 * 2021, Bruneau, DNS Sinkhole, SANS Institute
+* 2023, Zetter, The Untold Story of the Boldest Supply-Chain Hack Ever, Wired
 
 
 
