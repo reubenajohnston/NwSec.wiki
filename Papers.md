@@ -5,6 +5,7 @@
 * 1995, Joncheray, Simple Active Attack Against TCP, Proceedings of the Fifth USENIX UNIX Security Symposium
 * 1997, Schuba et al., Analysis of a Denial of Service Attack on TCP, IEEE Symposium on Security and Privacy
 * 1997, Guha and Mukherjee, Network security via reverse engineering of TCP code: Vulnerability analysis and proposed solutions, IEEE Network, Vol. 11, No. 4, pp. 40-48
+* 1998, Ptacek and Newsham, Insertion, evasion, and denial of service: Eluding network intrusion detection, Secure Networks Inc.
 * 2001, Norris, Analysis of a Telnet Session Hijack via Spoofed MAC Addresses and Session Resynchronization, Citeseer
 * 2003, Spangler, Packet Sniffing on Layer 2 Switched Local Area Networks, Packetwatch Research
 * 2003, Stewart, DNS Cache Poisoning – The Next Generation, secureworks.com
