@@ -1,5 +1,6 @@
 * [[Lecture-Topics]]
 * [[Exercises]]
+* [[Homework]]
 * [Linux](https://github.com/jhu-information-security-institute/NwSec/wiki/General-Linux)
     * Kali
         * [Kali-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali-RPI4B)
