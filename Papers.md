@@ -15,12 +15,15 @@
 * 2006, Liang et al., The Index Poisoning Attack in P2P File Sharing Systems, INFOCOM
 * 2006, Naoumov and Ross, Exploiting P2P Systems for DDoS Attacks, ACM Proceedings of Scalable information systems
 * Kaminsky bug, [Illustrated guide](http://unixwiz.net/techtips/iguide-kaminsky-dns-vuln.html) and [Duo article](https://duo.com/blog/the-great-dns-vulnerability-of-2008-by-dan-kaminsky)
-* 2012, Gabi et al., Persistent OSPF Attacks, Network and Distributed System Security (NDSS) Symposium
+* 2011, Nakibly et al., Owning the Routing Table – New OSPF Attacks, BlackHat
+* 2012, Nakibly et al., Persistent OSPF Attacks, Network and Distributed System Security (NDSS) Symposium
 * 2012, Sheldon et al., The Insecurity of Wireless Networks, IEEE Security and Privacy, Vol. 10, No. 4, pp. 54-61
+* 2013, Nakibly et al., Owning the Routing Table - Part II, BlackHat
 * 2013, Barisani and Bianco, Fully arbitrary 802.3 packet injection: Maximizing the Ethernet attack surface, BlackHat
 * 2017, Sahin et al., SoK: Fraud in Telephony Networks, IEEE European Symposium on Security and Privacy
 * 2017, Song et al., Novel Attacks in OSPF Networks to Poison Routing Table, IEEE Communication and Information Systems Security Symposium
 * 2018, Hu and Wang, Revisiting Email Spoofing Attacks, arXiv:1801.00853
+* 2021, Bruneau, DNS Sinkhole, SANS Institute
 
 
 
