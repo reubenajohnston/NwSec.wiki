@@ -24,3 +24,4 @@
 * IDS, IPS, and Suricata
 * Honeypots, tarpits, and sinkholes
 * Security information and event management
+* Zero trust security
