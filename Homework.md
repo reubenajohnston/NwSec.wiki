@@ -1,5 +1,5 @@
 1. Threat modeling and network architecting
-1. Packet sniffing and inspection
+1. Eavesdropping attacks
 1. Denial of service attacks
 1. Email attacks
 1. Identity management attacks
