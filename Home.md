@@ -2,6 +2,23 @@ Welcome to the Network Security wiki (use the sidebar for navigation)!
 
 See the [infrastructure](https://github.com/jhu-information-security-institute/infrastructure) project for general information on VMs, supporting software, etc!
 
+This repository contains multiple Docker images that support activities in the course.
+1. [Attack container](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/attack)
+
+1. [DHCP server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/dhcpsvr)
+1. [DNS server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/dnssvr)
+1. [Identity, Policy, Audit server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/ipasvr)
+1. [Intrusion Detection System
+](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/suricata)
+1. [Security Information and Event Management](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/selkssvr)
+
+1. [WWW server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/websvr)
+1. [Email server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/dnssvr)
+1. TODO (consolidate into one): File share server
+1. TODO: Others
+
+The content for the Docker images is segregated within individual folders and sparse checkouts are used along with git to pull and use the images separately.
+
 Please reach out to Reuben Johnston (reub@jhu.edu) for questions.
 
 ![matrix-reloaded(small)](https://github.com/jhu-information-security-institute/SVA/assets/11320686/3ef72adb-5901-429c-bcfb-a9c5e23e2cc8)
