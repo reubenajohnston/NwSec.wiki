@@ -20,6 +20,7 @@
 * NFS, TFTP, and FTP
 * TELNET and SSH
 * Identity management
+* Authentication (includes MFA)
 * Firewalls and filters
 * IDS, IPS, and Suricata
 * Honeypots, tarpits, and sinkholes
