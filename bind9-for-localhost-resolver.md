@@ -1,8 +1,6 @@
 # Install
 ```
 $ sudo apt-get install bind9 bind9utils bind9-doc bind9-host dnsutils resolvconf
-$ sudo systemctl enable named-resolvconf named
-$ sudo systemctl start named-resolvconf named
 ```
 Ensure `/etc/default/named` contains:
 ```
@@ -32,7 +30,7 @@ include "/etc/bind/named.conf.default-zones";
 acl internals { 127.0.0.0/8; 192.168.25.0/24; 172.16.0.0/24; 192.168.200.0/24; };
 ```
 
-Ensure `/etc/bind/named.conf.options` contains:
+Ensure `/etc/bind/named.conf.options` contains (make sure to replace 192.168.50.1 with your internet gateway):
 ```
 options {
         directory "/var/cache/bind";
@@ -120,6 +118,12 @@ zone "netsec-docker.isi.jhu.edu" {
   forwarders { 192.168.25.10; };         # ns private IP address - secondary
 };
 ```
+Enable services:
+```
+$ sudo systemctl enable named-resolvconf named
+$ sudo systemctl start named-resolvconf named
+```
+
 
 # Useful links
 * https://www.linuxbabe.com/debian/dns-resolver-debian-10-buster-bind9
