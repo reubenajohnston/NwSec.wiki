@@ -119,6 +119,7 @@ zone "netsec-docker.isi.jhu.edu" {
 };
 ```
 Update configuration via `$ sudo systemctl daemon-reload`
+
 Enable services:
 ```
 $ sudo systemctl enable named-resolvconf named
