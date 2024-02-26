@@ -118,6 +118,7 @@ zone "netsec-docker.isi.jhu.edu" {
   forwarders { 192.168.25.10; };         # ns private IP address - secondary
 };
 ```
+Update configuration via `$ sudo systemctl daemon-reload`
 Enable services:
 ```
 $ sudo systemctl enable named-resolvconf named
