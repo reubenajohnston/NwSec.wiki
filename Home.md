@@ -4,8 +4,6 @@ See the [infrastructure](https://github.com/jhu-information-security-institute/i
 
 This repository contains multiple Docker images that support activities in the course.
 1. [Attack](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/attack) container used to launch attacks for the exercise and homework activities
-1. [DHCP server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/dhcpsvr) container that is part of necessary infrastructure
-1. [DNS server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/dnssvr) container that is part of necessary infrastructure
 1. [Intrusion Detection System
 ](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/suricata) container that is part of necessary infrastructure
 1. [Identity, Policy, Audit server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/ipasvr) container with optional infrastructure (i.e., FreeIPA)
