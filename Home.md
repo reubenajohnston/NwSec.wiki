@@ -7,8 +7,7 @@ This repository contains multiple Docker images that support activities in the c
 1. [Terminal server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/termsvr) container with inetutils-telnetd and openssh-server servers
 1. [WWW server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/websvr) container with a Nginx web server that we will attack
 1. [Email server](https://github.com/jhu-information-security-institute/NwSec/tree/master/applications/dnssvr) container with Postfix (SMTP) and Dovecot (IMAP/POP3) servers that we will attack
-1. TODO (consolidate into one): File share server
-1. TODO: Others
+1. [NFS server](https://github.com/jhu-information-security-institute/NwSec/tree/main/applications/nfssvr)
 
 The content for the Docker images is segregated within individual folders and sparse checkouts are used along with git to pull and use the images separately.
 
