@@ -57,10 +57,10 @@
 1. Power on the RPI4
 1. Wait for the RPI4 to boot and login with `kali`, `kali`, [source](https://www.kali.org/docs/introduction/default-credentials)
 1. Setup networking (see the section below)
-1. Run an update and upgrade sequence
+1. Edit /etc/apt/sources.list and change from kali-rolling to kali-last-snapshot
+1. Run an update sequence
     <pre><code>
     $ sudo apt-get update
-    $ sudo apt-get upgrade -y
     </code></pre>
 1. Get the ip address of your rpi
 `$ ifconfig wlan0`
