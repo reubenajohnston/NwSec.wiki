@@ -62,13 +62,9 @@
     $ sudo apt-get update
     $ sudo apt-get upgrade -y
     </code></pre>
-1. Install openssh-server
-`$ sudo apt-get install openssh-server`
-1. Start the server
-`$ systemctl start ssh.service`
 1. Get the ip address of your rpi
 `$ ifconfig wlan0`
-1. From your Kali VM, now you can SSH into the RPI4 by using its ip address, e.g., `$ ssh root@ipaddressofpihere`
+1. openssh-server should be already installed, and you can SSH into the RPI4 by using its ip address, e.g., `$ ssh root@ipaddressofpihere`
 
 # Network setup for WPA2 with pre-shared key (PSK) authentication 
 E.g., for a home wifi network or when using a wireless hotspot from your smartphone
