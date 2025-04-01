@@ -63,7 +63,7 @@
     $ sudo apt-get update
     </code></pre>
 1. Get the ip address of your rpi
-`$ ifconfig wlan0`
+`$ ifconfig`
 1. openssh-server should be already installed, and you can SSH into the RPI4 by using its ip address, e.g., `$ ssh root@ipaddressofpihere`
 1. login using a KVM and disable Screensaver and Lock Screen from the Screensaver Preferences
 1. install terminator
