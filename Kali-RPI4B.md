@@ -56,7 +56,7 @@
 ![Kali Linux 2020 1-2020-02-24-15-33-46](https://user-images.githubusercontent.com/11320686/76173809-04577900-6179-11ea-8057-b28851af3eec.png)
 1. Insert the sd-card into the RPI4
 1. Power on the RPI4
-1. Wait for the RPI4 to boot and login with `root`, `toor`
+1. Wait for the RPI4 to boot and login with `kali`, `kali` ((source)[https://www.kali.org/docs/introduction/default-credentials])
 1. Setup networking (see the section below)
 1. Run an update and upgrade sequence
     <pre><code>
