@@ -2,13 +2,13 @@
 1. Download and copy this [latest kali rpi image](https://www.offensive-security.com/kali-linux-arm-images/) to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
     <pre><code>
-    $ ls kali-linux-2020.1-rpi3-nexmon-64.img.xz
+    $ ls kali-linux-2025.1a-raspberry-pi-arm64.img.xz
     </code></pre>
 1. (Optional step, as you can dd the compressed image later) Extract the image 
-`$ unxz kali-linux-2020.1-rpi3-nexmon-64.img.xz `
+`$ unxz kali-linux-2025.1a-raspberry-pi-arm64.img.xz`
 1. Verify it extracted
     <pre><code>
-    $ ls kali-linux-2020.1-rpi3-nexmon-64.img
+    $ ls kali-linux-2025.1a-raspberry-pi-arm64.img
     </code></pre>
 1. Plug in your sd-card into the USB reader and attach it to the VM
 1. Identify the block device for your sd-card (SIZE should be close to your SD card size, my sd-card is 64GB and was /dev/sdc)
@@ -26,25 +26,24 @@
     └─/dev/sdd1   8:49   1  57.8G  0 part /media/kali/TRAVELER1
     /dev/sr0     11:0    1  1024M  0 rom  
     </code></pre>
-1. If there are existing logical partitions on your device, delete them using gparted gui
-`$ sudo gparted /dev/sdc`
+1. Don't worry if there are existing logical partitions on your device, you will clear them in the next command
 1. Write the image to the sd-card using dd
     <pre><code>
-    $ sudo dd if=kali-linux-2020.1-rpi3-nexmon-64.img of=/dev/sdc status=progress
-    6995849728 bytes (7.0 GB, 6.5 GiB) copied, 1446 s, 4.8 MB/s
-    13671874+0 records in
-    13671874+0 records out
-    6999999488 bytes (7.0 GB, 6.5 GiB) copied, 1449.97 s, 4.8 MB/s
+    $ sudo dd if=kali-linux-2025.1a-raspberry-pi-arm64.img of=/dev/sdc status=progress
     </code></pre>
     * If the image is compressed via xz, then use something like:
         <pre><code>
-        $ xzcat kali-linux-2020.1-rpi3-nexmon-64.img.xz | sudo dd of=/dev/sdc status=progress
+        $ xzcat ~/Downloads/kali-linux-2025.1a-raspberry-pi-arm64.img.xz | sudo dd of=/dev/sdd status=progress
+        14544302592 bytes (15 GB, 14 GiB) copied, 4465 s, 3.3 MB/s 
+        28408832+0 records in
+        28408832+0 records out
+        14545321984 bytes (15 GB, 14 GiB) copied, 4467.03 s, 3.3 MB/s
         </code></pre>
 1. Mount the first logical partition to edit cmdline.txt and config.txt
 `$ sudo mount /dev/sdc1 /mnt`
-1. Edit /mnt/cmdline.txt to contain the following
-`dwc_otg.fiq_fix_enable=2 console=ttyS0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait rootflags=noload net.ifnames=0`
-1. Edit /mnt/config.txt and add the following line to the end of the file
+1. Edit /mnt/cmdline.txt and make sure the following are present
+`console=ttyS0,115200 console=tty1 fsck.repair=yes`
+1. Edit /mnt/config.txt and make sure the following line is present
 `enable_uart=1`
 1. Unmount the first logical partition
 `$ sudo umount /mnt`
@@ -56,7 +55,7 @@
 ![Kali Linux 2020 1-2020-02-24-15-33-46](https://user-images.githubusercontent.com/11320686/76173809-04577900-6179-11ea-8057-b28851af3eec.png)
 1. Insert the sd-card into the RPI4
 1. Power on the RPI4
-1. Wait for the RPI4 to boot and login with `kali`, `kali`, (source)[https://www.kali.org/docs/introduction/default-credentials])
+1. Wait for the RPI4 to boot and login with `kali`, `kali`, [source](https://www.kali.org/docs/introduction/default-credentials)
 1. Setup networking (see the section below)
 1. Run an update and upgrade sequence
     <pre><code>
@@ -69,8 +68,7 @@
 `$ systemctl start ssh.service`
 1. Get the ip address of your rpi
 `$ ifconfig wlan0`
-1. From your Kali VM, SSH into the RPI4 using its ip address
-`$ ssh root@ipaddressofpihere`
+1. From your Kali VM, now you can SSH into the RPI4 by using its ip address, e.g., `$ ssh root@ipaddressofpihere`
 
 # Network setup for WPA2 with pre-shared key (PSK) authentication 
 E.g., for a home wifi network or when using a wireless hotspot from your smartphone
