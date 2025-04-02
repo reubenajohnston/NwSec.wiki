@@ -66,8 +66,10 @@
 `$ ifconfig`
 1. openssh-server should be already installed, and you can SSH into the RPI4 by using its ip address, e.g., `$ ssh root@ipaddressofpihere`
 1. login using a KVM and disable Screensaver and Lock Screen from the Screensaver Preferences
+1. Disable Display power management in Power Manager
 1. install terminator
 ` $ sudo apt-get install -y terminator`
+
 # Network setup for WPA2 with pre-shared key (PSK) authentication 
 E.g., for a home wifi network or when using a wireless hotspot from your smartphone
 1. Generate a skeleton wpa_supplicant.conf for your SSID and WPA2 pre-shared key (PSK)
