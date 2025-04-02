@@ -29,11 +29,11 @@
 1. Don't worry if there are existing logical partitions on your device, you will clear them in the next command
 1. Write the image to the sd-card using dd (have the block size be at least half of the max speed!)
     <pre><code>
-    $ sudo dd if=kali-linux-2025.1a-raspberry-pi-arm64.img of=/dev/sdc status=progress bs=16M
+    $ sudo dd if=kali-linux-2025.1a-raspberry-pi-arm64.img of=/dev/sdc status=progress bs=16M && sync
     </code></pre>
     * If the image is compressed via xz, then use something like:
         <pre><code>
-        $ xzcat ~/Downloads/kali-linux-2025.1a-raspberry-pi-arm64.img.xz | sudo dd of=/dev/sdd status=progress bs=32M
+        $ xzcat ~/Downloads/kali-linux-2025.1a-raspberry-pi-arm64.img.xz | sudo dd of=/dev/sdd status=progress bs=32M && sync
         14544302592 bytes (15 GB, 14 GiB) copied, 4465 s, 3.3 MB/s 
         28408832+0 records in
         28408832+0 records out
