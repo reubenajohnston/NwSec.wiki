@@ -53,6 +53,8 @@
 1. Open minicom on /dev/ttyUSB0; Settings should be 115200,8N1,No,No
 `$ sudo minicom -D /dev/ttyUSB0`
 ![Kali Linux 2020 1-2020-02-24-15-33-46](https://user-images.githubusercontent.com/11320686/76173809-04577900-6179-11ea-8057-b28851af3eec.png)
+
+# Basic setup
 1. Insert the sd-card into the RPI4
 1. Power on the RPI4
 1. First boot could be slower if the sd card is large and needs to be resized
