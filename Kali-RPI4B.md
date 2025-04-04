@@ -1,4 +1,5 @@
-# Programming instructions
+# Kali on RPI
+## Programming instructions
 1. Download and copy this [latest kali rpi image](https://www.offensive-security.com/kali-linux-arm-images/) to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
     <pre><code>
@@ -54,7 +55,7 @@
 `$ sudo minicom -D /dev/ttyUSB0`
 ![Kali Linux 2020 1-2020-02-24-15-33-46](https://user-images.githubusercontent.com/11320686/76173809-04577900-6179-11ea-8057-b28851af3eec.png)
 
-# Basic setup
+## Basic setup
 1. Insert the sd-card into the RPI4
 1. Power on the RPI4
 1. First boot could be slower if the sd card is large and needs to be resized
@@ -73,7 +74,7 @@
 1. install terminator
 ` $ sudo apt-get install -y terminator`
 
-# Network setup for WPA2 with pre-shared key (PSK) authentication 
+## Network setup for WPA2 with pre-shared key (PSK) authentication 
 E.g., for a home wifi network or when using a wireless hotspot from your smartphone
 1. Generate a skeleton wpa_supplicant.conf for your SSID and WPA2 pre-shared key (PSK)
 `$ wpa_passphrase ssidhere pskhere > /etc/wpa_supplicant/wpa_supplicant.conf`
@@ -109,7 +110,7 @@ E.g., for a home wifi network or when using a wireless hotspot from your smartph
 1. Run it
 `$ ./nwsetup.sh`
 
-# Network setup for MSSI-LAB
+## Network setup for MSSI-LAB
 1. Instructions are identical to above PSK authentication above, but have a different wpa_supplicant.conf (as described next)
 1. Create /etc/wpa_supplicant/wpa_supplicant.conf similar to the following (replace `cooluser` and `supersecret` with your MSSI-LAB credentials)
     <pre><code>
@@ -128,7 +129,7 @@ E.g., for a home wifi network or when using a wireless hotspot from your smartph
     }
     </code></pre>
 
-# sshd server setup
+## sshd server setup
 1. Install the dependencies
 `# apt-get install openssh-server`
 1. Start the sshd service
@@ -136,7 +137,7 @@ E.g., for a home wifi network or when using a wireless hotspot from your smartph
 Once you have sshd up, identify the ip address for your RPI4B and exit out of minicom.  Then, ssh in to the RPI4B (as this is better than using minicom).  Also, once sshd is up, you can use `scp` to copy files back and forth between your VM and the RPI4B.  E.g., `$ scp root@192.168.1.1:~/hello .` or `$ scp hello root@192.168.1.1:~/.`
 1. To copy your keys over, use: `$ ssh-copy-id -i path_to_id_rsa.pub username@ipaddress_of_rpi`
 
-# Tightvncserver setup
+## Tightvncserver setup
 1. Install the dependencies
 `# apt-get install tightvncserver`
 1. Create .vnc/xstartup with the following contents:
@@ -156,6 +157,6 @@ Once you have sshd up, identify the ip address for your RPI4B and exit out of mi
 1. List open vnc sessions using `ps -ef | grep vnc`
 1. Kill vncserver using `vncserver -kill:<DISPLAY#>`
 
-# Useful websites
+## Useful websites
 * Image [downloads](https://www.offensive-security.com/kali-linux-arm-images)
 * Kali [documentation](https://www.kali.org/docs/arm/kali-linux-raspberry-pi)
