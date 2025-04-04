@@ -1,14 +1,5 @@
 # Ubuntu Server on RPI
-* Download images [here](https://ubuntu.com/download/raspberry-pi)
-* Use dd to image the sdcard (e.g., `# dd if=ubuntu-18.04.4-preinstalled-server-arm64+raspi3.img of=/dev/sdX status=progress; sync;`, where X is the number for your device)
-* Default image is setup correctly for ttyS0 and console
-* Attach the UART and connect your development VM using Minicom  (see details on [[RPI4B]] and [[Kali-RPI4B]])
-* Insert the sdcard and power on the RPI
-* Default credentials to login are: `ubuntu, ubuntu`
-* network configuration via /etc/network/interfaces file requires ifupdown (e.g., kali uses this) and by default, ubuntu server for rpi uses netplan and not ifupdown
-    * To switch it to ifupdown, use the instructions [here](https://askubuntu.com/questions/1031709/ubuntu-18-04-switch-back-to-etc-network-interfaces) to switch ubuntu server from netplan back to ifupdown
-
-# Programming instructions
+## Programming instructions
 1. Download and copy this [latest ubuntu rpi image](https://ubuntu.com/download/raspberry-pi) to the VM and cd into the directory with it
 1. Confirm the file is in your current directory
     <pre><code>
@@ -61,7 +52,7 @@ zswap.enabled=1 zswap.zpool=z3fold zswap.compressor=zstd multipath=off dwc_otg.l
 `$ sudo minicom -D /dev/ttyUSB0`
 ![Kali Linux 2020 1-2020-02-24-15-33-46](https://user-images.githubusercontent.com/11320686/76173809-04577900-6179-11ea-8057-b28851af3eec.png)
 
-# Basic setup
+## Basic setup
 1. Insert the sd-card into the RPI4
 1. Power on the RPI4
 1. First boot could be slower if the sd card is large and needs to be resized
