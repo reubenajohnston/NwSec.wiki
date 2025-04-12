@@ -7,6 +7,7 @@
 * [Linux](https://github.com/jhu-information-security-institute/NwSec/wiki/General-Linux)
     * Kali
         * [Kali-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali-RPI4B)
+        * [Kali-RPI-X11-forwarding](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI-X11-forwarding)
     * Ubuntu server
         * [Ubuntu-Server-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Ubuntu-Server-RPI4B)
     * [OpenWrt](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt)
