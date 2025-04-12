@@ -19,7 +19,7 @@ Monitor mode allows a network device to intercept and read network packets, unmo
 1. First, kill services problematic to monitor mode
     ```
     $ sudo airmon-ng check kill
-    $ systemctl stop NetworkManager
+    $ sudo systemctl stop NetworkManager
     ```
 1. Switch radio to channel identified above
     ```
@@ -30,10 +30,4 @@ Monitor mode allows a network device to intercept and read network packets, unmo
     $ iwconfig wlan0mon
     ```
 # Switch back to managed mode
-Option 1 (recommended)-Reboot the RPI
-
-Option 2
-    ```
-    $ sudo airmon-ng stop wlan0mon
-    $ sudo systemctl start NetworkManager
-    ```
+Reboot the RPI to restore it back to normal, managed wifi mode.
