@@ -1,4 +1,4 @@
-** Note: we are assuming that the Kali-RPI is in good state (i.e., was rebooted by the previous user!) **
+**Note: we are assuming that the Kali-RPI is in good state (i.e., was rebooted by the previous user!)**
 # SSH connection with X11 forwarding
 * SSH into Kali-RPI with X11 forwarding enabled
     ```
