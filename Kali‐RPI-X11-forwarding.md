@@ -27,7 +27,7 @@
 1. If the regular user's current X11 credentials are not in the sudo list, you need to add it
     * To add them, run the following command
         ```
-        $ sudo xauth add $(xauth -f /netsec/home/<USERNAME>/.Xauthority list|tail -1)
+        $ sudo xauth add $(xauth -f /netsec/home/$USER/.Xauthority list|tail -1)
         ```
 1. Test that X11 is working with sudo user
     ```
