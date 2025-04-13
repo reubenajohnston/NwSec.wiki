@@ -7,7 +7,7 @@
 * [Linux](https://github.com/jhu-information-security-institute/NwSec/wiki/General-Linux)
     * Kali
         * [Kali-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali-RPI4B)
-        * [Kali-RPI4-X11-forwarding](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI-X11-forwarding)
+        * [Kali-RPI4-X11-forwarding](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI4-X11-forwarding)
         * [Kali-RPI4-tcpdump](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI4-tcpdump)
     * Ubuntu server
         * [Ubuntu-Server-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Ubuntu-Server-RPI4B)
