@@ -8,6 +8,7 @@
     * Kali
         * [Kali-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali-RPI4B)
         * [Kali-RPI4-X11-forwarding](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI-X11-forwarding)
+        * [Kali-RPI4-tcpdump](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI4-tcpdump)
     * Ubuntu server
         * [Ubuntu-Server-RPI4](https://github.com/jhu-information-security-institute/NwSec/wiki/Ubuntu-Server-RPI4B)
     * [OpenWrt](https://github.com/jhu-information-security-institute/NwSec/wiki/OpenWrt)
@@ -29,6 +30,7 @@
     * [IP control](https://github.com/jhu-information-security-institute/NwSec/wiki/IP-control)
     * [PXE TFTP server](https://github.com/jhu-information-security-institute/NwSec/wiki/PXE-TFTP-server)
     * [vnc](https://github.com/jhu-information-security-institute/NwSec/wiki/vnc)
+    * [wep](https://github.com/jhu-information-security-institute/NwSec/wiki/Decrypt-and-view-WEP-pcap-from-terminal)
 * Hardware
     * [RPI-4B](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B)
         * [RPI4B PXE boot](https://github.com/jhu-information-security-institute/NwSec/wiki/RPI4B-PXE)
