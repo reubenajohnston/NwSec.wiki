@@ -14,9 +14,9 @@
 
 # Capture traffic via tcpdump
 * Note: make sure to save in /tmp (since we are using NFS mounted home directories there is a problem with sudo privileges accessing them)
-* Capture the traffic on the current <CHANNEL>
+* Capture the traffic on the current <CHANNEL> (please note to save files on the /mnt/ramdisk partition)
     ```
-    $ sudo tcpdump -i wlan0mon -w /tmp/<FILENAME>.pcap
+    $ sudo tcpdump -i wlan0mon -w /mnt/ramdisk/<FILENAME>.pcap
     ```
 
 
